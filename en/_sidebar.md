@@ -248,7 +248,7 @@
 **10 Concept courses**
 
 * [总索引 (pending)](/docs/10-概念课程/README.md)
-* [01 LLM 与 GenAI 基础 (pending)](/docs/10-概念课程/01-LLM与GenAI基础/README.md)
+* [LLM and GenAI fundamentals (concept course)](/en/docs/10-concept-courses/01-llm-and-genai-fundamentals/README.md)
 * [02 检索与 Agent (pending)](/docs/10-概念课程/02-检索与Agent/README.md)
 * [03 评测与 ML 基础 (pending)](/docs/10-概念课程/03-评测与ML基础/README.md)
 * [04 生产系统设计 (pending)](/docs/10-概念课程/04-生产系统设计/README.md)
