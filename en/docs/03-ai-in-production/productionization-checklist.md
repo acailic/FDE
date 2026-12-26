@@ -2,7 +2,7 @@
 # Productionization checklist
 
 When turning a pilot into an operable system, use this checklist for engineering readiness and the Go/No-Go.  
-Compare: [production go-live checklist](../../../docs/08-工具箱与清单/生产Go-Live清单.md) (ticked in the meeting), [change management](../../../docs/05-能力补强/变更管理与培训设计.md), [evals](./eval-and-guardrails.md).
+Compare: [Production go-live checklist](../08-toolbox-and-checklists/production-go-live-checklist.md) (ticked in the meeting), [change management](../../../docs/05-能力补强/变更管理与培训设计.md), [evals](./eval-and-guardrails.md).
 
 ---
 
@@ -52,7 +52,7 @@ Compare: [production go-live checklist](../../../docs/08-工具箱与清单/生�
 - [ ] Model vendor/subprocessor terms reviewed  
 - [ ] Caching never crosses users/tenants  
 
-See [SSO](../../../docs/05-能力补强/企业SSO与权限模型.md) and [networking in plain language](../../../docs/05-能力补强/企业网络与私有连接白话.md) for details.
+See [SSO](../05-skill-building/enterprise-sso-and-permission-model.md) and [networking in plain language](../05-skill-building/plain-language-enterprise-network-and-private-connectivity.md) for details.
 
 ---
 
@@ -74,7 +74,7 @@ See [SSO](../../../docs/05-能力补强/企业SSO与权限模型.md) and [networ
 - [ ] Known weaknesses written down (e.g. poor at tables)  
 - [ ] High-risk paths have HITL  
 
-See [evals](./eval-and-guardrails.md) and [the dual eval loop](../../../docs/03-AI落地/LLM评测双环.md).
+See [evals](./eval-and-guardrails.md) and [the dual eval loop](./llm-eval-double-loop.md).
 
 ---
 
