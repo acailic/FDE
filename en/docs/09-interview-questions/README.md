@@ -104,7 +104,7 @@ The sidebar and the titles in the tables below all come from each question's own
 | 09 | [Explain how Ring All-Reduce works and derive its communication cost](../../../docs/09-面试题/06-ML基础设施与Serving/9.Ring-All-Reduce.md) |
 | 10 | [What exactly do ZeRO and FSDP shard? How much GPU memory does each stage save? Where does gradient checkpointing fit in?](./6-ml-infrastructure-and-serving/10-zero-and-fsdp.md) |
 | 11 | [We need to train a 100-billion-parameter model that cannot fit in a single GPU's memory. Design the data and model parallelism plan.](./6-ml-infrastructure-and-serving/11-training-100b-parameter-models.md) |
-| 12 | [Does pipeline parallelism run over a scale-out network across nodes, or only within a single node? Map tensor parallelism (TP), pipeline parallelism (PP), and data parallelism (DP) onto the cluster's network topology.](../../../docs/09-面试题/06-ML基础设施与Serving/12.流水线并行.md) |
+| 12 | [Does pipeline parallelism run over a scale-out network across nodes, or only within a single node? Map tensor parallelism (TP), pipeline parallelism (PP), and data parallelism (DP) onto the cluster's network topology.](./6-ml-infrastructure-and-serving/12-pipeline-parallelism.md) |
 | 13 | [What does NCCL actually do? Why can GPU utilization read 100% when the job is communication-bound?](../../../docs/09-面试题/06-ML基础设施与Serving/13.NCCL.md) |
 | 14 | [For a GPU training cluster, how do you choose between InfiniBand and RoCE?](../../../docs/09-面试题/06-ML基础设施与Serving/14.gpu训练集群选择.md) |
 | 15 | [How do you handle expert load balancing in MoE models? What happens if 90% of tokens route to 10% of the experts?](../../../docs/09-面试题/06-ML基础设施与Serving/15.moe.md) |
@@ -112,7 +112,7 @@ The sidebar and the titles in the tables below all come from each question's own
 | 17 | [How do you keep a multi-week training job running reliably through hardware failures and stragglers?](../../../docs/09-面试题/06-ML基础设施与Serving/17.保障持续数周的训练任务稳定运行.md) |
 | 18 | [What is your experience with ML infrastructure, including distributed GPU clusters?](../../../docs/09-面试题/06-ML基础设施与Serving/18.ML基础设施经验.md) |
 | 19 | [What is the KV cache? Why does it take up most of the GPU memory in inference serving? How do you estimate its size? Work it out for a 70B model.](../../../docs/09-面试题/06-ML基础设施与Serving/19.kvcache.md) |
-| 20 | [How does vLLM's PagedAttention work? What problem does it actually solve?](../../../docs/09-面试题/06-ML基础设施与Serving/20.pagedAttention.md) |
+| 20 | [How does PagedAttention in vLLM work, and what problem does it actually solve?](./6-ml-infrastructure-and-serving/20-paged-attention.md) |
 
 ## 8. AI security, privacy and governance
 
