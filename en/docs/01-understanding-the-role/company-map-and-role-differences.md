@@ -50,7 +50,7 @@ flowchart TB
 | Onsite | A combination such as Decomposition / Coding / Learning / Re-engineering |
 | Hiring manager | Sense of mission, ownership, open-ended questions |
 
-**What it means for prep**: algorithms can be studied, but practice **narrating a Decomposition out loud** and **reading an unfamiliar codebase and extending it within 1 hour**. See [Decomposition](../04-interviews/decomposition-interview.md) and [Coding and Learning](../../../docs/04-面试通关/编码与Learning轮.md).
+**What it means for prep**: algorithms can be studied, but practice **narrating a Decomposition out loud** and **reading an unfamiliar codebase and extending it within 1 hour**. See [Decomposition](../04-interviews/decomposition-interview.md) and [Coding and Learning](../04-interviews/coding-and-learning-rounds.md).
 
 ---
 
@@ -68,7 +68,7 @@ flowchart TB
 | Solution design | A solution for an open-ended customer scenario |
 | HM / Values | Collaboration and values |
 
-**What it means for prep**: building a small "production-shaped" project (eval + data boundaries + cost and latency + rollout) matters more than grinding problem sets. See [Take-home and demos](../../../docs/04-面试通关/Take-home与演示.md).
+**What it means for prep**: building a small "production-shaped" project (eval + data boundaries + cost and latency + rollout) matters more than grinding problem sets. See [Take-home and demo](../04-interviews/take-home-and-demo.md).
 
 ---
 
@@ -126,11 +126,11 @@ Produce one table: company → fit 1–5 → gaps → the rounds to prioritize i
 
 | Type | Read first |
 |------|------|
-| Palantir | [Palantir interview guide](../../../docs/04-面试通关/Palantir-FDSE面试指南.md), [Decomposition](../04-interviews/decomposition-interview.md) |
-| OpenAI-type | [OpenAI guide](../04-interviews/openai-fde-interview-guide.md), [Take-home](../../../docs/04-面试通关/Take-home与演示.md) |
+| Palantir | [Palantir interview guide](../04-interviews/palantir-fdse-interview-guide.md), [Decomposition](../04-interviews/decomposition-interview.md) |
+| OpenAI-type | [OpenAI guide](../04-interviews/openai-fde-interview-guide.md), [Take-home](../04-interviews/take-home-and-demo.md) |
 | Anthropic-type | [Anthropic guide](../04-interviews/anthropic-fde-interview-guide.md), [Evals/guardrails](../03-ai-in-production/eval-and-guardrails.md) |
-| Startups | [AI startup guide](../04-interviews/ai-startup-interview-guide.md), [customer simulations](../../../docs/04-面试通关/客户模拟操练.md) |
-| Platform/data | [Snowflake/Databricks](../../../docs/05-能力补强/Snowflake与Databricks现场.md), [data engineering](../../../docs/05-能力补强/数据工程基石课程.md) |
+| Startups | [AI startup guide](../04-interviews/ai-startup-interview-guide.md), [customer simulations](../04-interviews/customer-simulation-drills.md) |
+| Platform/data | [Snowflake/Databricks](../05-skill-building/snowflake-and-databricks-in-the-field.md), [data engineering](../../../docs/05-能力补强/数据工程基石课程.md) |
 
 For a JD-language cross-reference: [Careers close reading](../../../docs/07-外文精读/06-各公司Careers岗位描述对照.md).
 

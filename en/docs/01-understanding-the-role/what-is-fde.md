@@ -93,7 +93,7 @@ For details, see [AI in production](../03-ai-in-production/enterprise-ai-in-prod
 - **Engineering**: incident rate, number of P1s, permission holes, unit cost
 - **Leverage**: whether the work distilled into a replicable solution; whether it influenced the product roadmap
 
-For interviews, prepare at least **one** story with quantified results (see [behavioral interviews and STAR](../../../docs/04-面试通关/行为面STAR题库.md)).
+For interviews, prepare at least **one** story with quantified results (see [behavioral interviews and STAR](../04-interviews/behavioral-interview-star-question-bank.md)).
 
 ---
 

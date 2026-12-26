@@ -52,9 +52,9 @@ You don't need to master all of it, but you should know which piece is missing i
 | Data | dbt, DuckDB, Spark, in-warehouse SQL | Can profile data, has modeling intuition, can diagnose slow queries |
 | Cloud/IaC | Terraform, Helm, AWS/GCP/Azure | Can read and modify a Landing Zone, not just click through the console |
 | AI | RAG, tool calling, evals, guardrails | See [03 - AI in production](../03-ai-in-production/enterprise-ai-in-production-overview.md) |
-| Identity & security | SSO, RBAC/ACL, secrets, audit | See [SSO deep dive](../../../docs/05-能力补强/企业SSO与权限模型.md) |
+| Identity & security | SSO, RBAC/ACL, secrets, audit | See [SSO deep dive](../05-skill-building/enterprise-sso-and-permission-model.md) |
 | Observability | Prometheus/Grafana/Loki; cloud Trace/Logging | Can pinpoint which step is slow and which class of error it is |
-| Edge/air-gapped | K3s, local inference, offline images | As needed; see [air-gapped deep dive](../../../docs/05-能力补强/气隙与战术边缘部署.md) |
+| Edge/air-gapped | K3s, local inference, offline images | As needed; see [air-gapped deep dive](../05-skill-building/air-gap-and-tactical-edge-deployment.md) |
 
 ### Principles for choosing a stack
 
@@ -62,7 +62,7 @@ You don't need to master all of it, but you should know which piece is missing i
 2. **Good enough ships**; talk about the perfect platform after the demo  
 3. **Secrets and permissions follow production rules from day one**, to avoid pilot debt  
 
-Deeper courses: [data engineering foundations](../../../docs/05-能力补强/数据工程基石课程.md), [GCP architecture](../../../docs/05-能力补强/GCP云架构与基础设施.md), [Snowflake/Databricks](../../../docs/05-能力补强/Snowflake与Databricks现场.md).
+Deeper courses: [data engineering foundations](../../../docs/05-能力补强/数据工程基石课程.md), [GCP architecture](../05-skill-building/gcp-cloud-architecture-and-infrastructure.md), [Snowflake/Databricks](../05-skill-building/snowflake-and-databricks-in-the-field.md).
 
 ---
 
@@ -76,7 +76,7 @@ Common Delta work:
 - No labels → co-building a golden set and HITL  
 - Demo environments → the customer's target network and data residency  
 
-The better the glue, the more it should be **made configurable / productized** rather than hand-written as if-else forever. See [productizing solutions](../../../docs/05-能力补强/解决方案产品化.md).
+The better the glue, the more it should be **made configurable / productized** rather than hand-written as if-else forever. See [productizing solutions](../05-skill-building/solution-productization.md).
 
 ---
 
@@ -122,7 +122,7 @@ For any axis below 3: follow the link to the matching `05` / `02` / `03` deep-di
 
 > Added after a close read of [the talk on the origins of the FDE at Palantir](https://www.youtube.com/watch?v=1OMHGsUZiqA). Public accounts often quote: "This is not a role, it is a **product strategy**" — judge an FDE by whether, as an **extension of the product team**, they can spot opportunities and distill generalizable capabilities.
 
-A classic metaphor that circulates in the Palantir context: eat paint in the field, pull reusable product out of it. Early-stage companies especially should not treat FDEs as mere go-to-market headcount; the **product leverage** is what wins customers sustainably. Read alongside [productizing solutions](../../../docs/05-能力补强/解决方案产品化.md).
+A classic metaphor that circulates in the Palantir context: eat paint in the field, pull reusable product out of it. Early-stage companies especially should not treat FDEs as mere go-to-market headcount; the **product leverage** is what wins customers sustainably. Read alongside [productizing solutions](../05-skill-building/solution-productization.md).
 
 The counterexample of building products in isolation, never embedded with the customer (the Phoenix-class lesson): perfect in the lab, falls apart the moment it touches real dirty data — the gap is usually that no one sat down with the customer to build it together.
 
