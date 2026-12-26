@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>FDE Knowledge Base — AI Forward Deployed Engineer</title>
+  <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+  <meta name="description" content="English edition of the FDE (Forward Deployed Engineer) knowledge base: the role, delivery methodology, AI in production, interviews, industry cases and concept courses." />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0" />
+  <meta name="theme-color" content="#07111f" />
+  <meta name="color-scheme" content="light dark" />
+  <meta property="og:title" content="FDE Knowledge Base — AI Forward Deployed Engineer" />
+  <meta property="og:description" content="English edition of the FDE knowledge base: from understanding the role to delivering AI in production and passing interviews." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2300a88f'/%3E%3Cpath d='M17 14h30v9H27v10h17v9H27v18h-10z' fill='%2307111f'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="//cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css" />
+  <link rel="stylesheet" href="//cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <link rel="stylesheet" href="../assets/custom.css" />
+</head>
+<body>
+  <div id="app">Loading…</div>
+  <!-- English edition entry page. It lives at <repo>/en/, so the docsify base is the repository root
+       (basePath below) and every route is prefixed with en/. That keeps links from en/ back into the
+       Chinese tree working: docsify clamps relative links that would leave its base directory. -->
+  <!-- Docsify does not support asynchronous Mermaid rendering; pinned to v9.3.0 like the Chinese edition -->
+  <script src="//cdn.jsdelivr.net/npm/mermaid@9.3.0/dist/mermaid.min.js"></script>
+  <script>
+    (function () {
+      var storedTheme = null;
+      try {
+        storedTheme = localStorage.getItem('fde-ui-theme');
+      } catch (error) {
+        storedTheme = null;
+      }
+      var preferredTheme = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.dataset.theme = storedTheme === 'dark' || storedTheme === 'light' ? storedTheme : preferredTheme;
+    }());
+
+    var mermaidId = 0;
+    mermaid.initialize({ startOnLoad: false, securityLevel: 'loose' });
+
+    window.FDEUI = {
+      initialized: false,
+      init: function () {
+        var root = document.documentElement;
+        var body = document.body;
+        var app = document.getElementById('app');
+        var main = document.getElementById('main');
+        if (!app && !main) return;
+
+        if (!document.querySelector('.fde-topbar')) {
+          var topbar = document.createElement('header');
+          topbar.className = 'fde-topbar';
+          topbar.innerHTML = [
+            '<a class="fde-brand" href="#/" aria-label="Back to the FDE knowledge base home">',
+            '<span class="fde-brand-mark">F</span>',
+            '<span><strong>FDE</strong><small>FIELD DEPLOYMENT ENGINEERING</small></span>',
+            '</a>',
+            '<div class="fde-topbar-meta"><span class="fde-live-dot"></span><span>Knowledge base, continuously updated</span></div>',
+            '<div class="fde-topbar-actions">',
+            '<a class="fde-topbar-link" href="#/en/docs/00-getting-started/how-to-use-this-repo.md" aria-label="Open the table of contents">Contents</a>',
+            '<a class="fde-topbar-link" href="https://github.com/VanGong1999/FDE" target="_blank" rel="noreferrer">GitHub</a>',
+            '<button class="fde-theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode"><span aria-hidden="true">◐</span></button>',
+            '</div>'
+          ].join('');
+          body.appendChild(topbar);
+        }
+
+        if (!document.querySelector('.fde-progress')) {
+          var progress = document.createElement('div');
+          progress.className = 'fde-progress';
+          progress.setAttribute('aria-hidden', 'true');
+          body.appendChild(progress);
+        }
+
+        if (!document.querySelector('.fde-backtop')) {
+          var backtop = document.createElement('button');
+          backtop.className = 'fde-backtop';
+          backtop.type = 'button';
+          backtop.tabIndex = -1;
+          backtop.setAttribute('aria-label', 'Back to top');
+          backtop.title = 'Back to top';
+          backtop.innerHTML = '<span aria-hidden="true">↑</span>';
+          body.appendChild(backtop);
+        }
+
+        var toggle = document.querySelector('.fde-theme-toggle');
+        if (toggle) {
+          var toggleLabel = root.dataset.theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode';
+          toggle.setAttribute('aria-label', toggleLabel);
+          toggle.title = toggleLabel;
+        }
+        if (toggle && !toggle.dataset.bound) {
+          toggle.dataset.bound = 'true';
+          toggle.addEventListener('click', function () {
+            var next = root.dataset.theme === 'dark' ? 'light' : 'dark';
+            root.dataset.theme = next;
+            try {
+              localStorage.setItem('fde-ui-theme', next);
+            } catch (error) {
+              // Theme still applies in memory when storage is unavailable.
+            }
+            this.setAttribute('aria-label', next === 'dark' ? 'Switch to light mode' : 'Switch to dark mode');
+            this.title = next === 'dark' ? 'Switch to light mode' : 'Switch to dark mode';
+          });
+        }
+
+        var backtopButton = document.querySelector('.fde-backtop');
+        if (backtopButton && !backtopButton.dataset.bound) {
+          backtopButton.dataset.bound = 'true';
+          backtopButton.addEventListener('click', function () {
+            var behavior = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
+            window.scrollTo({ top: 0, behavior: behavior });
+          });
+        }
+
+        if (!this.initialized) {
+          this.initialized = true;
+          window.addEventListener('scroll', this.updateScrollState, { passive: true });
+          window.addEventListener('resize', this.updateScrollState, { passive: true });
+          this.updateScrollState();
+        }
+
+        var path = window.location.hash.replace(/^#\/?/, '').split('?')[0];
+        var isHome = !path || path === 'en/README.md' || path === 'en/README';
+        root.dataset.page = isHome ? 'home' : 'article';
+        var section = document.querySelector('.markdown-section');
+        if (section) section.toggleAttribute('data-fde-home', isHome);
+      },
+      updateScrollState: function () {
+        var scrollable = document.documentElement.scrollHeight - window.innerHeight;
+        var progress = scrollable > 0 ? Math.min(window.scrollY / scrollable, 1) : 0;
+        var bar = document.querySelector('.fde-progress');
+        var backtop = document.querySelector('.fde-backtop');
+        if (bar) bar.style.transform = 'scaleX(' + progress + ')';
+        if (backtop) {
+          var visible = window.scrollY > 420;
+          backtop.toggleAttribute('data-visible', visible);
+          backtop.tabIndex = visible ? 0 : -1;
+        }
+      }
+    };
+
+    window.addEventListener('load', function () { window.setTimeout(function () { window.FDEUI.init(); }, 250); });
+    window.addEventListener('hashchange', function () { window.setTimeout(function () { window.FDEUI.init(); }, 0); });
+
+    // The entry page sits at <root>/en/ (…/en/, …/en/index.html): strip that suffix to get the repository root.
+    var fdeBase = location.pathname.replace(/index\.html$/, '').replace(/en\/?$/, '');
+
+    window.$docsify = {
+      name: 'FDE Knowledge Base',
+      repo: 'https://github.com/VanGong1999/FDE',
+      basePath: fdeBase,
+      loadSidebar: true,
+      coverpage: 'en/_coverpage.md',
+      onlyCover: false,
+      subMaxLevel: 3,
+      auto2top: true,
+      // ./ and ../ links in the documents resolve against the current page; the sidebar uses /en/docs/... paths
+      relativePath: true,
+      homepage: 'en/README.md',
+      search: {
+        placeholder: 'Search',
+        noData: 'No results',
+        paths: 'auto',
+        depth: 4
+      },
+      alias: {
+        '/.*/_sidebar.md': '/en/_sidebar.md'
+      },
+      pagination: {
+        previousText: 'Previous',
+        nextText: 'Next',
+        crossChapter: true,
+        crossChapterText: true
+      },
+      plugins: [function (hook) {
+        hook.ready(function () { window.FDEUI.init(); });
+        hook.doneEach(function () { window.FDEUI.init(); });
+      }],
+      markdown: {
+        renderer: {
+          code: function (code, lang) {
+            if (lang === 'mermaid') {
+              try {
+                return (
+                  '<div class="mermaid">' +
+                  mermaid.render('mermaid-svg-en-' + mermaidId++, code) +
+                  '</div>'
+                );
+              } catch (error) {
+                return this.origin.code.apply(this, arguments);
+              }
+            }
+            return this.origin.code.apply(this, arguments);
+          }
+        }
+      }
+    }
+  </script>
+  <script src="//cdn.jsdelivr.net/npm/docsify@4/lib/docsify.min.js"></script>
+  <script src="//cdn.jsdelivr.net/npm/docsify@4/lib/plugins/search.min.js"></script>
+  <script src="//cdn.jsdelivr.net/npm/docsify-pagination@2/dist/docsify-pagination.min.js"></script>
+  <script src="//cdn.jsdelivr.net/npm/prismjs@1/components/prism-bash.min.js"></script>
+  <script src="//cdn.jsdelivr.net/npm/prismjs@1/components/prism-python.min.js"></script>
+  <script src="//cdn.jsdelivr.net/npm/prismjs@1/components/prism-json.min.js"></script>
+  <script src="//cdn.jsdelivr.net/npm/docsify@4/lib/plugins/zoom-image.min.js"></script>
+  <script src="//cdn.jsdelivr.net/npm/docsify-katex@1.4.4/dist/docsify-katex.js"></script>
+</body>
+</html>

@@ -1,5 +1,7 @@
 # FDE 知识库：把 AI 真正交付到业务现场
 
+[English](en/README.md) · **简体中文**
+
 中文 **FDE（Forward Deployed Engineer，前线部署工程师）** 学习与实战知识库。
 
 这里不只讲模型和 Demo，还覆盖一条 AI 项目从问题发现、方案设计、POC、生产化到客户采用的完整路径：
