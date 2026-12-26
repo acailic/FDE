@@ -25,7 +25,7 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/09-面试题/2.RAG和Agent系统` | 20 | 20 |
 | `docs/09-面试题/4.生产系统设计` | 12 | 12 |
 | `docs/09-面试题/README.md` | 1 | 1 |
-| `docs/10-概念课程/01-LLM与GenAI基础` | 33 | 27 |
+| `docs/10-概念课程/01-LLM与GenAI基础` | 33 | 33 |
 | `docs/10-概念课程/02-检索与Agent` | 33 | 6 |
 | `docs/10-概念课程/03-评测与ML基础` | 25 | 0 |
 | `docs/10-概念课程/04-生产系统设计` | 21 | 0 |
@@ -38,7 +38,7 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/10-概念课程/11-后端开发第一性原理` | 32 | 0 |
 | `docs/10-概念课程/README.md` | 1 | 0 |
 | `docs/templates` | 9 | 9 |
-| **Total** | **417** | **234** |
+| **Total** | **417** | **240** |
 
 ## File map
 
@@ -242,12 +242,12 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/10-概念课程/01-LLM与GenAI基础/04-Transformer直觉.md` | [`en/docs/10-concept-courses/01-llm-and-genai-fundamentals/04-transformer-intuition.md`](docs/10-concept-courses/01-llm-and-genai-fundamentals/04-transformer-intuition.md) | Transformer intuition |
 | `docs/10-概念课程/01-LLM与GenAI基础/05-Attention与Self-Attention.md` | [`en/docs/10-concept-courses/01-llm-and-genai-fundamentals/05-attention-and-self-attention.md`](docs/10-concept-courses/01-llm-and-genai-fundamentals/05-attention-and-self-attention.md) | Attention and self-attention |
 | `docs/10-概念课程/01-LLM与GenAI基础/06-RoPE与位置编码.md` | [`en/docs/10-concept-courses/01-llm-and-genai-fundamentals/06-rope-and-positional-encoding.md`](docs/10-concept-courses/01-llm-and-genai-fundamentals/06-rope-and-positional-encoding.md) | RoPE and positional encoding |
-| `docs/10-概念课程/01-LLM与GenAI基础/07-Temperature-Top-p与采样.md` | `en/docs/10-concept-courses/01-llm-and-genai-fundamentals/07-temperature-top-p-and-sampling.md` | not translated yet |
-| `docs/10-概念课程/01-LLM与GenAI基础/08-约束解码Constrained-Decoding.md` | `en/docs/10-concept-courses/01-llm-and-genai-fundamentals/08-constrained-decoding.md` | not translated yet |
-| `docs/10-概念课程/01-LLM与GenAI基础/09-Prompt工程.md` | `en/docs/10-concept-courses/01-llm-and-genai-fundamentals/09-prompt-engineering.md` | not translated yet |
-| `docs/10-概念课程/01-LLM与GenAI基础/10-思维链CoT.md` | `en/docs/10-concept-courses/01-llm-and-genai-fundamentals/10-chain-of-thought.md` | not translated yet |
-| `docs/10-概念课程/01-LLM与GenAI基础/11-LLM为何幻觉.md` | `en/docs/10-concept-courses/01-llm-and-genai-fundamentals/11-why-llms-hallucinate.md` | not translated yet |
-| `docs/10-概念课程/01-LLM与GenAI基础/12-微调vs-RAG-vs-Prompt.md` | `en/docs/10-concept-courses/01-llm-and-genai-fundamentals/12-fine-tuning-vs-rag-vs-prompt.md` | not translated yet |
+| `docs/10-概念课程/01-LLM与GenAI基础/07-Temperature-Top-p与采样.md` | [`en/docs/10-concept-courses/01-llm-and-genai-fundamentals/07-temperature-top-p-and-sampling.md`](docs/10-concept-courses/01-llm-and-genai-fundamentals/07-temperature-top-p-and-sampling.md) | Temperature, Top-p, and sampling |
+| `docs/10-概念课程/01-LLM与GenAI基础/08-约束解码Constrained-Decoding.md` | [`en/docs/10-concept-courses/01-llm-and-genai-fundamentals/08-constrained-decoding.md`](docs/10-concept-courses/01-llm-and-genai-fundamentals/08-constrained-decoding.md) | Constrained Decoding |
+| `docs/10-概念课程/01-LLM与GenAI基础/09-Prompt工程.md` | [`en/docs/10-concept-courses/01-llm-and-genai-fundamentals/09-prompt-engineering.md`](docs/10-concept-courses/01-llm-and-genai-fundamentals/09-prompt-engineering.md) | Prompt Engineering |
+| `docs/10-概念课程/01-LLM与GenAI基础/10-思维链CoT.md` | [`en/docs/10-concept-courses/01-llm-and-genai-fundamentals/10-chain-of-thought.md`](docs/10-concept-courses/01-llm-and-genai-fundamentals/10-chain-of-thought.md) | Chain-of-Thought (CoT) |
+| `docs/10-概念课程/01-LLM与GenAI基础/11-LLM为何幻觉.md` | [`en/docs/10-concept-courses/01-llm-and-genai-fundamentals/11-why-llms-hallucinate.md`](docs/10-concept-courses/01-llm-and-genai-fundamentals/11-why-llms-hallucinate.md) | Why LLMs hallucinate |
+| `docs/10-概念课程/01-LLM与GenAI基础/12-微调vs-RAG-vs-Prompt.md` | [`en/docs/10-concept-courses/01-llm-and-genai-fundamentals/12-fine-tuning-vs-rag-vs-prompt.md`](docs/10-concept-courses/01-llm-and-genai-fundamentals/12-fine-tuning-vs-rag-vs-prompt.md) | Fine-tuning vs RAG vs Prompt |
 | `docs/10-概念课程/01-LLM与GenAI基础/13-RLHF对齐.md` | [`en/docs/10-concept-courses/01-llm-and-genai-fundamentals/13-rlhf-alignment.md`](docs/10-concept-courses/01-llm-and-genai-fundamentals/13-rlhf-alignment.md) | RLHF alignment |
 | `docs/10-概念课程/01-LLM与GenAI基础/14-奖励模型Reward-Models.md` | [`en/docs/10-concept-courses/01-llm-and-genai-fundamentals/14-reward-models.md`](docs/10-concept-courses/01-llm-and-genai-fundamentals/14-reward-models.md) | Reward models |
 | `docs/10-概念课程/01-LLM与GenAI基础/15-Constitutional-AI与RLAIF.md` | [`en/docs/10-concept-courses/01-llm-and-genai-fundamentals/15-constitutional-ai-and-rlaif.md`](docs/10-concept-courses/01-llm-and-genai-fundamentals/15-constitutional-ai-and-rlaif.md) | Constitutional AI and RLAIF |
