@@ -2,7 +2,7 @@
 # Discovery interview notes
 
 > One per Discover interview. Send it out the same day and ask the counterpart to confirm within 48 hours.  
-> For the outline, see [Discovery interview outline](../../../docs/08-工具箱与清单/发现访谈提纲.md).
+> For the outline, see [Discovery interview outline](../08-toolbox-and-checklists/discovery-interview-outline.md).
 
 ---
 
