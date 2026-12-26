@@ -21,8 +21,8 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/09-面试题/06-ML基础设施与Serving` | 20 | 20 |
 | `docs/09-面试题/08-AI安全隐私与治理` | 20 | 20 |
 | `docs/09-面试题/1.LLM和AI基础` | 20 | 20 |
-| `docs/09-面试题/10.客户面手艺` | 21 | 15 |
-| `docs/09-面试题/2.RAG和Agent系统` | 20 | 0 |
+| `docs/09-面试题/10.客户面手艺` | 21 | 21 |
+| `docs/09-面试题/2.RAG和Agent系统` | 20 | 8 |
 | `docs/09-面试题/4.生产系统设计` | 12 | 0 |
 | `docs/09-面试题/README.md` | 1 | 1 |
 | `docs/10-概念课程/01-LLM与GenAI基础` | 33 | 1 |
@@ -38,7 +38,7 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/10-概念课程/11-后端开发第一性原理` | 32 | 0 |
 | `docs/10-概念课程/README.md` | 1 | 0 |
 | `docs/templates` | 9 | 9 |
-| **Total** | **417** | **164** |
+| **Total** | **417** | **178** |
 
 ## File map
 
@@ -188,12 +188,12 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/09-面试题/10.客户面手艺/12.解释rag.md` | [`en/docs/09-interview-questions/10-client-facing-craft/12-explaining-rag.md`](docs/09-interview-questions/10-client-facing-craft/12-explaining-rag.md) | Explain RAG to our Chief Legal Officer in two minutes. She is sharp, extremely busy, and… |
 | `docs/09-面试题/10.客户面手艺/13.解决幻觉.md` | [`en/docs/09-interview-questions/10-client-facing-craft/13-fixing-hallucinations.md`](docs/09-interview-questions/10-client-facing-craft/13-fixing-hallucinations.md) | Role-play scenario: a CTO tells you, “We tried GPT last year and it hallucinated all over… |
 | `docs/09-面试题/10.客户面手艺/14.校准式诚信.md` | [`en/docs/09-interview-questions/10-client-facing-craft/14-calibrated-honesty.md`](docs/09-interview-questions/10-client-facing-craft/14-calibrated-honesty.md) | An executive asks you point-blank: “Can it be 100% accurate?” You must answer without lyi… |
-| `docs/09-面试题/10.客户面手艺/15.准确率.md` | `en/docs/09-interview-questions/10-client-facing-craft/15-accuracy-expectations.md` | not translated yet |
-| `docs/09-面试题/10.客户面手艺/16.差不多就行.md` | `en/docs/09-interview-questions/10-client-facing-craft/16-good-enough-is-fine.md` | not translated yet |
-| `docs/09-面试题/10.客户面手艺/17.三十个应用场景挑落地项目.md` | `en/docs/09-interview-questions/10-client-facing-craft/17-picking-projects-from-30-use-cases.md` | not translated yet |
-| `docs/09-面试题/10.客户面手艺/18.专业术语进度同步.md` | `en/docs/09-interview-questions/10-client-facing-craft/18-jargon-and-progress-updates.md` | not translated yet |
-| `docs/09-面试题/10.客户面手艺/19.演示崩溃解释.md` | `en/docs/09-interview-questions/10-client-facing-craft/19-explaining-a-demo-crash.md` | not translated yet |
-| `docs/09-面试题/10.客户面手艺/2.为啥选择FDE.md` | `en/docs/09-interview-questions/10-client-facing-craft/2-why-choose-fde.md` | not translated yet |
+| `docs/09-面试题/10.客户面手艺/15.准确率.md` | [`en/docs/09-interview-questions/10-client-facing-craft/15-accuracy-expectations.md`](docs/09-interview-questions/10-client-facing-craft/15-accuracy-expectations.md) | An executive asks you point-blank: “Can it be 100% accurate?” You have to answer without… |
+| `docs/09-面试题/10.客户面手艺/16.差不多就行.md` | [`en/docs/09-interview-questions/10-client-facing-craft/16-good-enough-is-fine.md`](docs/09-interview-questions/10-client-facing-craft/16-good-enough-is-fine.md) | Your customer says the pilot just needs to be “good enough.” |
+| `docs/09-面试题/10.客户面手艺/17.三十个应用场景挑落地项目.md` | [`en/docs/09-interview-questions/10-client-facing-craft/17-picking-projects-from-30-use-cases.md`](docs/09-interview-questions/10-client-facing-craft/17-picking-projects-from-30-use-cases.md) | A customer brings 30 AI use cases. Design the workshop that picks the first one to implem… |
+| `docs/09-面试题/10.客户面手艺/18.专业术语进度同步.md` | [`en/docs/09-interview-questions/10-client-facing-craft/18-jargon-and-progress-updates.md`](docs/09-interview-questions/10-client-facing-craft/18-jargon-and-progress-updates.md) | Here is a jargon-heavy engineer's progress update. |
+| `docs/09-面试题/10.客户面手艺/19.演示崩溃解释.md` | [`en/docs/09-interview-questions/10-client-facing-craft/19-explaining-a-demo-crash.md`](docs/09-interview-questions/10-client-facing-craft/19-explaining-a-demo-crash.md) | Question: your demo crashes midway through a customer presentation. What do you do in the… |
+| `docs/09-面试题/10.客户面手艺/2.为啥选择FDE.md` | [`en/docs/09-interview-questions/10-client-facing-craft/2-why-choose-fde.md`](docs/09-interview-questions/10-client-facing-craft/2-why-choose-fde.md) | Why choose a client-facing role instead of a pure engineering role? Convince me you will… |
 | `docs/09-面试题/10.客户面手艺/20.rag和微调选择.md` | [`en/docs/09-interview-questions/10-client-facing-craft/20-rag-or-fine-tuning.md`](docs/09-interview-questions/10-client-facing-craft/20-rag-or-fine-tuning.md) | — |
 | `docs/09-面试题/10.客户面手艺/21.范围外需求.md` | [`en/docs/09-interview-questions/10-client-facing-craft/21-out-of-scope-requests.md`](docs/09-interview-questions/10-client-facing-craft/21-out-of-scope-requests.md) | You are alone at the client site. The client asks for something out of scope, and your te… |
 | `docs/09-面试题/10.客户面手艺/3.长期出差.md` | [`en/docs/09-interview-questions/10-client-facing-craft/3-long-term-business-travel.md`](docs/09-interview-questions/10-client-facing-craft/3-long-term-business-travel.md) | This role involves 50%-75% travel, sometimes several consecutive weeks on-site at the cli… |
@@ -215,14 +215,14 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/09-面试题/2.RAG和Agent系统/19.摄取多个数据源支持批量增删.md` | `en/docs/09-interview-questions/2-rag-and-agent-systems/19-multi-source-ingestion-batch-updates.md` | not translated yet |
 | `docs/09-面试题/2.RAG和Agent系统/2.分块.md` | `en/docs/09-interview-questions/2-rag-and-agent-systems/2-chunking.md` | not translated yet |
 | `docs/09-面试题/2.RAG和Agent系统/20.设计评估框架.md` | `en/docs/09-interview-questions/2-rag-and-agent-systems/20-designing-eval-framework.md` | not translated yet |
-| `docs/09-面试题/2.RAG和Agent系统/21.千万级带用户权限rag.md` | `en/docs/09-interview-questions/2-rag-and-agent-systems/21-rag-with-user-permissions-at-scale.md` | not translated yet |
-| `docs/09-面试题/2.RAG和Agent系统/3.向量搜索vs关键词搜索.md` | `en/docs/09-interview-questions/2-rag-and-agent-systems/3-vector-vs-keyword-search.md` | not translated yet |
-| `docs/09-面试题/2.RAG和Agent系统/4.什么时候不需要构建agent.md` | `en/docs/09-interview-questions/2-rag-and-agent-systems/4-when-you-dont-need-an-agent.md` | not translated yet |
-| `docs/09-面试题/2.RAG和Agent系统/5.rag系统评估.md` | `en/docs/09-interview-questions/2-rag-and-agent-systems/5-evaluating-rag-systems.md` | not translated yet |
-| `docs/09-面试题/2.RAG和Agent系统/6.复杂pdf分块.md` | `en/docs/09-interview-questions/2-rag-and-agent-systems/6-chunking-complex-pdfs.md` | not translated yet |
-| `docs/09-面试题/2.RAG和Agent系统/7.设计混合检索.md` | `en/docs/09-interview-questions/2-rag-and-agent-systems/7-designing-hybrid-retrieval.md` | not translated yet |
-| `docs/09-面试题/2.RAG和Agent系统/8.诊断准确率只有60的rag.md` | `en/docs/09-interview-questions/2-rag-and-agent-systems/8-diagnosing-rag-at-60-accuracy.md` | not translated yet |
-| `docs/09-面试题/2.RAG和Agent系统/9.行业术语导致检索失败.md` | `en/docs/09-interview-questions/2-rag-and-agent-systems/9-jargon-breaking-retrieval.md` | not translated yet |
+| `docs/09-面试题/2.RAG和Agent系统/21.千万级带用户权限rag.md` | [`en/docs/09-interview-questions/2-rag-and-agent-systems/21-rag-with-user-permissions-at-scale.md`](docs/09-interview-questions/2-rag-and-agent-systems/21-rag-with-user-permissions-at-scale.md) | Design a RAG system that serves tens of millions of documents with per-user access contro… |
+| `docs/09-面试题/2.RAG和Agent系统/3.向量搜索vs关键词搜索.md` | [`en/docs/09-interview-questions/2-rag-and-agent-systems/3-vector-vs-keyword-search.md`](docs/09-interview-questions/2-rag-and-agent-systems/3-vector-vs-keyword-search.md) | Keyword search vs vector search: what do the two actually deliver in a RAG system? |
+| `docs/09-面试题/2.RAG和Agent系统/4.什么时候不需要构建agent.md` | [`en/docs/09-interview-questions/2-rag-and-agent-systems/4-when-you-dont-need-an-agent.md`](docs/09-interview-questions/2-rag-and-agent-systems/4-when-you-dont-need-an-agent.md) | When should you not use an agent? Making the case against building one |
+| `docs/09-面试题/2.RAG和Agent系统/5.rag系统评估.md` | [`en/docs/09-interview-questions/2-rag-and-agent-systems/5-evaluating-rag-systems.md`](docs/09-interview-questions/2-rag-and-agent-systems/5-evaluating-rag-systems.md) | Before letting a customer launch a RAG system, how would you evaluate it? |
+| `docs/09-面试题/2.RAG和Agent系统/6.复杂pdf分块.md` | [`en/docs/09-interview-questions/2-rag-and-agent-systems/6-chunking-complex-pdfs.md`](docs/09-interview-questions/2-rag-and-agent-systems/6-chunking-complex-pdfs.md) | How would you chunk text from contracts, Slack threads, and table-heavy PDFs: one pipelin… |
+| `docs/09-面试题/2.RAG和Agent系统/7.设计混合检索.md` | [`en/docs/09-interview-questions/2-rag-and-agent-systems/7-designing-hybrid-retrieval.md`](docs/09-interview-questions/2-rag-and-agent-systems/7-designing-hybrid-retrieval.md) | Design a hybrid retrieval stack: BM25, vector retrieval, and a reranker. What does each s… |
+| `docs/09-面试题/2.RAG和Agent系统/8.诊断准确率只有60的rag.md` | [`en/docs/09-interview-questions/2-rag-and-agent-systems/8-diagnosing-rag-at-60-accuracy.md`](docs/09-interview-questions/2-rag-and-agent-systems/8-diagnosing-rag-at-60-accuracy.md) | A customer's RAG pilot answers only 60% of questions correctly. Diagnose the root cause |
+| `docs/09-面试题/2.RAG和Agent系统/9.行业术语导致检索失败.md` | [`en/docs/09-interview-questions/2-rag-and-agent-systems/9-jargon-breaking-retrieval.md`](docs/09-interview-questions/2-rag-and-agent-systems/9-jargon-breaking-retrieval.md) | The customer's internal jargon is breaking retrieval. Fine-tune the embedding model, add… |
 | `docs/09-面试题/4.生产系统设计/1.为个性化信息流设计排序模型.md` | `en/docs/09-interview-questions/4-production-system-design/1-personalized-feed-ranking-model.md` | not translated yet |
 | `docs/09-面试题/4.生产系统设计/10.为在线课程设计搜索引擎.md` | `en/docs/09-interview-questions/4-production-system-design/10-online-course-search-engine.md` | not translated yet |
 | `docs/09-面试题/4.生产系统设计/11.为短视频信息流设计排序系统.md` | `en/docs/09-interview-questions/4-production-system-design/11-short-video-feed-ranking-system.md` | not translated yet |

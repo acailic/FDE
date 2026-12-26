@@ -9,11 +9,11 @@ It does not just cover models and demos; it spans the complete path of an AI pro
 
 > **Understand the business → model and decompose → deliver the AI system → verify the results → keep the customer using it**
 
-[Read online](https://vangong1999.github.io/FDE/) · [The four-week career-change path](https://vangong1999.github.io/FDE/#/docs/00-导读/学习路径-转岗者.md) · [Interview question bank](https://vangong1999.github.io/FDE/#/docs/09-面试题/README.md) · [Contributing guide](../CONTRIBUTING.md)
+[Read online (Chinese site)](https://vangong1999.github.io/FDE/) · [The four-week career-change path](./docs/00-getting-started/learning-path-career-changers.md) · [Interview question bank](./docs/09-interview-questions/README.md) · [Contributing guide](../CONTRIBUTING.md)
 
 On [**X @huahua11022**](https://x.com/huahua11022) I share cutting-edge AI news, AI agent development, and AI Infra practice, and talk about open source projects and enterprise AI-in-production cases. Follow along!
 
-If you are moving from backend / full-stack work into FDE, Applied AI, Solutions Engineer, or AI Architect roles, this repository can serve as a Chinese-language learning path, delivery handbook, and interview training ground.
+If you are moving from backend / full-stack work into FDE, Applied AI, Solutions Engineer, or AI Architect roles, this repository can serve as a learning path, delivery handbook, and interview training ground.
 
 ## Why it is worth bookmarking
 
@@ -108,6 +108,8 @@ npm run build
 ```
 
 If you only want to read the content, just open [the online site](https://vangong1999.github.io/FDE/) — no dependencies needed.
+
+The English edition is not on that site yet: read it on GitHub under `en/`, or serve the repository root (for example `python3 -m http.server 3000`) and open `en/` — it is a docsify page with its own sidebar.
 
 ## How to contribute
 
