@@ -21,7 +21,7 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/09-面试题/06-ML基础设施与Serving` | 20 | 20 |
 | `docs/09-面试题/08-AI安全隐私与治理` | 20 | 20 |
 | `docs/09-面试题/1.LLM和AI基础` | 20 | 20 |
-| `docs/09-面试题/10.客户面手艺` | 21 | 9 |
+| `docs/09-面试题/10.客户面手艺` | 21 | 15 |
 | `docs/09-面试题/2.RAG和Agent系统` | 20 | 0 |
 | `docs/09-面试题/4.生产系统设计` | 12 | 0 |
 | `docs/09-面试题/README.md` | 1 | 1 |
@@ -38,7 +38,7 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/10-概念课程/11-后端开发第一性原理` | 32 | 0 |
 | `docs/10-概念课程/README.md` | 1 | 0 |
 | `docs/templates` | 9 | 9 |
-| **Total** | **417** | **158** |
+| **Total** | **417** | **164** |
 
 ## File map
 
@@ -194,12 +194,12 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/09-面试题/10.客户面手艺/18.专业术语进度同步.md` | `en/docs/09-interview-questions/10-client-facing-craft/18-jargon-and-progress-updates.md` | not translated yet |
 | `docs/09-面试题/10.客户面手艺/19.演示崩溃解释.md` | `en/docs/09-interview-questions/10-client-facing-craft/19-explaining-a-demo-crash.md` | not translated yet |
 | `docs/09-面试题/10.客户面手艺/2.为啥选择FDE.md` | `en/docs/09-interview-questions/10-client-facing-craft/2-why-choose-fde.md` | not translated yet |
-| `docs/09-面试题/10.客户面手艺/20.rag和微调选择.md` | `en/docs/09-interview-questions/10-client-facing-craft/20-rag-or-fine-tuning.md` | not translated yet |
-| `docs/09-面试题/10.客户面手艺/21.范围外需求.md` | `en/docs/09-interview-questions/10-client-facing-craft/21-out-of-scope-requests.md` | not translated yet |
-| `docs/09-面试题/10.客户面手艺/3.长期出差.md` | `en/docs/09-interview-questions/10-client-facing-craft/3-long-term-business-travel.md` | not translated yet |
-| `docs/09-面试题/10.客户面手艺/4.几天交付.md` | `en/docs/09-interview-questions/10-client-facing-craft/4-delivering-in-days.md` | not translated yet |
-| `docs/09-面试题/10.客户面手艺/5.快速学习.md` | `en/docs/09-interview-questions/10-client-facing-craft/5-learning-fast.md` | not translated yet |
-| `docs/09-面试题/10.客户面手艺/6.最严重的事故.md` | `en/docs/09-interview-questions/10-client-facing-craft/6-worst-incident.md` | not translated yet |
+| `docs/09-面试题/10.客户面手艺/20.rag和微调选择.md` | [`en/docs/09-interview-questions/10-client-facing-craft/20-rag-or-fine-tuning.md`](docs/09-interview-questions/10-client-facing-craft/20-rag-or-fine-tuning.md) | — |
+| `docs/09-面试题/10.客户面手艺/21.范围外需求.md` | [`en/docs/09-interview-questions/10-client-facing-craft/21-out-of-scope-requests.md`](docs/09-interview-questions/10-client-facing-craft/21-out-of-scope-requests.md) | You are alone at the client site. The client asks for something out of scope, and your te… |
+| `docs/09-面试题/10.客户面手艺/3.长期出差.md` | [`en/docs/09-interview-questions/10-client-facing-craft/3-long-term-business-travel.md`](docs/09-interview-questions/10-client-facing-craft/3-long-term-business-travel.md) | This role involves 50%-75% travel, sometimes several consecutive weeks on-site at the cli… |
+| `docs/09-面试题/10.客户面手艺/4.几天交付.md` | [`en/docs/09-interview-questions/10-client-facing-craft/4-delivering-in-days.md`](docs/09-interview-questions/10-client-facing-craft/4-delivering-in-days.md) | Question: tell me about a time you delivered in days what would normally take months. Wha… |
+| `docs/09-面试题/10.客户面手艺/5.快速学习.md` | [`en/docs/09-interview-questions/10-client-facing-craft/5-learning-fast.md`](docs/09-interview-questions/10-client-facing-craft/5-learning-fast.md) | Question: tell me how you learn an unfamiliar domain quickly. How fast do you learn, and… |
+| `docs/09-面试题/10.客户面手艺/6.最严重的事故.md` | [`en/docs/09-interview-questions/10-client-facing-craft/6-worst-incident.md`](docs/09-interview-questions/10-client-facing-craft/6-worst-incident.md) | Describe the worst production incident you have encountered at a client site. What did yo… |
 | `docs/09-面试题/10.客户面手艺/7.对客户说不.md` | [`en/docs/09-interview-questions/10-client-facing-craft/7-saying-no-to-customers.md`](docs/09-interview-questions/10-client-facing-craft/7-saying-no-to-customers.md) | Tell me about a time you said “no” to a customer, and the customer later thanked you for… |
 | `docs/09-面试题/10.客户面手艺/8.失败的项目.md` | [`en/docs/09-interview-questions/10-client-facing-craft/8-failed-project.md`](docs/09-interview-questions/10-client-facing-craft/8-failed-project.md) | 08 Tell me about a failed project. Whose fault was it? |
 | `docs/09-面试题/10.客户面手艺/9.token计算.md` | [`en/docs/09-interview-questions/10-client-facing-craft/9-token-counting.md`](docs/09-interview-questions/10-client-facing-craft/9-token-counting.md) | Estimation: how many large language model (LLM) tokens does a Fortune 500 customer-suppor… |

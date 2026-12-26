@@ -224,10 +224,10 @@
 * [10. Client-facing craft](/en/docs/09-interview-questions/README.md#_10-client-facing-craft)
   * [Tell me about the most ambiguous, ill-defined project you ever…](/en/docs/09-interview-questions/10-client-facing-craft/1-first-week-on-the-job.md)
   * [02 （待补） (pending)](/docs/09-面试题/10.客户面手艺/2.为啥选择FDE.md)
-  * [03 （待补） (pending)](/docs/09-面试题/10.客户面手艺/3.长期出差.md)
-  * [04 讲一次你在短短几天内交付了本需要数月才能完成的成果的经历。你做了哪些取舍、是如何做出这些取舍判断的？ (pending)](/docs/09-面试题/10.客户面手艺/4.几天交付.md)
-  * [05 说说你如何快速学习一个陌生领域。学习速度如何，你又是如何验证自己真的理解了该领域？ (pending)](/docs/09-面试题/10.客户面手艺/5.快速学习.md)
-  * [06 描述你在客户现场遇到过最严重的生产事故。你告知了他们什么内容，以及何时告知？ (pending)](/docs/09-面试题/10.客户面手艺/6.最严重的事故.md)
+  * [This role involves 50%-75% travel, sometimes several consecutiv…](/en/docs/09-interview-questions/10-client-facing-craft/3-long-term-business-travel.md)
+  * [Question: tell me about a time you delivered in days what would…](/en/docs/09-interview-questions/10-client-facing-craft/4-delivering-in-days.md)
+  * [Question: tell me how you learn an unfamiliar domain quickly. H…](/en/docs/09-interview-questions/10-client-facing-craft/5-learning-fast.md)
+  * [Describe the worst production incident you have encountered at…](/en/docs/09-interview-questions/10-client-facing-craft/6-worst-incident.md)
   * [Tell me about a time you said “no” to a customer, and the custo…](/en/docs/09-interview-questions/10-client-facing-craft/7-saying-no-to-customers.md)
   * [08 Tell me about a failed project. Whose fault was it?](/en/docs/09-interview-questions/10-client-facing-craft/8-failed-project.md)
   * [Estimation: how many large language model (LLM) tokens does a F…](/en/docs/09-interview-questions/10-client-facing-craft/9-token-counting.md)
@@ -241,8 +241,8 @@
   * [17 客户带来30个AI应用场景。你来设计一场研讨会，从中选出第一个落地项目。 (pending)](/docs/09-面试题/10.客户面手艺/17.三十个应用场景挑落地项目.md)
   * [18 这里是一份满是专业术语的工程师进度同步。把它改写为发给指导委员会的邮件。 (pending)](/docs/09-面试题/10.客户面手艺/18.专业术语进度同步.md)
   * [19 向客户演示产品的中途，演示突然崩溃了。在现场你会怎么做？ (pending)](/docs/09-面试题/10.客户面手艺/19.演示崩溃解释.md)
-  * [20 客户执意要做微调（fine-tuning），但检索增强生成（RAG）明显更适配场景，且客户不肯让步。如果你是可信赖的顾问或者供应商，你会怎么做？ (pending)](/docs/09-面试题/10.客户面手艺/20.rag和微调选择.md)
-  * [21 你独自在客户现场。客户提出了范围之外的需求，而你的团队在另一个时区，此刻正在休息。现在就要做出决定。 (pending)](/docs/09-面试题/10.客户面手艺/21.范围外需求.md)
+  * [20 客户执意要做微调（fine-tuning），但检索增强生成（RAG）明显更适配场景，且客户不肯让步。如果你是可信赖的顾问…](/en/docs/09-interview-questions/10-client-facing-craft/20-rag-or-fine-tuning.md)
+  * [You are alone at the client site. The client asks for something…](/en/docs/09-interview-questions/10-client-facing-craft/21-out-of-scope-requests.md)
 
 
 **10 Concept courses**
@@ -357,7 +357,7 @@
 
 **Other (Chinese)**
 
-* [The FDE knowledge base: getting AI actually delivered to the bu…](/en/README.md)
+* [Feedback and discussion](/en/README.md#feedback-and-discussion)
 * [贡献指南 (中文)](/CONTRIBUTING.md)
 * [引用总表 (中文)](/references/sources.md)
 
