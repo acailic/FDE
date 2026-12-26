@@ -37,8 +37,8 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/10-概念课程/10-客户面手艺` | 9 | 0 |
 | `docs/10-概念课程/11-后端开发第一性原理` | 32 | 0 |
 | `docs/10-概念课程/README.md` | 1 | 0 |
-| `docs/templates` | 9 | 4 |
-| **Total** | **417** | **85** |
+| `docs/templates` | 9 | 9 |
+| **Total** | **417** | **90** |
 
 ## File map
 
@@ -452,12 +452,12 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/10-概念课程/11-后端开发第一性原理/31-后端工程师的DevOps.md` | `en/docs/10-concept-courses/11-backend-development-first-principles/31-devops-for-backend-engineers.md` | not translated yet |
 | `docs/10-概念课程/11-后端开发第一性原理/README.md` | `en/docs/10-concept-courses/11-backend-development-first-principles/README.md` | not translated yet |
 | `docs/10-概念课程/README.md` | `en/docs/10-concept-courses/README.md` | not translated yet |
-| `docs/templates/Go-Live检查表.md` | `en/docs/templates/go-live-checklist.md` | not translated yet |
-| `docs/templates/POC验收表.md` | `en/docs/templates/poc-acceptance-form.md` | not translated yet |
-| `docs/templates/决策备忘录.md` | `en/docs/templates/decision-memo.md` | not translated yet |
+| `docs/templates/Go-Live检查表.md` | [`en/docs/templates/go-live-checklist.md`](docs/templates/go-live-checklist.md) | Go-Live checklist (fill-in version) |
+| `docs/templates/POC验收表.md` | [`en/docs/templates/poc-acceptance-form.md`](docs/templates/poc-acceptance-form.md) | POC acceptance form (fill-in version) |
+| `docs/templates/决策备忘录.md` | [`en/docs/templates/decision-memo.md`](docs/templates/decision-memo.md) | Decision memo |
 | `docs/templates/发现访谈纪要.md` | [`en/docs/templates/discovery-interview-notes.md`](docs/templates/discovery-interview-notes.md) | Discovery interview notes |
-| `docs/templates/周报.md` | `en/docs/templates/weekly-report.md` | not translated yet |
-| `docs/templates/技术范围PRD.md` | `en/docs/templates/tech-scope-prd.md` | not translated yet |
+| `docs/templates/周报.md` | [`en/docs/templates/weekly-report.md`](docs/templates/weekly-report.md) | Weekly report |
+| `docs/templates/技术范围PRD.md` | [`en/docs/templates/tech-scope-prd.md`](docs/templates/tech-scope-prd.md) | Technical scope document: (feature name) |
 | `docs/templates/现场勘察SiteSurvey.md` | [`en/docs/templates/site-survey.md`](docs/templates/site-survey.md) | Site survey: (customer) - (project) |
 | `docs/templates/问题陈述.md` | [`en/docs/templates/problem-statement.md`](docs/templates/problem-statement.md) | Problem statement |
 | `docs/templates/高管周报WES.md` | [`en/docs/templates/executive-weekly-report-wes.md`](docs/templates/executive-weekly-report-wes.md) | Executive weekly report WES: (project name) |
