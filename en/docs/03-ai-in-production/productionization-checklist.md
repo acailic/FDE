@@ -135,7 +135,7 @@ Then move into [Review](../02-delivery-methodology/discover-design-deploy-review
 
 ## 11. Going deeper with the concept courses (optional)
 
-The checklist leans toward "gates"; for mechanism details see [10 Concept courses · Production system design](../10-concept-courses/04-production-system-design/README.md) and [MLOps](../../../docs/10-概念课程/05-MLOps与生命周期/README.md):
+The checklist leans toward "gates"; for mechanism details see [10 Concept courses · Production system design](../10-concept-courses/04-production-system-design/README.md) and [MLOps](../10-concept-courses/05-mlops-and-lifecycle/README.md):
 
 | Checklist concern | Concept course |
 |------------|--------|
@@ -143,7 +143,7 @@ The checklist leans toward "gates"; for mechanism details see [10 Concept course
 | Cost | [02 AI cost and unit economics](../10-concept-courses/04-production-system-design/02-ai-cost-and-unit-economics.md) |
 | Observability / latency | [06](../10-concept-courses/04-production-system-design/06-ai-system-observability.md) · [07](../10-concept-courses/04-production-system-design/07-latency-optimization.md) |
 | Self-hosting / air-gapped | [08 VPC and air-gapped deployment](../10-concept-courses/04-production-system-design/08-vpc-and-air-gapped-deployment.md) |
-| Drift / monitoring / CI gates | [05 The MLOps track](../../../docs/10-概念课程/05-MLOps与生命周期/README.md) |
+| Drift / monitoring / CI gates | [05 The MLOps track](../10-concept-courses/05-mlops-and-lifecycle/README.md) |
 
 ## References and sources
 
