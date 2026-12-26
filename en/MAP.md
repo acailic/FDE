@@ -22,7 +22,7 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/09-面试题/08-AI安全隐私与治理` | 20 | 20 |
 | `docs/09-面试题/1.LLM和AI基础` | 20 | 20 |
 | `docs/09-面试题/10.客户面手艺` | 21 | 21 |
-| `docs/09-面试题/2.RAG和Agent系统` | 20 | 8 |
+| `docs/09-面试题/2.RAG和Agent系统` | 20 | 14 |
 | `docs/09-面试题/4.生产系统设计` | 12 | 0 |
 | `docs/09-面试题/README.md` | 1 | 1 |
 | `docs/10-概念课程/01-LLM与GenAI基础` | 33 | 1 |
@@ -38,7 +38,7 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/10-概念课程/11-后端开发第一性原理` | 32 | 0 |
 | `docs/10-概念课程/README.md` | 1 | 0 |
 | `docs/templates` | 9 | 9 |
-| **Total** | **417** | **178** |
+| **Total** | **417** | **184** |
 
 ## File map
 
@@ -203,12 +203,12 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/09-面试题/10.客户面手艺/7.对客户说不.md` | [`en/docs/09-interview-questions/10-client-facing-craft/7-saying-no-to-customers.md`](docs/09-interview-questions/10-client-facing-craft/7-saying-no-to-customers.md) | Tell me about a time you said “no” to a customer, and the customer later thanked you for… |
 | `docs/09-面试题/10.客户面手艺/8.失败的项目.md` | [`en/docs/09-interview-questions/10-client-facing-craft/8-failed-project.md`](docs/09-interview-questions/10-client-facing-craft/8-failed-project.md) | 08 Tell me about a failed project. Whose fault was it? |
 | `docs/09-面试题/10.客户面手艺/9.token计算.md` | [`en/docs/09-interview-questions/10-client-facing-craft/9-token-counting.md`](docs/09-interview-questions/10-client-facing-craft/9-token-counting.md) | Estimation: how many large language model (LLM) tokens does a Fortune 500 customer-suppor… |
-| `docs/09-面试题/2.RAG和Agent系统/1.RAG流水线.md` | `en/docs/09-interview-questions/2-rag-and-agent-systems/1-rag-pipeline.md` | not translated yet |
-| `docs/09-面试题/2.RAG和Agent系统/10.设计订单查询和退货工具代理设计.md` | `en/docs/09-interview-questions/2-rag-and-agent-systems/10-order-lookup-and-returns-agent-tools.md` | not translated yet |
-| `docs/09-面试题/2.RAG和Agent系统/11.设计防护护栏.md` | `en/docs/09-interview-questions/2-rag-and-agent-systems/11-designing-guardrails.md` | not translated yet |
-| `docs/09-面试题/2.RAG和Agent系统/13.流式交互设计.md` | `en/docs/09-interview-questions/2-rag-and-agent-systems/13-streaming-interaction-design.md` | not translated yet |
-| `docs/09-面试题/2.RAG和Agent系统/14.构建医疗领域问答系统.md` | `en/docs/09-interview-questions/2-rag-and-agent-systems/14-medical-qa-system.md` | not translated yet |
-| `docs/09-面试题/2.RAG和Agent系统/15.设计关联引用系统.md` | `en/docs/09-interview-questions/2-rag-and-agent-systems/15-designing-citation-system.md` | not translated yet |
+| `docs/09-面试题/2.RAG和Agent系统/1.RAG流水线.md` | [`en/docs/09-interview-questions/2-rag-and-agent-systems/1-rag-pipeline.md`](docs/09-interview-questions/2-rag-and-agent-systems/1-rag-pipeline.md) | A complete walkthrough of the RAG pipeline and the places where it usually breaks |
+| `docs/09-面试题/2.RAG和Agent系统/10.设计订单查询和退货工具代理设计.md` | [`en/docs/09-interview-questions/2-rag-and-agent-systems/10-order-lookup-and-returns-agent-tools.md`](docs/09-interview-questions/2-rag-and-agent-systems/10-order-lookup-and-returns-agent-tools.md) | Design a customer-service agent with order-status lookup and returns tools: how do you ke… |
+| `docs/09-面试题/2.RAG和Agent系统/11.设计防护护栏.md` | [`en/docs/09-interview-questions/2-rag-and-agent-systems/11-designing-guardrails.md`](docs/09-interview-questions/2-rag-and-agent-systems/11-designing-guardrails.md) | A brand wants an agent that never gives financial advice, keeps the brand voice, and neve… |
+| `docs/09-面试题/2.RAG和Agent系统/13.流式交互设计.md` | [`en/docs/09-interview-questions/2-rag-and-agent-systems/13-streaming-interaction-design.md`](docs/09-interview-questions/2-rag-and-agent-systems/13-streaming-interaction-design.md) | Your agent workflow takes 30 seconds. Design the streaming user interaction, including ha… |
+| `docs/09-面试题/2.RAG和Agent系统/14.构建医疗领域问答系统.md` | [`en/docs/09-interview-questions/2-rag-and-agent-systems/14-medical-qa-system.md`](docs/09-interview-questions/2-rag-and-agent-systems/14-medical-qa-system.md) | Build a document QA system for healthcare: a wrong answer is worse than no answer. How do… |
+| `docs/09-面试题/2.RAG和Agent系统/15.设计关联引用系统.md` | [`en/docs/09-interview-questions/2-rag-and-agent-systems/15-designing-citation-system.md`](docs/09-interview-questions/2-rag-and-agent-systems/15-designing-citation-system.md) | Every sentence the model outputs must tie back to a source passage: designing the citatio… |
 | `docs/09-面试题/2.RAG和Agent系统/16.设计文本转sql系统.md` | `en/docs/09-interview-questions/2-rag-and-agent-systems/16-designing-text-to-sql.md` | not translated yet |
 | `docs/09-面试题/2.RAG和Agent系统/17.MCP暴露给模型.md` | `en/docs/09-interview-questions/2-rag-and-agent-systems/17-exposing-mcp-to-the-model.md` | not translated yet |
 | `docs/09-面试题/2.RAG和Agent系统/18.批处理流水线处理1000条记录.md` | `en/docs/09-interview-questions/2-rag-and-agent-systems/18-batch-pipeline-1000-records.md` | not translated yet |

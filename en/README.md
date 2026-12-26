@@ -9,7 +9,7 @@ It does not just cover models and demos; it spans the complete path of an AI pro
 
 > **Understand the business → model and decompose → deliver the AI system → verify the results → keep the customer using it**
 
-[Read online (Chinese site)](https://vangong1999.github.io/FDE/) · [The four-week career-change path](./docs/00-getting-started/learning-path-career-changers.md) · [Interview question bank](./docs/09-interview-questions/README.md) · [Contributing guide](../CONTRIBUTING.md)
+[Read online (Chinese site)](https://vangong1999.github.io/FDE/) · [The four-week career-change path](./docs/00-getting-started/learning-path-career-changers.md) · [Interview question bank](./docs/09-interview-questions/README.md) · [Contributing guide (Chinese)](../CONTRIBUTING.md)
 
 On [**X @huahua11022**](https://x.com/huahua11022) I share cutting-edge AI news, AI agent development, and AI Infra practice, and talk about open source projects and enterprise AI-in-production cases. Follow along!
 
