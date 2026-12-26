@@ -12,7 +12,7 @@ Coverage map: Data Quality, Idempotent Pipelines, ETL vs ELT, Query Optimization
 | 03 | Idempotent data pipelines | [Idempotent data pipelines](./03-idempotent-data-pipeline.md) |
 | 04 | ETL vs ELT | [ETL vs ELT](./04-etl-vs-elt.md) |
 | 05 | Query optimization and execution plans | [Query optimization and execution plans](./05-query-optimization-and-execution-plans.md) |
-| 06 | CDC (change data capture) | [CDC (change data capture)](../../../../docs/10-概念课程/07-数据与SQL工程/06-CDC变更数据捕获.md) |
+| 06 | CDC (change data capture) | [CDC (change data capture)](./06-cdc-change-data-capture.md) |
 | 07 | Lakehouse, Delta, and the medallion architecture | [Lakehouse, Delta, and the medallion architecture](./07-lakehouse-delta-and-medallion-architecture.md) |
 | 08 | Batch vs streaming | [Batch vs streaming](./08-batch-vs-stream-processing.md) |
 | 09 | Dimensional modeling and SCD | [Dimensional modeling and SCD](./09-dimensional-modeling-and-scd.md) |
