@@ -127,7 +127,7 @@ A: Thresholds stop working: what should be blocked gets through, and everything 
 ## Related notes in this knowledge base
 
 - Concepts: [08 Constrained Decoding](./08-constrained-decoding.md), [27 Model routing and cascading](./27-model-routing-and-cascading.md), [30 Structured output and schema validation](./30-structured-output-and-schema-validation.md), [12 Fine-tuning vs RAG vs Prompt](./12-fine-tuning-vs-rag-vs-prompt.md)  
-- Evaluation: [Calibration and uncertainty](../../../../docs/10-概念课程/03-评测与ML基础/07-校准与不确定性.md), [Precision, recall, and F1](../../../../docs/10-概念课程/03-评测与ML基础/02-精确率召回率F1.md)  
+- Evaluation: [Calibration and uncertainty](../03-evaluation-and-ml-fundamentals/07-calibration-and-uncertainty.md), [Precision, recall, and F1](../03-evaluation-and-ml-fundamentals/02-precision-recall-f1.md)  
 - Interview questions: [18. How JSON breaks](../../09-interview-questions/1-llm-and-ai-fundamentals/18-json-breakage-issues.md), [10. Choosing classifier precision and recall](../../09-interview-questions/1-llm-and-ai-fundamentals/10-classifier-precision-vs-recall.md), [11. Prompt vs RAG vs fine-tuning](../../09-interview-questions/1-llm-and-ai-fundamentals/11-prompt-vs-rag-vs-fine-tuning.md)
 
 ---
