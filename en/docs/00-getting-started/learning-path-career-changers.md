@@ -24,7 +24,7 @@ Output: one page with "target role + target company type + my top three gaps."
 | Understand the day-to-day and the boundaries | [What is an FDE](../01-understanding-the-role/what-is-fde.md) | Write "a day in the life of an FDE" in your own words |
 | Company differences | [Company map and role differences](../01-understanding-the-role/company-map-and-role-differences.md) | A comparison table of target companies |
 | Competency triangle | [Capability model and growth path](../01-understanding-the-role/capability-model-and-growth-path.md) | A self-assessment radar (technical / client / product) |
-| Catch-up index | [05 Skill building](../../../docs/05-能力补强/README.md) | List 1–2 skills to catch up on beyond this week |
+| Catch-up index | [05 Skill building](../05-skill-building/README.md) | List 1–2 skills to catch up on beyond this week |
 
 **Acceptance**: you can explain to a friend why "an FDE is not a sales engineer, and not a pure backend engineer either."
 
@@ -86,7 +86,7 @@ Optional exercise (strongly recommended): build a minimal RAG or a tool-using Ag
 If time allows, don't rush into mass applications:
 
 1. **Build a demonstrable project**: with evals, a permissions explanation, cost/latency notes, and a rollout plan (aligned with the scoring dimensions of OpenAI-style take-homes)
-2. **Fill skill gaps**: start with [SSO and permissions](../05-skill-building/enterprise-sso-and-permission-model.md); read [Snowflake/Databricks](../05-skill-building/snowflake-and-databricks-in-the-field.md) and [change management](../../../docs/05-能力补强/变更管理与培训设计.md) as needed
+2. **Fill skill gaps**: start with [SSO and permissions](../05-skill-building/enterprise-sso-and-permission-model.md); read [Snowflake/Databricks](../05-skill-building/snowflake-and-databricks-in-the-field.md) and [change management](../05-skill-building/change-management-and-training-design.md) as needed
 3. **Read the close readings**: start with [Decomposition](../../../docs/07-外文精读/02-Decomposition面试框架与操练.md) plus the pieces on your target companies ([Palantir](../../../docs/07-外文精读/03-Palantir-FDSE面试指南.md) / [OpenAI](../../../docs/07-外文精读/04-OpenAI-FDE面试指南.md) / [Anthropic](../../../docs/07-外文精读/05-Anthropic-Applied-AI面试侧重点.md)); use [Exponent](../../../docs/07-外文精读/01-Exponent-FDE面试2026指南.md) as the map
 4. **Close-read 2 industry cases and speak a Decomposition**: pick the ones closest to your target role from the [06 case directory](../../../docs/06-行业案例/README.md); you can use [_case template](../../../docs/06-行业案例/_案例模板.md) to write your own review
 
