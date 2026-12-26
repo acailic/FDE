@@ -152,10 +152,10 @@ This essentials note leans toward "ready for go-live"; when you need to dig into
 
 | Topic | Concept course |
 |------|--------|
-| RAG overview | [01-RAG](../../../docs/10-概念课程/02-检索与Agent/01-RAG检索增强生成.md) |
-| Chunking | [04 Chunking strategies](../../../docs/10-概念课程/02-检索与Agent/04-切块策略Chunking.md) |
-| Hybrid retrieval / BM25 | [03](../../../docs/10-概念课程/02-检索与Agent/03-混合检索Hybrid-Search.md) · [12](../../../docs/10-概念课程/02-检索与Agent/12-TF-IDF与BM25.md) |
-| Reranking / ANN | [05](../../../docs/10-概念课程/02-检索与Agent/05-重排与两阶段检索.md) · [06](../../../docs/10-概念课程/02-检索与Agent/06-ANN近似最近邻.md) |
+| RAG overview | [01-RAG](../10-concept-courses/02-retrieval-and-agents/01-rag-retrieval-augmented-generation.md) |
+| Chunking | [04 Chunking strategies](../10-concept-courses/02-retrieval-and-agents/04-chunking-strategies.md) |
+| Hybrid retrieval / BM25 | [03](../10-concept-courses/02-retrieval-and-agents/03-hybrid-search.md) · [12](../../../docs/10-概念课程/02-检索与Agent/12-TF-IDF与BM25.md) |
+| Reranking / ANN | [05](../10-concept-courses/02-retrieval-and-agents/05-rerank-and-two-stage-retrieval.md) · [06](../10-concept-courses/02-retrieval-and-agents/06-ann-approximate-nearest-neighbor.md) |
 | Permission-aware RAG | [18](../../../docs/10-概念课程/02-检索与Agent/18-权限感知RAG.md) |
 | GraphRAG / HyDE | [21](../../../docs/10-概念课程/02-检索与Agent/21-GraphRAG与Contextual-Retrieval.md) · [22](../../../docs/10-概念课程/02-检索与Agent/22-查询改写扩展与HyDE.md) |
 | Evaluation | [Evaluating RAG systems](../../../docs/10-概念课程/03-评测与ML基础/09-评测RAG系统.md) |
