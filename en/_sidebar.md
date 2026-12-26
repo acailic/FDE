@@ -256,7 +256,7 @@
 * [06 · ML infrastructure and Serving](/en/docs/10-concept-courses/06-ml-infrastructure-and-serving/README.md)
 * [Data and SQL Engineering (concept course)](/en/docs/10-concept-courses/07-data-and-sql-engineering/README.md)
 * [08 AI 安全隐私与治理 (pending)](/docs/10-概念课程/08-AI安全隐私与治理/README.md)
-* [09 编码与工程手艺 (pending)](/docs/10-概念课程/09-编码与工程手艺/README.md)
+* [09 · Coding and engineering craft](/en/docs/10-concept-courses/09-coding-and-engineering-craft/README.md)
 * [10 客户面手艺 (pending)](/docs/10-概念课程/10-客户面手艺/README.md)
 * [11 后端开发第一性原理 (pending)](/docs/10-概念课程/11-后端开发第一性原理/README.md)
   * [01 路线图 (pending)](/docs/10-概念课程/11-后端开发第一性原理/01-后端第一性原理路线图.md)
