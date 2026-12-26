@@ -28,7 +28,7 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/10-概念课程/01-LLM与GenAI基础` | 33 | 33 |
 | `docs/10-概念课程/02-检索与Agent` | 33 | 33 |
 | `docs/10-概念课程/03-评测与ML基础` | 25 | 25 |
-| `docs/10-概念课程/04-生产系统设计` | 21 | 12 |
+| `docs/10-概念课程/04-生产系统设计` | 21 | 15 |
 | `docs/10-概念课程/05-MLOps与生命周期` | 8 | 0 |
 | `docs/10-概念课程/06-ML基础设施与Serving` | 11 | 0 |
 | `docs/10-概念课程/07-数据与SQL工程` | 15 | 0 |
@@ -38,7 +38,7 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/10-概念课程/11-后端开发第一性原理` | 32 | 0 |
 | `docs/10-概念课程/README.md` | 1 | 0 |
 | `docs/templates` | 9 | 9 |
-| **Total** | **417** | **304** |
+| **Total** | **417** | **307** |
 
 ## File map
 
@@ -345,9 +345,9 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/10-概念课程/04-生产系统设计/16-降级与供应商故障转移.md` | `en/docs/10-concept-courses/04-production-system-design/16-degradation-and-vendor-failover.md` | not translated yet |
 | `docs/10-概念课程/04-生产系统设计/17-Palantir平台Foundry-AIP-Gotham-Apollo.md` | `en/docs/10-concept-courses/04-production-system-design/17-palantir-platform-foundry-aip-gotham-apollo.md` | not translated yet |
 | `docs/10-概念课程/04-生产系统设计/18-部署模型SaaS-BYOC-OnPrem-气隙.md` | `en/docs/10-concept-courses/04-production-system-design/18-deployment-models-saas-byoc-onprem-air-gapped.md` | not translated yet |
-| `docs/10-概念课程/04-生产系统设计/19-企业AI参考架构.md` | `en/docs/10-concept-courses/04-production-system-design/19-enterprise-ai-reference-architecture.md` | not translated yet |
-| `docs/10-概念课程/04-生产系统设计/20-SLO-SLI与错误预算.md` | `en/docs/10-concept-courses/04-production-system-design/20-slo-sli-and-error-budgets.md` | not translated yet |
-| `docs/10-概念课程/04-生产系统设计/README.md` | `en/docs/10-concept-courses/04-production-system-design/README.md` | not translated yet |
+| `docs/10-概念课程/04-生产系统设计/19-企业AI参考架构.md` | [`en/docs/10-concept-courses/04-production-system-design/19-enterprise-ai-reference-architecture.md`](docs/10-concept-courses/04-production-system-design/19-enterprise-ai-reference-architecture.md) | Enterprise AI reference architecture |
+| `docs/10-概念课程/04-生产系统设计/20-SLO-SLI与错误预算.md` | [`en/docs/10-concept-courses/04-production-system-design/20-slo-sli-and-error-budgets.md`](docs/10-concept-courses/04-production-system-design/20-slo-sli-and-error-budgets.md) | SLO / SLI and error budgets |
+| `docs/10-概念课程/04-生产系统设计/README.md` | [`en/docs/10-concept-courses/04-production-system-design/README.md`](docs/10-concept-courses/04-production-system-design/README.md) | 04 · Production system design |
 | `docs/10-概念课程/05-MLOps与生命周期/01-数据漂移与概念漂移.md` | `en/docs/10-concept-courses/05-mlops-and-lifecycle/01-data-drift-and-concept-drift.md` | not translated yet |
 | `docs/10-概念课程/05-MLOps与生命周期/02-模型注册与晋级.md` | `en/docs/10-concept-courses/05-mlops-and-lifecycle/02-model-registry-and-promotion.md` | not translated yet |
 | `docs/10-概念课程/05-MLOps与生命周期/03-模型CI-CD.md` | `en/docs/10-concept-courses/05-mlops-and-lifecycle/03-model-ci-cd.md` | not translated yet |
