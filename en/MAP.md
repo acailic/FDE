@@ -26,7 +26,7 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/09-面试题/4.生产系统设计` | 12 | 12 |
 | `docs/09-面试题/README.md` | 1 | 1 |
 | `docs/10-概念课程/01-LLM与GenAI基础` | 33 | 33 |
-| `docs/10-概念课程/02-检索与Agent` | 33 | 12 |
+| `docs/10-概念课程/02-检索与Agent` | 33 | 21 |
 | `docs/10-概念课程/03-评测与ML基础` | 25 | 6 |
 | `docs/10-概念课程/04-生产系统设计` | 21 | 0 |
 | `docs/10-概念课程/05-MLOps与生命周期` | 8 | 0 |
@@ -38,7 +38,7 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/10-概念课程/11-后端开发第一性原理` | 32 | 0 |
 | `docs/10-概念课程/README.md` | 1 | 0 |
 | `docs/templates` | 9 | 9 |
-| **Total** | **417** | **252** |
+| **Total** | **417** | **261** |
 
 ## File map
 
@@ -293,15 +293,15 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/10-概念课程/02-检索与Agent/22-查询改写扩展与HyDE.md` | `en/docs/10-concept-courses/02-retrieval-and-agents/22-query-rewriting-expansion-and-hyde.md` | not translated yet |
 | `docs/10-概念课程/02-检索与Agent/23-Agent框架与失败模式.md` | `en/docs/10-concept-courses/02-retrieval-and-agents/23-agent-frameworks-and-failure-modes.md` | not translated yet |
 | `docs/10-概念课程/02-检索与Agent/24-Embedding版本与漂移.md` | `en/docs/10-concept-courses/02-retrieval-and-agents/24-embedding-versions-and-drift.md` | not translated yet |
-| `docs/10-概念课程/02-检索与Agent/25-索引新鲜度与陈旧窗口.md` | `en/docs/10-concept-courses/02-retrieval-and-agents/25-index-freshness-and-staleness-window.md` | not translated yet |
-| `docs/10-概念课程/02-检索与Agent/26-A2A智能体互操作.md` | `en/docs/10-concept-courses/02-retrieval-and-agents/26-a2a-agent-interoperability.md` | not translated yet |
-| `docs/10-概念课程/02-检索与Agent/27-ColBERT晚交互检索.md` | `en/docs/10-concept-courses/02-retrieval-and-agents/27-colbert-late-interaction-retrieval.md` | not translated yet |
-| `docs/10-概念课程/02-检索与Agent/28-AG-UI协议.md` | `en/docs/10-concept-courses/02-retrieval-and-agents/28-ag-ui-protocol.md` | not translated yet |
-| `docs/10-概念课程/02-检索与Agent/29-AP2智能体支付协议.md` | `en/docs/10-concept-courses/02-retrieval-and-agents/29-ap2-agent-payments-protocol.md` | not translated yet |
-| `docs/10-概念课程/02-检索与Agent/30-Text-to-SQL.md` | `en/docs/10-concept-courses/02-retrieval-and-agents/30-text-to-sql.md` | not translated yet |
-| `docs/10-概念课程/02-检索与Agent/31-文档解析与抽取.md` | `en/docs/10-concept-courses/02-retrieval-and-agents/31-document-parsing-and-extraction.md` | not translated yet |
-| `docs/10-概念课程/02-检索与Agent/32-Agent-Harness开源实践对照.md` | `en/docs/10-concept-courses/02-retrieval-and-agents/32-agent-harness-open-source-comparison.md` | not translated yet |
-| `docs/10-概念课程/02-检索与Agent/README.md` | `en/docs/10-concept-courses/02-retrieval-and-agents/README.md` | not translated yet |
+| `docs/10-概念课程/02-检索与Agent/25-索引新鲜度与陈旧窗口.md` | [`en/docs/10-concept-courses/02-retrieval-and-agents/25-index-freshness-and-staleness-window.md`](docs/10-concept-courses/02-retrieval-and-agents/25-index-freshness-and-staleness-window.md) | 25 · Index freshness and the staleness window |
+| `docs/10-概念课程/02-检索与Agent/26-A2A智能体互操作.md` | [`en/docs/10-concept-courses/02-retrieval-and-agents/26-a2a-agent-interoperability.md`](docs/10-concept-courses/02-retrieval-and-agents/26-a2a-agent-interoperability.md) | 26 · A2A agent interoperability (Agent-to-Agent) |
+| `docs/10-概念课程/02-检索与Agent/27-ColBERT晚交互检索.md` | [`en/docs/10-concept-courses/02-retrieval-and-agents/27-colbert-late-interaction-retrieval.md`](docs/10-concept-courses/02-retrieval-and-agents/27-colbert-late-interaction-retrieval.md) | 27 · ColBERT and late-interaction retrieval (Late Interaction) |
+| `docs/10-概念课程/02-检索与Agent/28-AG-UI协议.md` | [`en/docs/10-concept-courses/02-retrieval-and-agents/28-ag-ui-protocol.md`](docs/10-concept-courses/02-retrieval-and-agents/28-ag-ui-protocol.md) | 28 · The AG-UI protocol (Agent–User Interaction) |
+| `docs/10-概念课程/02-检索与Agent/29-AP2智能体支付协议.md` | [`en/docs/10-concept-courses/02-retrieval-and-agents/29-ap2-agent-payments-protocol.md`](docs/10-concept-courses/02-retrieval-and-agents/29-ap2-agent-payments-protocol.md) | 29 · AP2: the Agent Payments Protocol |
+| `docs/10-概念课程/02-检索与Agent/30-Text-to-SQL.md` | [`en/docs/10-concept-courses/02-retrieval-and-agents/30-text-to-sql.md`](docs/10-concept-courses/02-retrieval-and-agents/30-text-to-sql.md) | 30 · Text-to-SQL |
+| `docs/10-概念课程/02-检索与Agent/31-文档解析与抽取.md` | [`en/docs/10-concept-courses/02-retrieval-and-agents/31-document-parsing-and-extraction.md`](docs/10-concept-courses/02-retrieval-and-agents/31-document-parsing-and-extraction.md) | 31 · Document parsing and extraction |
+| `docs/10-概念课程/02-检索与Agent/32-Agent-Harness开源实践对照.md` | [`en/docs/10-concept-courses/02-retrieval-and-agents/32-agent-harness-open-source-comparison.md`](docs/10-concept-courses/02-retrieval-and-agents/32-agent-harness-open-source-comparison.md) | 32 · Agent Harness open-source practices compared (Pi / Hermes / OpenClaw / Codex / Claud… |
+| `docs/10-概念课程/02-检索与Agent/README.md` | [`en/docs/10-concept-courses/02-retrieval-and-agents/README.md`](docs/10-concept-courses/02-retrieval-and-agents/README.md) | 02 · Retrieval and Agent concept course |
 | `docs/10-概念课程/03-评测与ML基础/01-信息论Entropy-CrossEntropy-KL-Perplexity.md` | `en/docs/10-concept-courses/03-evaluation-and-ml-fundamentals/01-entropy-cross-entropy-kl-perplexity.md` | not translated yet |
 | `docs/10-概念课程/03-评测与ML基础/02-精确率召回率F1.md` | `en/docs/10-concept-courses/03-evaluation-and-ml-fundamentals/02-precision-recall-f1.md` | not translated yet |
 | `docs/10-概念课程/03-评测与ML基础/03-梯度下降与学习率.md` | `en/docs/10-concept-courses/03-evaluation-and-ml-fundamentals/03-gradient-descent-and-learning-rate.md` | not translated yet |
