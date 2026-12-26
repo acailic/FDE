@@ -127,7 +127,7 @@ Recommendation and the decision needed
 Deadline and the default if no decision
 ```
 
-This makes it far easier for the sponsor to decide than a "long emotional narrative". Template: [decision memo](../../../docs/templates/决策备忘录.md).
+This makes it far easier for the sponsor to decide than a "long emotional narrative". Template: [Decision memo](../templates/decision-memo.md).
 
 ---
 

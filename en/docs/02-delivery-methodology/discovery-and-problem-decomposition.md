@@ -134,7 +134,7 @@ The public story: a data colleague resisted Parquet purely out of the habit of d
 
 ### Language / ontology (nouns and verbs)
 
-When the same entity is called customers / clients / billing entities / org IDs, the integration will blow up. The FDE maps out: which words are overloaded, where the system boundaries and irreplaceable systems of record (SoR) sit, and what words people use to describe the problem. **Defining the terms often defines the narrative that follows** (isomorphic to the data "semantic layer"; see [the domain-scoped data analysis assistant](../../../docs/06-行业案例/06-限域数据分析助手.md)).
+When the same entity is called customers / clients / billing entities / org IDs, the integration will blow up. The FDE maps out: which words are overloaded, where the system boundaries and irreplaceable systems of record (SoR) sit, and what words people use to describe the problem. **Defining the terms often defines the narrative that follows** (isomorphic to the data "semantic layer"; see [the domain-scoped data analysis assistant](../06-industry-cases/06-scoped-data-analysis-assistant.md)).
 
 ---
 
