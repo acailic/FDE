@@ -30,11 +30,11 @@ The sidebar and the titles in the tables below all come from each question's own
 | 02 | [Walk me through exactly what happens when a large language model generates a response.](./1-llm-and-ai-fundamentals/2-what-happens-when-an-llm-responds.md) |
 | 03 | [Walk through the Transformer architecture end to end, without heavy math](./1-llm-and-ai-fundamentals/3-transformer-end-to-end.md) |
 | 04 | [What are tokens? Why does an FDE need to care about tokenization?](./1-llm-and-ai-fundamentals/4-what-are-tokens-why-fde-cares.md) |
-| 05 | [Explain temperature and top-p. In enterprise workflows, when would you set temperature to 0?](../../../docs/09-面试题/1.LLM和AI基础/5.解释temperature和top-p.md) |
-| 06 | [What are embeddings? How do they enable semantic search?](../../../docs/09-面试题/1.LLM和AI基础/6.什么是embedding语义搜索.md) |
-| 07 | [Why is the dot product the similarity score in attention mechanisms and embedding vectors? When do you need normalization to compute cosine similarity?](../../../docs/09-面试题/1.LLM和AI基础/7.点积是注意力机制与嵌入向量中的相似度得分.md) |
-| 08 | [What is the difference between a base model and an instruct model? Why should a customer care?](../../../docs/09-面试题/1.LLM和AI基础/8.基础指令模型区别.md) |
-| 09 | [Why do large models hallucinate?](../../../docs/09-面试题/1.LLM和AI基础/9.什么是LLM幻觉.md) |
+| 05 | [Explain temperature and top-p. In enterprise workflows, when would you set temperature to 0?](./1-llm-and-ai-fundamentals/5-temperature-and-top-p-explained.md) |
+| 06 | [What are embeddings? How do they enable semantic search?](./1-llm-and-ai-fundamentals/6-embeddings-and-semantic-search.md) |
+| 07 | [Why is the dot product the similarity score in attention and embeddings? When do you need to normalize to get cosine similarity?](./1-llm-and-ai-fundamentals/7-dot-product-as-similarity-score.md) |
+| 08 | [What is the difference between base models and instruct models, and why should customers care?](./1-llm-and-ai-fundamentals/8-base-vs-instruction-tuned-models.md) |
+| 09 | [Why do LLMs hallucinate?](./1-llm-and-ai-fundamentals/9-what-is-llm-hallucination.md) |
 | 10 | [You are building a classifier to flag risky contract clauses. Should you optimize precision or recall?](./1-llm-and-ai-fundamentals/10-classifier-precision-vs-recall.md) |
 | 11 | [The client wants the model to “know our documents”: prompt engineering, RAG, or fine-tuning — how do you choose?](./1-llm-and-ai-fundamentals/11-prompt-vs-rag-vs-fine-tuning.md) |
 | 12 | [Your prompt plus the retrieved documents exceed the context window. What options do you have, and what are the trade-offs of each?](./1-llm-and-ai-fundamentals/12-exceeding-the-context-window.md) |
@@ -145,25 +145,25 @@ The sidebar and the titles in the tables below all come from each question's own
 |---|------|
 | 01 | [Tell me about the most ambiguous, ill-defined project you ever owned end to end. What did you do in your first week?](./10-client-facing-craft/1-first-week-on-the-job.md) |
 | 02 | [(body to be written)](../../../docs/09-面试题/10.客户面手艺/2.为啥选择FDE.md) |
-| 03 | [(body to be written)](../../../docs/09-面试题/10.客户面手艺/3.长期出差.md) |
-| 04 | [Tell me about a time you delivered in days what should have taken months. What trade-offs did you make, and how did you decide?](../../../docs/09-面试题/10.客户面手艺/4.几天交付.md) |
-| 05 | [How do you learn an unfamiliar domain quickly? How fast do you learn, and how do you verify you actually understand it?](../../../docs/09-面试题/10.客户面手艺/5.快速学习.md) |
-| 06 | [Describe the worst production incident you have hit on-site at a customer. What did you tell them, and when?](../../../docs/09-面试题/10.客户面手艺/6.最严重的事故.md) |
-| 07 | [(body to be written)](../../../docs/09-面试题/10.客户面手艺/7.对客户说不.md) |
-| 08 | [(body to be written)](../../../docs/09-面试题/10.客户面手艺/8.失败的项目.md) |
-| 09 | [(body to be written)](../../../docs/09-面试题/10.客户面手艺/9.token计算.md) |
+| 03 | [(body to be written)](./10-client-facing-craft/3-long-term-business-travel.md) |
+| 04 | [Tell me about a time you delivered in days what should have taken months. What trade-offs did you make, and how did you decide?](./10-client-facing-craft/4-delivering-in-days.md) |
+| 05 | [How do you learn an unfamiliar domain quickly? How fast do you learn, and how do you verify you actually understand it?](./10-client-facing-craft/5-learning-fast.md) |
+| 06 | [Describe the worst production incident you have encountered at a client site. What did you tell them, and when?](./10-client-facing-craft/6-worst-incident.md) |
+| 07 | [(body to be written)](./10-client-facing-craft/7-saying-no-to-customers.md) |
+| 08 | [(body to be written)](./10-client-facing-craft/8-failed-project.md) |
+| 09 | [(body to be written)](./10-client-facing-craft/9-token-counting.md) |
 | 10 | [(body to be written)](./10-client-facing-craft/10-customer-trust.md) |
 | 11 | [Role-play: I am a VP at a regional bank and I want a “chatbot”. You run the requirements discovery meeting.](./10-client-facing-craft/11-chatbot-requirements-discovery.md) |
 | 12 | [Explain RAG to our Chief Legal Officer in two minutes. She is sharp, extremely busy, and non-technical.](./10-client-facing-craft/12-explaining-rag.md) |
 | 13 | [Role-play scenario: a CTO tells you, “We tried GPT last year and it hallucinated all over our data — AI is simply unusable.” Respond.](./10-client-facing-craft/13-fixing-hallucinations.md) |
-| 14 | [(body to be written)](../../../docs/09-面试题/10.客户面手艺/14.校准式诚信.md) |
-| 15 | [An executive asks point blank: “Can it be 100% accurate?” You must answer without lying and without losing the deal.](../../../docs/09-面试题/10.客户面手艺/15.准确率.md) |
-| 16 | [Your customer says the pilot just needs to be "good enough". Define the success metrics with them on the spot.](../../../docs/09-面试题/10.客户面手艺/16.差不多就行.md) |
+| 14 | [(body to be written)](./10-client-facing-craft/14-calibrated-honesty.md) |
+| 15 | [An executive asks you point-blank: “Can it be 100% accurate?” You have to answer without lying and without losing this deal.](./10-client-facing-craft/15-accuracy-expectations.md) |
+| 16 | [Your customer says the pilot just needs to be "good enough". Define the success metrics with them on the spot.](./10-client-facing-craft/16-good-enough-is-fine.md) |
 | 17 | [A customer brings 30 AI use cases. Design a workshop to pick the first one to implement.](../../../docs/09-面试题/10.客户面手艺/17.三十个应用场景挑落地项目.md) |
 | 18 | [Here is a jargon-heavy engineer status update. Rewrite it as an email to the steering committee.](../../../docs/09-面试题/10.客户面手艺/18.专业术语进度同步.md) |
 | 19 | [Your product demo crashes halfway through, in front of the customer. What do you do on the spot?](../../../docs/09-面试题/10.客户面手艺/19.演示崩溃解释.md) |
-| 20 | [The customer insists on fine-tuning, but RAG is clearly the better fit, and they will not budge. As a trusted advisor or vendor, what do you do?](../../../docs/09-面试题/10.客户面手艺/20.rag和微调选择.md) |
-| 21 | [You are alone on-site. The customer asks for something out of scope, and your team is asleep in another time zone. You have to decide now.](../../../docs/09-面试题/10.客户面手艺/21.范围外需求.md) |
+| 20 | [The customer insists on fine-tuning, but RAG is clearly the better fit, and they will not budge. As a trusted advisor or vendor, what do you do?](./10-client-facing-craft/20-rag-or-fine-tuning.md) |
+| 21 | [You are alone at the client site. The client asks for something out of scope, and your team is asleep in another time zone. You have to decide now.](./10-client-facing-craft/21-out-of-scope-requests.md) |
 ## How to use this
 
 1. Answer each question aloud by number first, then compare against the "strong reference answers / good example answers" sections in the file
