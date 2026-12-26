@@ -13,8 +13,8 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/00-导读` | 5 | 5 |
 | `docs/01-角色认知` | 7 | 7 |
 | `docs/02-交付方法论` | 7 | 7 |
-| `docs/03-AI落地` | 11 | 6 |
-| `docs/04-面试通关` | 19 | 6 |
+| `docs/03-AI落地` | 11 | 11 |
+| `docs/04-面试通关` | 19 | 13 |
 | `docs/05-能力补强` | 10 | 0 |
 | `docs/06-行业案例` | 11 | 0 |
 | `docs/08-工具箱与清单` | 6 | 0 |
@@ -38,7 +38,7 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/10-概念课程/11-后端开发第一性原理` | 32 | 0 |
 | `docs/10-概念课程/README.md` | 1 | 0 |
 | `docs/templates` | 9 | 1 |
-| **Total** | **417** | **36** |
+| **Total** | **417** | **48** |
 
 ## File map
 
@@ -66,11 +66,11 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/02-交付方法论/客户沟通与阻力处理.md` | [`en/docs/02-delivery-methodology/customer-communication-and-resistance-handling.md`](docs/02-delivery-methodology/customer-communication-and-resistance-handling.md) | Customer communication and resistance handling |
 | `docs/02-交付方法论/需求发现与问题拆解.md` | [`en/docs/02-delivery-methodology/discovery-and-problem-decomposition.md`](docs/02-delivery-methodology/discovery-and-problem-decomposition.md) | Requirement discovery and problem decomposition |
 | `docs/03-AI落地/AI系统设计课程-基础篇.md` | [`en/docs/03-ai-in-production/ai-system-design-course-fundamentals.md`](docs/03-ai-in-production/ai-system-design-course-fundamentals.md) | AI system design course · Fundamentals (Foundations) |
-| `docs/03-AI落地/AI系统设计课程-生产篇.md` | `en/docs/03-ai-in-production/ai-system-design-course-production.md` | not translated yet |
-| `docs/03-AI落地/Agent与工具调用.md` | `en/docs/03-ai-in-production/agents-and-tool-calling.md` | not translated yet |
-| `docs/03-AI落地/Agent开发工程经验.md` | `en/docs/03-ai-in-production/agent-development-experience.md` | not translated yet |
-| `docs/03-AI落地/Google-ADK与多Agent编排.md` | `en/docs/03-ai-in-production/google-adk-and-multi-agent-orchestration.md` | not translated yet |
-| `docs/03-AI落地/LLM评测双环.md` | `en/docs/03-ai-in-production/llm-eval-double-loop.md` | not translated yet |
+| `docs/03-AI落地/AI系统设计课程-生产篇.md` | [`en/docs/03-ai-in-production/ai-system-design-course-production.md`](docs/03-ai-in-production/ai-system-design-course-production.md) | AI Systems Design Course · Production |
+| `docs/03-AI落地/Agent与工具调用.md` | [`en/docs/03-ai-in-production/agents-and-tool-calling.md`](docs/03-ai-in-production/agents-and-tool-calling.md) | Agents and tool calling |
+| `docs/03-AI落地/Agent开发工程经验.md` | [`en/docs/03-ai-in-production/agent-development-experience.md`](docs/03-ai-in-production/agent-development-experience.md) | Agent development: engineering experience |
+| `docs/03-AI落地/Google-ADK与多Agent编排.md` | [`en/docs/03-ai-in-production/google-adk-and-multi-agent-orchestration.md`](docs/03-ai-in-production/google-adk-and-multi-agent-orchestration.md) | Google ADK and multi-agent orchestration |
+| `docs/03-AI落地/LLM评测双环.md` | [`en/docs/03-ai-in-production/llm-eval-double-loop.md`](docs/03-ai-in-production/llm-eval-double-loop.md) | The LLM eval double loop (inner dev loop × outer production loop) |
 | `docs/03-AI落地/RAG实战精要.md` | [`en/docs/03-ai-in-production/rag-practice-essentials.md`](docs/03-ai-in-production/rag-practice-essentials.md) | RAG practice essentials |
 | `docs/03-AI落地/企业AI落地全景.md` | [`en/docs/03-ai-in-production/enterprise-ai-in-production-overview.md`](docs/03-ai-in-production/enterprise-ai-in-production-overview.md) | Enterprise AI in production overview |
 | `docs/03-AI落地/架构决策树.md` | [`en/docs/03-ai-in-production/architecture-decision-tree.md`](docs/03-ai-in-production/architecture-decision-tree.md) | Architecture decision tree |
@@ -88,13 +88,13 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/04-面试通关/Take-home与演示.md` | `en/docs/04-interviews/take-home-and-demo.md` | not translated yet |
 | `docs/04-面试通关/代码库Learning操练.md` | `en/docs/04-interviews/codebase-learning-drill.md` | not translated yet |
 | `docs/04-面试通关/价值观与招聘经理操练.md` | `en/docs/04-interviews/values-and-hiring-manager-drills.md` | not translated yet |
-| `docs/04-面试通关/公司差异与薪酬.md` | `en/docs/04-interviews/company-differences-and-compensation.md` | not translated yet |
-| `docs/04-面试通关/客户模拟操练.md` | `en/docs/04-interviews/customer-simulation-drills.md` | not translated yet |
-| `docs/04-面试通关/技术方案与LLM系统设计.md` | `en/docs/04-interviews/tech-solution-and-llm-system-design.md` | not translated yet |
-| `docs/04-面试通关/编码与Learning轮.md` | `en/docs/04-interviews/coding-and-learning-rounds.md` | not translated yet |
-| `docs/04-面试通关/行为面STAR题库.md` | `en/docs/04-interviews/behavioral-interview-star-question-bank.md` | not translated yet |
-| `docs/04-面试通关/面试全景与公司对照.md` | `en/docs/04-interviews/interview-overview-and-company-comparison.md` | not translated yet |
-| `docs/04-面试通关/面试练习操练系统.md` | `en/docs/04-interviews/interview-practice-drill-system.md` | not translated yet |
+| `docs/04-面试通关/公司差异与薪酬.md` | [`en/docs/04-interviews/company-differences-and-compensation.md`](docs/04-interviews/company-differences-and-compensation.md) | Company differences and compensation |
+| `docs/04-面试通关/客户模拟操练.md` | [`en/docs/04-interviews/customer-simulation-drills.md`](docs/04-interviews/customer-simulation-drills.md) | Client-Simulation Drills |
+| `docs/04-面试通关/技术方案与LLM系统设计.md` | [`en/docs/04-interviews/tech-solution-and-llm-system-design.md`](docs/04-interviews/tech-solution-and-llm-system-design.md) | Technical solutions and LLM system design |
+| `docs/04-面试通关/编码与Learning轮.md` | [`en/docs/04-interviews/coding-and-learning-rounds.md`](docs/04-interviews/coding-and-learning-rounds.md) | Coding and Learning rounds |
+| `docs/04-面试通关/行为面STAR题库.md` | [`en/docs/04-interviews/behavioral-interview-star-question-bank.md`](docs/04-interviews/behavioral-interview-star-question-bank.md) | Behavioral interview STAR question bank |
+| `docs/04-面试通关/面试全景与公司对照.md` | [`en/docs/04-interviews/interview-overview-and-company-comparison.md`](docs/04-interviews/interview-overview-and-company-comparison.md) | Interview overview and company comparison |
+| `docs/04-面试通关/面试练习操练系统.md` | [`en/docs/04-interviews/interview-practice-drill-system.md`](docs/04-interviews/interview-practice-drill-system.md) | Interview practice drill system |
 | `docs/05-能力补强/GCP云架构与基础设施.md` | `en/docs/05-skill-building/gcp-cloud-architecture-and-infrastructure.md` | not translated yet |
 | `docs/05-能力补强/README.md` | `en/docs/05-skill-building/README.md` | not translated yet |
 | `docs/05-能力补强/Snowflake与Databricks现场.md` | `en/docs/05-skill-building/snowflake-and-databricks-in-the-field.md` | not translated yet |
