@@ -108,11 +108,12 @@ Build evals on your own business documents and test how well information is reca
 ┌──────────────────────────────────────────────────────┐
 │  Single fixed context window (example: 128k tokens)  │
 │┌────┬────────────┬────────────────┬──┬────────────┐ │
-││sys │ chat history│ retrieved context│ Q│ output     │ │
+││sys │chat history│retrieved docs  │Q │output space│ │
 │└────┴────────────┴────────────────┴──┴────────────┘ │
-│←────────────total window────────────────→                  │
-│←──────input (prompt)─────→←──output──→             │
-│All tokens share one quota; the more input, the more of the earliest history gets truncated away     │
+│←────────────total window────────────────→            │
+│←──────input (prompt)─────→←──output──→               │
+│All tokens share one quota; the more input,           │
+│the more of the earliest history gets truncated away. │
 └──────────────────────────────────────────────────────┘
 ```
 

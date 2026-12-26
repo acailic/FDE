@@ -13,7 +13,7 @@ For a comparison with the public question bank, see [the FDEInterviews public si
 |------|------|------|------------|
 | [1. LLM and AI fundamentals](../../../docs/09-面试题/1.LLM和AI基础/) | Tokens, the context window, the generation loop, RAG vs fine-tuning choices, hallucination, tool calling, latency and cost, and more | 20 | [01-LLM and GenAI fundamentals](../../../docs/10-概念课程/01-LLM与GenAI基础/README.md) |
 | [2. RAG and Agent systems](../../../docs/09-面试题/2.RAG和Agent系统/) | RAG pipelines, chunking, hybrid retrieval, agents / guardrails, streaming, multi-source ingestion, permissioned RAG, and more | 20 | [02-Retrieval and agents](../../../docs/10-概念课程/02-检索与Agent/README.md) |
-| [4. Production system design](../../../docs/09-面试题/4.生产系统设计/) | Feeds / recommendations / ads / fraud / search ranking: recall, cold start, label bias, guardrail metrics, online evaluation, and more | 12 | [04-Production system design](../../../docs/10-概念课程/04-生产系统设计/README.md) · [AI system design: fundamentals](../../../docs/03-AI落地/AI系统设计课程-基础篇.md) |
+| [4. Production system design](../../../docs/09-面试题/4.生产系统设计/) | Feeds / recommendations / ads / fraud / search ranking: recall, cold start, label bias, guardrail metrics, online evaluation, and more | 12 | [04-Production system design](../../../docs/10-概念课程/04-生产系统设计/README.md) · [AI system design: fundamentals](../03-ai-in-production/ai-system-design-course-fundamentals.md) |
 | [6. ML infrastructure and serving](../../../docs/09-面试题/06-ML基础设施与Serving/) | CUDA / GPU hierarchy, parallelism strategies, NCCL, MoE, training stability, KV cache, PagedAttention, and more | 20 | [06-ML infrastructure and serving](../../../docs/10-概念课程/06-ML基础设施与Serving/README.md) |
 | [8. AI security, privacy and governance](../../../docs/09-面试题/08-AI安全隐私与治理/) | Prompt injection, jailbreaks, OWASP / ATLAS, poisoning, red teaming, guardrails, PII, GDPR / HIPAA, on-prem deployment, and more | 20 | [08-AI security, privacy and governance](../../../docs/10-概念课程/08-AI安全隐私与治理/README.md) |
 | [10. Client-facing craft](../../../docs/09-面试题/10.客户面手艺/) | Behavioral interviews and customer scenarios: ambiguous projects, requirements discovery, hallucination pushback, accuracy negotiations, out-of-scope requests, and more | 21 | [10-Client-facing craft](../../../docs/10-概念课程/10-客户面手艺/README.md) |
@@ -166,7 +166,7 @@ The sidebar and the titles in the tables below all come from each question's own
 | 21 | [You are alone on-site. The customer asks for something out of scope, and your team is asleep in another time zone. You have to decide now.](../../../docs/09-面试题/10.客户面手艺/21.范围外需求.md) |
 ## How to use this
 
-1. Answer each question aloud by number first, then compare against the "strong reference answers" sections in the file
+1. Answer each question aloud by number first, then compare against the "strong reference answers / good example answers" sections in the file
 2. Diagrams and Mermaid flowcharts live in the corresponding sections; the site's Docsify already renders mermaid code blocks
 3. Use the follow-up tables and common misconceptions for a second, harder round; do not just memorize definitions
 4. Skip questions marked "(body to be written)", or drill your spoken structure with the corresponding concept course
