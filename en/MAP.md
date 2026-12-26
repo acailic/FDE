@@ -10,11 +10,11 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | --- | ---: | ---: |
 | `README.md` | 1 | 1 |
 | `_coverpage.md` | 1 | 0 |
-| `docs/00-导读` | 5 | 0 |
-| `docs/01-角色认知` | 7 | 1 |
-| `docs/02-交付方法论` | 7 | 0 |
-| `docs/03-AI落地` | 11 | 0 |
-| `docs/04-面试通关` | 19 | 0 |
+| `docs/00-导读` | 5 | 5 |
+| `docs/01-角色认知` | 7 | 7 |
+| `docs/02-交付方法论` | 7 | 7 |
+| `docs/03-AI落地` | 11 | 6 |
+| `docs/04-面试通关` | 19 | 6 |
 | `docs/05-能力补强` | 10 | 0 |
 | `docs/06-行业案例` | 11 | 0 |
 | `docs/08-工具箱与清单` | 6 | 0 |
@@ -38,7 +38,7 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/10-概念课程/11-后端开发第一性原理` | 32 | 0 |
 | `docs/10-概念课程/README.md` | 1 | 0 |
 | `docs/templates` | 9 | 1 |
-| **Total** | **417** | **6** |
+| **Total** | **417** | **36** |
 
 ## File map
 
@@ -46,42 +46,42 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | --- | --- | --- |
 | `README.md` | [`en/README.md`](README.md) | The FDE knowledge base: getting AI actually delivered to the business |
 | `_coverpage.md` | `en/_coverpage.md` | not translated yet |
-| `docs/00-导读/如何使用本仓库.md` | `en/docs/00-getting-started/how-to-use-this-repo.md` | not translated yet |
-| `docs/00-导读/学习路径-转岗者.md` | `en/docs/00-getting-started/learning-path-career-changers.md` | not translated yet |
-| `docs/00-导读/学习路径-零基础.md` | `en/docs/00-getting-started/learning-path-beginners.md` | not translated yet |
-| `docs/00-导读/扩展阅读清单.md` | `en/docs/00-getting-started/further-reading-list.md` | not translated yet |
-| `docs/00-导读/术语表.md` | `en/docs/00-getting-started/glossary.md` | not translated yet |
-| `docs/01-角色认知/FDE与SWE对比.md` | `en/docs/01-understanding-the-role/fde-vs-swe.md` | not translated yet |
-| `docs/01-角色认知/FDE人设使命与技术栈.md` | `en/docs/01-understanding-the-role/fde-persona-mission-tech-stack.md` | not translated yet |
+| `docs/00-导读/如何使用本仓库.md` | [`en/docs/00-getting-started/how-to-use-this-repo.md`](docs/00-getting-started/how-to-use-this-repo.md) | How to use this repository |
+| `docs/00-导读/学习路径-转岗者.md` | [`en/docs/00-getting-started/learning-path-career-changers.md`](docs/00-getting-started/learning-path-career-changers.md) | Learning path: career changers (main path) |
+| `docs/00-导读/学习路径-零基础.md` | [`en/docs/00-getting-started/learning-path-beginners.md`](docs/00-getting-started/learning-path-beginners.md) | Learning path: beginners / weak programming background |
+| `docs/00-导读/扩展阅读清单.md` | [`en/docs/00-getting-started/further-reading-list.md`](docs/00-getting-started/further-reading-list.md) | Further reading list |
+| `docs/00-导读/术语表.md` | [`en/docs/00-getting-started/glossary.md`](docs/00-getting-started/glossary.md) | Glossary |
+| `docs/01-角色认知/FDE与SWE对比.md` | [`en/docs/01-understanding-the-role/fde-vs-swe.md`](docs/01-understanding-the-role/fde-vs-swe.md) | FDE vs SWE |
+| `docs/01-角色认知/FDE人设使命与技术栈.md` | [`en/docs/01-understanding-the-role/fde-persona-mission-tech-stack.md`](docs/01-understanding-the-role/fde-persona-mission-tech-stack.md) | The FDE persona, mission, and the modern tech stack |
 | `docs/01-角色认知/什么是FDE.md` | [`en/docs/01-understanding-the-role/what-is-fde.md`](docs/01-understanding-the-role/what-is-fde.md) | What is an FDE |
-| `docs/01-角色认知/公司图谱与岗位差异.md` | `en/docs/01-understanding-the-role/company-map-and-role-differences.md` | not translated yet |
-| `docs/01-角色认知/如何成为FDE.md` | `en/docs/01-understanding-the-role/how-to-become-fde.md` | not translated yet |
-| `docs/01-角色认知/能力模型与成长路径.md` | `en/docs/01-understanding-the-role/capability-model-and-growth-path.md` | not translated yet |
-| `docs/01-角色认知/适合谁不适合谁.md` | `en/docs/01-understanding-the-role/who-fits-and-who-doesnt.md` | not translated yet |
-| `docs/02-交付方法论/Discover-Design-Deploy-Review.md` | `en/docs/02-delivery-methodology/discover-design-deploy-review.md` | not translated yet |
-| `docs/02-交付方法论/POC到生产.md` | `en/docs/02-delivery-methodology/poc-to-production.md` | not translated yet |
-| `docs/02-交付方法论/反模式与踩坑.md` | `en/docs/02-delivery-methodology/anti-patterns-and-pitfalls.md` | not translated yet |
-| `docs/02-交付方法论/咨询思维与软技能栈.md` | `en/docs/02-delivery-methodology/consulting-mindset-and-soft-skills-stack.md` | not translated yet |
-| `docs/02-交付方法论/客户成果方法论.md` | `en/docs/02-delivery-methodology/customer-outcome-methodology.md` | not translated yet |
-| `docs/02-交付方法论/客户沟通与阻力处理.md` | `en/docs/02-delivery-methodology/customer-communication-and-resistance-handling.md` | not translated yet |
-| `docs/02-交付方法论/需求发现与问题拆解.md` | `en/docs/02-delivery-methodology/discovery-and-problem-decomposition.md` | not translated yet |
-| `docs/03-AI落地/AI系统设计课程-基础篇.md` | `en/docs/03-ai-in-production/ai-system-design-course-fundamentals.md` | not translated yet |
+| `docs/01-角色认知/公司图谱与岗位差异.md` | [`en/docs/01-understanding-the-role/company-map-and-role-differences.md`](docs/01-understanding-the-role/company-map-and-role-differences.md) | Company map and role differences |
+| `docs/01-角色认知/如何成为FDE.md` | [`en/docs/01-understanding-the-role/how-to-become-fde.md`](docs/01-understanding-the-role/how-to-become-fde.md) | How to become an FDE |
+| `docs/01-角色认知/能力模型与成长路径.md` | [`en/docs/01-understanding-the-role/capability-model-and-growth-path.md`](docs/01-understanding-the-role/capability-model-and-growth-path.md) | Capability model and growth path |
+| `docs/01-角色认知/适合谁不适合谁.md` | [`en/docs/01-understanding-the-role/who-fits-and-who-doesnt.md`](docs/01-understanding-the-role/who-fits-and-who-doesnt.md) | Who fits, and who doesn't |
+| `docs/02-交付方法论/Discover-Design-Deploy-Review.md` | [`en/docs/02-delivery-methodology/discover-design-deploy-review.md`](docs/02-delivery-methodology/discover-design-deploy-review.md) | Discover → Design → Deploy → Review |
+| `docs/02-交付方法论/POC到生产.md` | [`en/docs/02-delivery-methodology/poc-to-production.md`](docs/02-delivery-methodology/poc-to-production.md) | From POC to production |
+| `docs/02-交付方法论/反模式与踩坑.md` | [`en/docs/02-delivery-methodology/anti-patterns-and-pitfalls.md`](docs/02-delivery-methodology/anti-patterns-and-pitfalls.md) | Anti-patterns and pitfalls |
+| `docs/02-交付方法论/咨询思维与软技能栈.md` | [`en/docs/02-delivery-methodology/consulting-mindset-and-soft-skills-stack.md`](docs/02-delivery-methodology/consulting-mindset-and-soft-skills-stack.md) | Consulting mindset and the soft skills stack |
+| `docs/02-交付方法论/客户成果方法论.md` | [`en/docs/02-delivery-methodology/customer-outcome-methodology.md`](docs/02-delivery-methodology/customer-outcome-methodology.md) | Customer Outcomes Methodology |
+| `docs/02-交付方法论/客户沟通与阻力处理.md` | [`en/docs/02-delivery-methodology/customer-communication-and-resistance-handling.md`](docs/02-delivery-methodology/customer-communication-and-resistance-handling.md) | Customer communication and resistance handling |
+| `docs/02-交付方法论/需求发现与问题拆解.md` | [`en/docs/02-delivery-methodology/discovery-and-problem-decomposition.md`](docs/02-delivery-methodology/discovery-and-problem-decomposition.md) | Requirement discovery and problem decomposition |
+| `docs/03-AI落地/AI系统设计课程-基础篇.md` | [`en/docs/03-ai-in-production/ai-system-design-course-fundamentals.md`](docs/03-ai-in-production/ai-system-design-course-fundamentals.md) | AI system design course · Fundamentals (Foundations) |
 | `docs/03-AI落地/AI系统设计课程-生产篇.md` | `en/docs/03-ai-in-production/ai-system-design-course-production.md` | not translated yet |
 | `docs/03-AI落地/Agent与工具调用.md` | `en/docs/03-ai-in-production/agents-and-tool-calling.md` | not translated yet |
 | `docs/03-AI落地/Agent开发工程经验.md` | `en/docs/03-ai-in-production/agent-development-experience.md` | not translated yet |
 | `docs/03-AI落地/Google-ADK与多Agent编排.md` | `en/docs/03-ai-in-production/google-adk-and-multi-agent-orchestration.md` | not translated yet |
 | `docs/03-AI落地/LLM评测双环.md` | `en/docs/03-ai-in-production/llm-eval-double-loop.md` | not translated yet |
-| `docs/03-AI落地/RAG实战精要.md` | `en/docs/03-ai-in-production/rag-practice-essentials.md` | not translated yet |
-| `docs/03-AI落地/企业AI落地全景.md` | `en/docs/03-ai-in-production/enterprise-ai-in-production-overview.md` | not translated yet |
-| `docs/03-AI落地/架构决策树.md` | `en/docs/03-ai-in-production/architecture-decision-tree.md` | not translated yet |
-| `docs/03-AI落地/生产化清单.md` | `en/docs/03-ai-in-production/productionization-checklist.md` | not translated yet |
-| `docs/03-AI落地/评测Eval与Guardrails.md` | `en/docs/03-ai-in-production/eval-and-guardrails.md` | not translated yet |
-| `docs/04-面试通关/4-6周备面计划.md` | `en/docs/04-interviews/4-6-week-interview-prep-plan.md` | not translated yet |
-| `docs/04-面试通关/AI初创公司面试指南.md` | `en/docs/04-interviews/ai-startup-interview-guide.md` | not translated yet |
-| `docs/04-面试通关/AI系统设计案例操练.md` | `en/docs/04-interviews/ai-system-design-case-drills.md` | not translated yet |
-| `docs/04-面试通关/Anthropic-FDE面试指南.md` | `en/docs/04-interviews/anthropic-fde-interview-guide.md` | not translated yet |
-| `docs/04-面试通关/CASE框架与Delta案例.md` | `en/docs/04-interviews/case-framework-and-delta-case-study.md` | not translated yet |
-| `docs/04-面试通关/Decomposition拆解面.md` | `en/docs/04-interviews/decomposition-interview.md` | not translated yet |
+| `docs/03-AI落地/RAG实战精要.md` | [`en/docs/03-ai-in-production/rag-practice-essentials.md`](docs/03-ai-in-production/rag-practice-essentials.md) | RAG practice essentials |
+| `docs/03-AI落地/企业AI落地全景.md` | [`en/docs/03-ai-in-production/enterprise-ai-in-production-overview.md`](docs/03-ai-in-production/enterprise-ai-in-production-overview.md) | Enterprise AI in production overview |
+| `docs/03-AI落地/架构决策树.md` | [`en/docs/03-ai-in-production/architecture-decision-tree.md`](docs/03-ai-in-production/architecture-decision-tree.md) | Architecture decision tree |
+| `docs/03-AI落地/生产化清单.md` | [`en/docs/03-ai-in-production/productionization-checklist.md`](docs/03-ai-in-production/productionization-checklist.md) | Productionization checklist |
+| `docs/03-AI落地/评测Eval与Guardrails.md` | [`en/docs/03-ai-in-production/eval-and-guardrails.md`](docs/03-ai-in-production/eval-and-guardrails.md) | Evals and guardrails |
+| `docs/04-面试通关/4-6周备面计划.md` | [`en/docs/04-interviews/4-6-week-interview-prep-plan.md`](docs/04-interviews/4-6-week-interview-prep-plan.md) | 4–6 week interview prep plan |
+| `docs/04-面试通关/AI初创公司面试指南.md` | [`en/docs/04-interviews/ai-startup-interview-guide.md`](docs/04-interviews/ai-startup-interview-guide.md) | AI startup interview guide |
+| `docs/04-面试通关/AI系统设计案例操练.md` | [`en/docs/04-interviews/ai-system-design-case-drills.md`](docs/04-interviews/ai-system-design-case-drills.md) | AI System Design Cases |
+| `docs/04-面试通关/Anthropic-FDE面试指南.md` | [`en/docs/04-interviews/anthropic-fde-interview-guide.md`](docs/04-interviews/anthropic-fde-interview-guide.md) | Anthropic FDE interview guide |
+| `docs/04-面试通关/CASE框架与Delta案例.md` | [`en/docs/04-interviews/case-framework-and-delta-case-study.md`](docs/04-interviews/case-framework-and-delta-case-study.md) | The C.A.S.E. framework and the Delta case collection |
+| `docs/04-面试通关/Decomposition拆解面.md` | [`en/docs/04-interviews/decomposition-interview.md`](docs/04-interviews/decomposition-interview.md) | The Decomposition interview |
 | `docs/04-面试通关/Google-FDE面试指南.md` | `en/docs/04-interviews/google-fde-interview-guide.md` | not translated yet |
 | `docs/04-面试通关/OpenAI-FDE面试指南.md` | `en/docs/04-interviews/openai-fde-interview-guide.md` | not translated yet |
 | `docs/04-面试通关/Palantir-FDSE面试指南.md` | `en/docs/04-interviews/palantir-fdse-interview-guide.md` | not translated yet |

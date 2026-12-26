@@ -9,44 +9,44 @@
 
 **Getting started**
 
-* [如何使用本仓库 (pending)](/docs/00-导读/如何使用本仓库.md)
-* [学习路径-转岗者 (pending)](/docs/00-导读/学习路径-转岗者.md)
-* [学习路径-零基础 (pending)](/docs/00-导读/学习路径-零基础.md)
-* [术语表 (pending)](/docs/00-导读/术语表.md)
-* [扩展阅读清单 (pending)](/docs/00-导读/扩展阅读清单.md)
+* [How to use this repository](/en/docs/00-getting-started/how-to-use-this-repo.md)
+* [Learning path: career changers (main path)](/en/docs/00-getting-started/learning-path-career-changers.md)
+* [Learning path: beginners / weak programming background](/en/docs/00-getting-started/learning-path-beginners.md)
+* [Glossary](/en/docs/00-getting-started/glossary.md)
+* [Further reading list](/en/docs/00-getting-started/further-reading-list.md)
 
 **01 Understanding the role**
 
 * [What is an FDE](/en/docs/01-understanding-the-role/what-is-fde.md)
-* [人设使命与技术栈 (pending)](/docs/01-角色认知/FDE人设使命与技术栈.md)
-* [公司图谱与岗位差异 (pending)](/docs/01-角色认知/公司图谱与岗位差异.md)
-* [能力模型与成长路径 (pending)](/docs/01-角色认知/能力模型与成长路径.md)
-* [适合谁不适合谁 (pending)](/docs/01-角色认知/适合谁不适合谁.md)
-* [FDE 与 SWE 对比 (pending)](/docs/01-角色认知/FDE与SWE对比.md)
-* [如何成为 FDE (pending)](/docs/01-角色认知/如何成为FDE.md)
+* [The FDE persona, mission, and the modern tech stack](/en/docs/01-understanding-the-role/fde-persona-mission-tech-stack.md)
+* [Company map and role differences](/en/docs/01-understanding-the-role/company-map-and-role-differences.md)
+* [Capability model and growth path](/en/docs/01-understanding-the-role/capability-model-and-growth-path.md)
+* [Who fits, and who doesn't](/en/docs/01-understanding-the-role/who-fits-and-who-doesnt.md)
+* [FDE vs SWE](/en/docs/01-understanding-the-role/fde-vs-swe.md)
+* [How to become an FDE](/en/docs/01-understanding-the-role/how-to-become-fde.md)
 
 **02 Delivery methodology**
 
-* [Discover-Design-Deploy-Review (pending)](/docs/02-交付方法论/Discover-Design-Deploy-Review.md)
-* [需求发现与问题拆解 (pending)](/docs/02-交付方法论/需求发现与问题拆解.md)
-* [POC 到生产 (pending)](/docs/02-交付方法论/POC到生产.md)
-* [客户沟通与阻力处理 (pending)](/docs/02-交付方法论/客户沟通与阻力处理.md)
-* [咨询思维与软技能栈 (pending)](/docs/02-交付方法论/咨询思维与软技能栈.md)
-* [反模式与踩坑 (pending)](/docs/02-交付方法论/反模式与踩坑.md)
-* [客户成果方法论 (pending)](/docs/02-交付方法论/客户成果方法论.md)
+* [Discover → Design → Deploy → Review](/en/docs/02-delivery-methodology/discover-design-deploy-review.md)
+* [Requirement discovery and problem decomposition](/en/docs/02-delivery-methodology/discovery-and-problem-decomposition.md)
+* [From POC to production](/en/docs/02-delivery-methodology/poc-to-production.md)
+* [Customer communication and resistance handling](/en/docs/02-delivery-methodology/customer-communication-and-resistance-handling.md)
+* [Consulting mindset and the soft skills stack](/en/docs/02-delivery-methodology/consulting-mindset-and-soft-skills-stack.md)
+* [Anti-patterns and pitfalls](/en/docs/02-delivery-methodology/anti-patterns-and-pitfalls.md)
+* [Customer Outcomes Methodology](/en/docs/02-delivery-methodology/customer-outcome-methodology.md)
 
 **03 AI in production**
 
-* [企业 AI 落地全景 (pending)](/docs/03-AI落地/企业AI落地全景.md)
-* [RAG 实战精要 (pending)](/docs/03-AI落地/RAG实战精要.md)
+* [Enterprise AI in production overview](/en/docs/03-ai-in-production/enterprise-ai-in-production-overview.md)
+* [RAG practice essentials](/en/docs/03-ai-in-production/rag-practice-essentials.md)
 * [Agent 与工具调用 (pending)](/docs/03-AI落地/Agent与工具调用.md)
 * [Agent 开发工程经验 (pending)](/docs/03-AI落地/Agent开发工程经验.md)
 * [Google ADK 与多 Agent (pending)](/docs/03-AI落地/Google-ADK与多Agent编排.md)
-* [评测 Eval 与 Guardrails (pending)](/docs/03-AI落地/评测Eval与Guardrails.md)
+* [Evals and guardrails](/en/docs/03-ai-in-production/eval-and-guardrails.md)
 * [LLM 评测双环 (pending)](/docs/03-AI落地/LLM评测双环.md)
-* [生产化清单 (pending)](/docs/03-AI落地/生产化清单.md)
-* [架构决策树 (pending)](/docs/03-AI落地/架构决策树.md)
-* [AI 系统设计课程·基础篇 (pending)](/docs/03-AI落地/AI系统设计课程-基础篇.md)
+* [Productionization checklist](/en/docs/03-ai-in-production/productionization-checklist.md)
+* [Architecture decision tree](/en/docs/03-ai-in-production/architecture-decision-tree.md)
+* [AI system design course · Fundamentals (Foundations)](/en/docs/03-ai-in-production/ai-system-design-course-fundamentals.md)
 * [AI 系统设计课程·生产篇 (pending)](/docs/03-AI落地/AI系统设计课程-生产篇.md)
 
 **04 Interviews**
@@ -55,21 +55,21 @@
 * [公司差异与薪酬 (pending)](/docs/04-面试通关/公司差异与薪酬.md)
 * [Palantir FDSE 面试指南 (pending)](/docs/04-面试通关/Palantir-FDSE面试指南.md)
 * [OpenAI FDE 面试指南 (pending)](/docs/04-面试通关/OpenAI-FDE面试指南.md)
-* [Anthropic FDE 面试指南 (pending)](/docs/04-面试通关/Anthropic-FDE面试指南.md)
+* [Anthropic FDE interview guide](/en/docs/04-interviews/anthropic-fde-interview-guide.md)
 * [Google FDE 面试指南 (pending)](/docs/04-面试通关/Google-FDE面试指南.md)
-* [AI 初创公司面试指南 (pending)](/docs/04-面试通关/AI初创公司面试指南.md)
+* [AI startup interview guide](/en/docs/04-interviews/ai-startup-interview-guide.md)
 * [面试练习操练系统 (pending)](/docs/04-面试通关/面试练习操练系统.md)
 * [客户模拟操练 (pending)](/docs/04-面试通关/客户模拟操练.md)
 * [代码库 / Learning 操练 (pending)](/docs/04-面试通关/代码库Learning操练.md)
-* [AI 系统设计案例操练 (pending)](/docs/04-面试通关/AI系统设计案例操练.md)
+* [AI System Design Cases](/en/docs/04-interviews/ai-system-design-case-drills.md)
 * [价值观与招聘经理操练 (pending)](/docs/04-面试通关/价值观与招聘经理操练.md)
-* [Decomposition 拆解面 (pending)](/docs/04-面试通关/Decomposition拆解面.md)
-* [C.A.S.E. 与 Delta 案例 (pending)](/docs/04-面试通关/CASE框架与Delta案例.md)
+* [The Decomposition interview](/en/docs/04-interviews/decomposition-interview.md)
+* [The C.A.S.E. framework and the Delta case collection](/en/docs/04-interviews/case-framework-and-delta-case-study.md)
 * [技术方案与 LLM 系统设计 (pending)](/docs/04-面试通关/技术方案与LLM系统设计.md)
 * [编码与 Learning 轮 (pending)](/docs/04-面试通关/编码与Learning轮.md)
 * [行为面 STAR 题库 (pending)](/docs/04-面试通关/行为面STAR题库.md)
 * [Take-home 与演示 (pending)](/docs/04-面试通关/Take-home与演示.md)
-* [4–6 周备面计划 (pending)](/docs/04-面试通关/4-6周备面计划.md)
+* [4–6 week interview prep plan](/en/docs/04-interviews/4-6-week-interview-prep-plan.md)
 
 **05 Skill building**
 

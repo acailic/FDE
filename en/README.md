@@ -11,7 +11,7 @@ It does not just cover models and demos; it spans the complete path of an AI pro
 
 [Read online](https://vangong1999.github.io/FDE/) · [The four-week career-change path](https://vangong1999.github.io/FDE/#/docs/00-导读/学习路径-转岗者.md) · [Interview question bank](https://vangong1999.github.io/FDE/#/docs/09-面试题/README.md) · [Contributing guide](../CONTRIBUTING.md)
 
-On [**X @huahua11022**](https://x.com/huahua11022) I share AI news, AI agent development, and AI Infra practice, and talk about open source projects and enterprise AI-in-production cases. Follow along!
+On [**X @huahua11022**](https://x.com/huahua11022) I share cutting-edge AI news, AI agent development, and AI Infra practice, and talk about open source projects and enterprise AI-in-production cases. Follow along!
 
 If you are moving from backend / full-stack work into FDE, Applied AI, Solutions Engineer, or AI Architect roles, this repository can serve as a Chinese-language learning path, delivery handbook, and interview training ground.
 
@@ -27,9 +27,9 @@ If you are moving from backend / full-stack work into FDE, Applied AI, Solutions
 
 | Your goal | Recommended entry point | What you get |
 | --- | --- | --- |
-| Backend / full-stack to FDE | [Career-change learning path](../docs/00-导读/学习路径-转岗者.md) | Role understanding, a capability map, and a four-week study order |
-| Building AI engineering fundamentals from zero | [Beginner path](../docs/00-导读/学习路径-零基础.md) | A remedial map of programming, data, model, and system basics |
-| Already running customer projects | [Delivery methodology](../docs/02-交付方法论/Discover-Design-Deploy-Review.md) | The delivery rhythm and checkpoints from discovery to go-live |
+| Backend / full-stack to FDE | [Career-change learning path](./docs/00-getting-started/learning-path-career-changers.md) | Role understanding, a capability map, and a four-week study order |
+| Building AI engineering fundamentals from zero | [Beginner path](./docs/00-getting-started/learning-path-beginners.md) | A remedial map of programming, data, model, and system basics |
+| Already running customer projects | [Delivery methodology](./docs/02-delivery-methodology/discover-design-deploy-review.md) | The delivery rhythm and checkpoints from discovery to go-live |
 | Preparing for FDE / FDSE interviews | [The interview landscape](../docs/04-面试通关/面试全景与公司对照.md) | Company differences, system design, decomposition rounds, and behavioral interviews |
 | Filling AI concept gaps fast | [Concept courses](../docs/10-概念课程/README.md) | LLM, RAG, agents, MLOps, serving, security, and the client-facing side |
 | Learning Palantir Ontology | [Ontology documentation](../docs/14-Palantir-Ontology官方文档/README.md) | A Chinese-language index, glossary, and offline reading entry to the official documentation |
@@ -49,10 +49,10 @@ For the advanced stage, keep going with [industry cases](../docs/06-行业案例
 
 ### Core reading
 
-1. [Introduction and learning paths](../docs/00-导读/如何使用本仓库.md)
+1. [Introduction and learning paths](./docs/00-getting-started/how-to-use-this-repo.md)
 2. [Understanding the FDE role](./docs/01-understanding-the-role/what-is-fde.md)
-3. [Delivery methodology](../docs/02-交付方法论/Discover-Design-Deploy-Review.md)
-4. [Enterprise AI in production](../docs/03-AI落地/企业AI落地全景.md)
+3. [Delivery methodology](./docs/02-delivery-methodology/discover-design-deploy-review.md)
+4. [Enterprise AI in production](./docs/03-ai-in-production/enterprise-ai-in-production-overview.md)
 5. [Passing the FDE interview](../docs/04-面试通关/面试全景与公司对照.md)
 
 ### Technology and engineering
