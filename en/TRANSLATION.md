@@ -7,7 +7,7 @@ This directory holds the English edition of the FDE (Forward Deployed Engineer) 
 
 ## Scope
 
-Translated (the repository's own content): getting started (`00`), the role (`01`), delivery methodology (`02`), AI in production (`03`), interviews (`04`), skill building (`05`), industry cases (`06`), the toolbox (`08`), interview questions (`09`), concept courses (`10`), templates, the README and the cover page.
+In scope for translation (the repository's own content): getting started (`00`), the role (`01`), delivery methodology (`02`), AI in production (`03`), interviews (`04`), skill building (`05`), industry cases (`06`), the toolbox (`08`), interview questions (`09`), concept courses (`10`), templates, the README and the cover page.
 
 Not translated — third-party material that the repository's MIT licence does not cover: `07` digests of English-language articles, `11` notes from an external course, `12`–`13` archived WeChat articles, `14` Palantir documentation (its `en/` folder already holds the English originals), `15` notes from a paid newsletter series. Links pointing there lead to the Chinese originals.
 

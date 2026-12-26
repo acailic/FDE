@@ -1,7 +1,7 @@
 <!-- en-source: README.md sha256:dc60b74051b987b30683547932b8e55f0a2dc7af8961efe331e022bc457b1714 -->
 # The FDE knowledge base: getting AI actually delivered to the business
 
-**English** · [简体中文](../README.md)
+**English** · [简体中文](../)
 
 An English-language learning and hands-on knowledge base for **FDE (Forward Deployed Engineer)** — the English edition of a Chinese-language knowledge base.
 
@@ -124,7 +124,7 @@ If this repository saved you some detours, a Star is appreciated; if you want to
 
 ## Copyright and citation
 
-- Original content in this repository is under the [MIT License](../LICENSE).
+- Original content in this repository is under the [MIT License](https://github.com/VanGong1999/FDE/blob/main/LICENSE).
 - Close readings of English sources, WeChat official account articles, and official documentation remain the property of their authors or original publishers; keep the original attribution when citing.
 - The [Understanding FDE series](../docs/12-读懂FDE系列/README.md) and the [Understanding Ontology series](../docs/13-读懂Ontology系列/README.md) are offline archives of original articles from the WeChat official account "AI Office Worker Xiao Yi" (AI打工人小伊); see each article for its author, date, and source.
 - Sources for the whole repository are in [references/sources.md](../references/sources.md).

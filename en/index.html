@@ -13,6 +13,7 @@
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2300a88f'/%3E%3Cpath d='M17 14h30v9H27v10h17v9H27v18h-10z' fill='%2307111f'/%3E%3C/svg%3E" />
   <link rel="stylesheet" href="//cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css" />
   <link rel="stylesheet" href="//cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <script src="search-paths.js"></script>
   <link rel="stylesheet" href="../assets/custom.css" />
 </head>
 <body>
@@ -50,7 +51,7 @@
           var topbar = document.createElement('header');
           topbar.className = 'fde-topbar';
           topbar.innerHTML = [
-            '<a class="fde-brand" href="#/" aria-label="Back to the FDE knowledge base home">',
+            '<a class="fde-brand" href="#/en/README" aria-label="Back to the FDE knowledge base home">',
             '<span class="fde-brand-mark">F</span>',
             '<span><strong>FDE</strong><small>FIELD DEPLOYMENT ENGINEERING</small></span>',
             '</a>',
@@ -145,22 +146,32 @@
     // The entry page sits at <root>/en/ (…/en/, …/en/index.html): strip that suffix to get the repository root.
     var fdeBase = location.pathname.replace(/index\.html$/, '').replace(/en\/?$/, '');
 
+    // docsify resolves ./ and ../ against the hash route, and the route of the bare entry URL (…/en/) is "/".
+    // Land on the README's own route, so that ./docs/… resolves to /en/docs/… and the English sidebar loads.
+    var fdeAtRoot = function () { return !location.hash || location.hash === '#' || location.hash === '#/'; };
+    var fdeToHome = function () { location.replace(location.href.split('#')[0] + '#/en/README'); };
+    if (fdeAtRoot()) { fdeToHome(); }
+    window.addEventListener('hashchange', function () { if (fdeAtRoot()) { fdeToHome(); } });
+
     window.$docsify = {
       name: 'FDE Knowledge Base',
       repo: 'https://github.com/VanGong1999/FDE',
       basePath: fdeBase,
       loadSidebar: true,
-      coverpage: 'en/_coverpage.md',
+      coverpage: ['/en/README'],
       onlyCover: false,
       subMaxLevel: 3,
       auto2top: true,
       // ./ and ../ links in the documents resolve against the current page; the sidebar uses /en/docs/... paths
       relativePath: true,
+      // `../` is the language switch to the Chinese edition: kept as a plain link, docsify would route it back here
+      noCompileLinks: ['../'],
       homepage: 'en/README.md',
       search: {
         placeholder: 'Search',
         noData: 'No results',
-        paths: 'auto',
+        namespace: 'en',
+        paths: window.FDE_SEARCH_PATHS || 'auto',
         depth: 4
       },
       alias: {
