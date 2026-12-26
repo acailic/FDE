@@ -27,7 +27,7 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/09-面试题/README.md` | 1 | 1 |
 | `docs/10-概念课程/01-LLM与GenAI基础` | 33 | 33 |
 | `docs/10-概念课程/02-检索与Agent` | 33 | 33 |
-| `docs/10-概念课程/03-评测与ML基础` | 25 | 19 |
+| `docs/10-概念课程/03-评测与ML基础` | 25 | 25 |
 | `docs/10-概念课程/04-生产系统设计` | 21 | 12 |
 | `docs/10-概念课程/05-MLOps与生命周期` | 8 | 0 |
 | `docs/10-概念课程/06-ML基础设施与Serving` | 11 | 0 |
@@ -38,7 +38,7 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/10-概念课程/11-后端开发第一性原理` | 32 | 0 |
 | `docs/10-概念课程/README.md` | 1 | 0 |
 | `docs/templates` | 9 | 9 |
-| **Total** | **417** | **298** |
+| **Total** | **417** | **304** |
 
 ## File map
 
@@ -302,12 +302,12 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/10-概念课程/02-检索与Agent/31-文档解析与抽取.md` | [`en/docs/10-concept-courses/02-retrieval-and-agents/31-document-parsing-and-extraction.md`](docs/10-concept-courses/02-retrieval-and-agents/31-document-parsing-and-extraction.md) | 31 · Document parsing and extraction |
 | `docs/10-概念课程/02-检索与Agent/32-Agent-Harness开源实践对照.md` | [`en/docs/10-concept-courses/02-retrieval-and-agents/32-agent-harness-open-source-comparison.md`](docs/10-concept-courses/02-retrieval-and-agents/32-agent-harness-open-source-comparison.md) | 32 · Agent Harness open-source practices compared (Pi / Hermes / OpenClaw / Codex / Claud… |
 | `docs/10-概念课程/02-检索与Agent/README.md` | [`en/docs/10-concept-courses/02-retrieval-and-agents/README.md`](docs/10-concept-courses/02-retrieval-and-agents/README.md) | 02 · Retrieval and Agent concept course |
-| `docs/10-概念课程/03-评测与ML基础/01-信息论Entropy-CrossEntropy-KL-Perplexity.md` | `en/docs/10-concept-courses/03-evaluation-and-ml-fundamentals/01-entropy-cross-entropy-kl-perplexity.md` | not translated yet |
-| `docs/10-概念课程/03-评测与ML基础/02-精确率召回率F1.md` | `en/docs/10-concept-courses/03-evaluation-and-ml-fundamentals/02-precision-recall-f1.md` | not translated yet |
-| `docs/10-概念课程/03-评测与ML基础/03-梯度下降与学习率.md` | `en/docs/10-concept-courses/03-evaluation-and-ml-fundamentals/03-gradient-descent-and-learning-rate.md` | not translated yet |
-| `docs/10-概念课程/03-评测与ML基础/04-偏差方差权衡.md` | `en/docs/10-concept-courses/03-evaluation-and-ml-fundamentals/04-bias-variance-trade-off.md` | not translated yet |
-| `docs/10-概念课程/03-评测与ML基础/05-过拟合与正则化.md` | `en/docs/10-concept-courses/03-evaluation-and-ml-fundamentals/05-overfitting-and-regularization.md` | not translated yet |
-| `docs/10-概念课程/03-评测与ML基础/06-金标数据集与Eval集.md` | `en/docs/10-concept-courses/03-evaluation-and-ml-fundamentals/06-golden-set-and-eval-set.md` | not translated yet |
+| `docs/10-概念课程/03-评测与ML基础/01-信息论Entropy-CrossEntropy-KL-Perplexity.md` | [`en/docs/10-concept-courses/03-evaluation-and-ml-fundamentals/01-entropy-cross-entropy-kl-perplexity.md`](docs/10-concept-courses/03-evaluation-and-ml-fundamentals/01-entropy-cross-entropy-kl-perplexity.md) | Information theory: Entropy / Cross-Entropy / KL / Perplexity |
+| `docs/10-概念课程/03-评测与ML基础/02-精确率召回率F1.md` | [`en/docs/10-concept-courses/03-evaluation-and-ml-fundamentals/02-precision-recall-f1.md`](docs/10-concept-courses/03-evaluation-and-ml-fundamentals/02-precision-recall-f1.md) | Precision, recall and F1 |
+| `docs/10-概念课程/03-评测与ML基础/03-梯度下降与学习率.md` | [`en/docs/10-concept-courses/03-evaluation-and-ml-fundamentals/03-gradient-descent-and-learning-rate.md`](docs/10-concept-courses/03-evaluation-and-ml-fundamentals/03-gradient-descent-and-learning-rate.md) | Gradient descent and the learning rate |
+| `docs/10-概念课程/03-评测与ML基础/04-偏差方差权衡.md` | [`en/docs/10-concept-courses/03-evaluation-and-ml-fundamentals/04-bias-variance-trade-off.md`](docs/10-concept-courses/03-evaluation-and-ml-fundamentals/04-bias-variance-trade-off.md) | The bias-variance trade-off |
+| `docs/10-概念课程/03-评测与ML基础/05-过拟合与正则化.md` | [`en/docs/10-concept-courses/03-evaluation-and-ml-fundamentals/05-overfitting-and-regularization.md`](docs/10-concept-courses/03-evaluation-and-ml-fundamentals/05-overfitting-and-regularization.md) | Overfitting and regularization |
+| `docs/10-概念课程/03-评测与ML基础/06-金标数据集与Eval集.md` | [`en/docs/10-concept-courses/03-evaluation-and-ml-fundamentals/06-golden-set-and-eval-set.md`](docs/10-concept-courses/03-evaluation-and-ml-fundamentals/06-golden-set-and-eval-set.md) | Golden sets and eval sets |
 | `docs/10-概念课程/03-评测与ML基础/07-校准与不确定性.md` | [`en/docs/10-concept-courses/03-evaluation-and-ml-fundamentals/07-calibration-and-uncertainty.md`](docs/10-concept-courses/03-evaluation-and-ml-fundamentals/07-calibration-and-uncertainty.md) | Calibration and uncertainty |
 | `docs/10-概念课程/03-评测与ML基础/08-LLM-as-Judge.md` | [`en/docs/10-concept-courses/03-evaluation-and-ml-fundamentals/08-llm-as-judge.md`](docs/10-concept-courses/03-evaluation-and-ml-fundamentals/08-llm-as-judge.md) | LLM-as-Judge |
 | `docs/10-概念课程/03-评测与ML基础/09-评测RAG系统.md` | [`en/docs/10-concept-courses/03-evaluation-and-ml-fundamentals/09-evaluating-rag-systems.md`](docs/10-concept-courses/03-evaluation-and-ml-fundamentals/09-evaluating-rag-systems.md) | Evaluating RAG systems |
