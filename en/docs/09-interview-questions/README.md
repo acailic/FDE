@@ -93,7 +93,7 @@ The sidebar and the titles in the tables below all come from each question's own
 
 | # | Question |
 |---|------|
-| 01 | [Explain how the CUDA execution model maps to the hardware: grids, thread blocks, warps, and streaming multiprocessors (SMs)](../../../docs/09-面试题/06-ML基础设施与Serving/1.cuda执行模型如何映射硬件.md) |
+| 01 | [Explain how the CUDA execution model maps to hardware: grid, thread block, warp, streaming multiprocessor (SM)](./6-ml-infrastructure-and-serving/1-cuda-execution-model-hardware-mapping.md) |
 | 02 | [Walk me through the GPU memory hierarchy: registers, shared memory, L2 cache, HBM. Where does each kind of data live, and why?](../../../docs/09-面试题/06-ML基础设施与Serving/2.梳理gpu的存储层次.md) |
 | 03 | [What is warp divergence? Why does it hurt performance?](../../../docs/09-面试题/06-ML基础设施与Serving/3.线程束分化.md) |
 | 04 | [Explain memory coalescing and shared-memory bank conflicts. If a CUDA kernel has both problems, how do you fix them?](../../../docs/09-面试题/06-ML基础设施与Serving/4.内存合并访问和共享内存体冲突.md) |
