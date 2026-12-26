@@ -2,7 +2,7 @@
 # Productionization checklist
 
 When turning a pilot into an operable system, use this checklist for engineering readiness and the Go/No-Go.  
-Compare: [Production go-live checklist](../08-toolbox-and-checklists/production-go-live-checklist.md) (ticked in the meeting), [change management](../../../docs/05-能力补强/变更管理与培训设计.md), [evals](./eval-and-guardrails.md).
+Compare: [Production go-live checklist](../08-toolbox-and-checklists/production-go-live-checklist.md) (ticked in the meeting), [change management](../05-skill-building/change-management-and-training-design.md), [evals](./eval-and-guardrails.md).
 
 ---
 
@@ -96,7 +96,7 @@ See [evals](./eval-and-guardrails.md) and [the dual eval loop](./llm-eval-double
 - [ ] Known limitations visible to users (honest UX)  
 - [ ] Day 2: who is on call, who changes prompts, who approves tools  
 
-See [change management and training](../../../docs/05-能力补强/变更管理与培训设计.md).
+See [change management and training](../05-skill-building/change-management-and-training-design.md).
 
 ---
 

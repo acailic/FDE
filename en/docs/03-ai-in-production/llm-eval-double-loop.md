@@ -120,7 +120,7 @@ Practice points (paraphrased):
 3. For steps that need determinism, get real results from a simulator/tool instead of leaving it all to the model's "feel".  
 4. When models get stronger, the ideal is to **rerun the same eval set** out of the box — which is why eval assets are worth more than any single prompt.
 
-In regulated environments, "the pipeline runs in 6–8 weeks" and "the consultants trust it enough to actually use it" are often months apart — the outer loop and experts in the loop cannot be skipped. See the [Morgan Stanley case](../../../docs/06-行业案例/07-Morgan-Stanley-OpenAI.md).
+In regulated environments, "the pipeline runs in 6–8 weeks" and "the consultants trust it enough to actually use it" are often months apart — the outer loop and experts in the loop cannot be skipped. See the [Morgan Stanley case](../06-industry-cases/07-morgan-stanley-openai.md).
 
 For quick validation (mentioned in the interview): official Playground-style tools work as feasibility probes — "run a screenshot/sample 10 times and count the successes" — before deciding whether to start a project; they cannot replace production evals.
 
