@@ -22,7 +22,7 @@ Palantir invented the forward-deployed model (and the FDSE / FDE titles), and it
 - It hires across the widest seniority range. Unlike the frontier labs, Palantir's forward-deployed team recruits at every experience level, per The Pragmatic Engineer, including engineers with only one year of experience out of college. If you are early in your career, this is the most open door.
 - Its process centers on decomposition, not algorithms. The signature round is open-ended decomposition; grinding algorithms alone will not get you through it.
 
-Compensation (Levels.fyi, self-reported, as of July 2026): the median total compensation for the Forward Deployed Software Engineer title in the US is roughly $201k, in a range of about $159k to $325k. Self-reported data, for directional guidance only.
+Compensation (Levels.fyi, self-reported, as of July 2026): the median total compensation for the Forward Deployed Software Engineer title in the US is roughly \$201k, in a range of about \$159k to \$325k. Self-reported data, for directional guidance only.
 
 ## OpenAI — the deepest seniority bar
 
