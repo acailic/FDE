@@ -4,7 +4,7 @@
 > Compiled and expanded from Awesome Forward Deployment Engineering.  
 > FDE work often starts with a "data audit": if you can't untangle the customer's twenty years of dirty schemas, you can't build AI on top of them.
 
-Related: [Snowflake/Databricks in the field](./snowflake-and-databricks-in-the-field.md), [GCP cloud architecture](./gcp-cloud-architecture-and-infrastructure.md), [Domain-specific data analysis assistant](../../../docs/06-行业案例/06-限域数据分析助手.md).
+Related: [Snowflake/Databricks in the field](./snowflake-and-databricks-in-the-field.md), [GCP cloud architecture](./gcp-cloud-architecture-and-infrastructure.md), [Domain-specific data analysis assistant](../06-industry-cases/06-scoped-data-analysis-assistant.md).
 
 ---
 
@@ -104,7 +104,7 @@ For template ideas see [Site survey](../08-toolbox-and-checklists/site-survey-an
 | 5–6 | Design a star schema or OBT for some business, and write down the trade-offs |
 | 7–8 | Run a small Bronze→Silver sample locally with DuckDB |
 | 9–10 | Write 3 data quality rules as pseudocode/SQL |
-| 11–14 | Following the [domain-specific data analysis assistant](../../../docs/06-行业案例/06-限域数据分析助手.md) approach, list golden questions |
+| 11–14 | Following the [domain-specific data analysis assistant](../06-industry-cases/06-scoped-data-analysis-assistant.md) approach, list golden questions |
 
 ---
 

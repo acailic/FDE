@@ -3,7 +3,7 @@
 
 At data-platform customers (or Databricks-like employers), FDEs often have to deliver on a **lakehouse / cloud data warehouse**, not just call a Chat API. This note gives you hands-on depth: enough to hold a conversation with the data platform team and finish a pilot.
 
-Related: [Data engineering foundations](./data-engineering-foundations-course.md), [Domain-specific data analysis assistant](../../../docs/06-行业案例/06-限域数据分析助手.md), [SSO and permissions](./enterprise-sso-and-permission-model.md).
+Related: [Data engineering foundations](./data-engineering-foundations-course.md), [Domain-specific data analysis assistant](../06-industry-cases/06-scoped-data-analysis-assistant.md), [SSO and permissions](./enterprise-sso-and-permission-model.md).
 
 ---
 
@@ -67,7 +67,7 @@ Read together with the [SSO note](./enterprise-sso-and-permission-model.md): enf
 - [ ] Audit: who ran which SQL  
 - [ ] A golden question set (including error-prone metric definitions)  
 
-Case study: [Domain-specific data analysis assistant](../../../docs/06-行业案例/06-限域数据分析助手.md).
+Case study: [Domain-specific data analysis assistant](../06-industry-cases/06-scoped-data-analysis-assistant.md).
 
 ---
 
