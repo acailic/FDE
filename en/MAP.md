@@ -23,7 +23,7 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/09-面试题/1.LLM和AI基础` | 20 | 20 |
 | `docs/09-面试题/10.客户面手艺` | 21 | 21 |
 | `docs/09-面试题/2.RAG和Agent系统` | 20 | 14 |
-| `docs/09-面试题/4.生产系统设计` | 12 | 0 |
+| `docs/09-面试题/4.生产系统设计` | 12 | 6 |
 | `docs/09-面试题/README.md` | 1 | 1 |
 | `docs/10-概念课程/01-LLM与GenAI基础` | 33 | 1 |
 | `docs/10-概念课程/02-检索与Agent` | 33 | 0 |
@@ -38,7 +38,7 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/10-概念课程/11-后端开发第一性原理` | 32 | 0 |
 | `docs/10-概念课程/README.md` | 1 | 0 |
 | `docs/templates` | 9 | 9 |
-| **Total** | **417** | **184** |
+| **Total** | **417** | **190** |
 
 ## File map
 
@@ -223,12 +223,12 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/09-面试题/2.RAG和Agent系统/7.设计混合检索.md` | [`en/docs/09-interview-questions/2-rag-and-agent-systems/7-designing-hybrid-retrieval.md`](docs/09-interview-questions/2-rag-and-agent-systems/7-designing-hybrid-retrieval.md) | Design a hybrid retrieval stack: BM25, vector retrieval, and a reranker. What does each s… |
 | `docs/09-面试题/2.RAG和Agent系统/8.诊断准确率只有60的rag.md` | [`en/docs/09-interview-questions/2-rag-and-agent-systems/8-diagnosing-rag-at-60-accuracy.md`](docs/09-interview-questions/2-rag-and-agent-systems/8-diagnosing-rag-at-60-accuracy.md) | A customer's RAG pilot answers only 60% of questions correctly. Diagnose the root cause |
 | `docs/09-面试题/2.RAG和Agent系统/9.行业术语导致检索失败.md` | [`en/docs/09-interview-questions/2-rag-and-agent-systems/9-jargon-breaking-retrieval.md`](docs/09-interview-questions/2-rag-and-agent-systems/9-jargon-breaking-retrieval.md) | The customer's internal jargon is breaking retrieval. Fine-tune the embedding model, add… |
-| `docs/09-面试题/4.生产系统设计/1.为个性化信息流设计排序模型.md` | `en/docs/09-interview-questions/4-production-system-design/1-personalized-feed-ranking-model.md` | not translated yet |
-| `docs/09-面试题/4.生产系统设计/10.为在线课程设计搜索引擎.md` | `en/docs/09-interview-questions/4-production-system-design/10-online-course-search-engine.md` | not translated yet |
-| `docs/09-面试题/4.生产系统设计/11.为短视频信息流设计排序系统.md` | `en/docs/09-interview-questions/4-production-system-design/11-short-video-feed-ranking-system.md` | not translated yet |
-| `docs/09-面试题/4.生产系统设计/12.为商品交易市场搜索设计排序学习.md` | `en/docs/09-interview-questions/4-production-system-design/12-learning-to-rank-marketplace-search.md` | not translated yet |
-| `docs/09-面试题/4.生产系统设计/2.设计音乐推荐流.md` | `en/docs/09-interview-questions/4-production-system-design/2-music-recommendation-feed.md` | not translated yet |
-| `docs/09-面试题/4.生产系统设计/3.为广告排序系统设计评估框架.md` | `en/docs/09-interview-questions/4-production-system-design/3-ad-ranking-eval-framework.md` | not translated yet |
+| `docs/09-面试题/4.生产系统设计/1.为个性化信息流设计排序模型.md` | [`en/docs/09-interview-questions/4-production-system-design/1-personalized-feed-ranking-model.md`](docs/09-interview-questions/4-production-system-design/1-personalized-feed-ranking-model.md) | Design a ranking model for a personalized feed (Instagram-style) |
+| `docs/09-面试题/4.生产系统设计/10.为在线课程设计搜索引擎.md` | [`en/docs/09-interview-questions/4-production-system-design/10-online-course-search-engine.md`](docs/09-interview-questions/4-production-system-design/10-online-course-search-engine.md) | Design a recommendation engine for an online course (or e-commerce) catalog |
+| `docs/09-面试题/4.生产系统设计/11.为短视频信息流设计排序系统.md` | [`en/docs/09-interview-questions/4-production-system-design/11-short-video-feed-ranking-system.md`](docs/09-interview-questions/4-production-system-design/11-short-video-feed-ranking-system.md) | Design a ranking system for a short-video “For You” feed |
+| `docs/09-面试题/4.生产系统设计/12.为商品交易市场搜索设计排序学习.md` | [`en/docs/09-interview-questions/4-production-system-design/12-learning-to-rank-marketplace-search.md`](docs/09-interview-questions/4-production-system-design/12-learning-to-rank-marketplace-search.md) | Design learning-to-rank (LTR) for product/marketplace search |
+| `docs/09-面试题/4.生产系统设计/2.设计音乐推荐流.md` | [`en/docs/09-interview-questions/4-production-system-design/2-music-recommendation-feed.md`](docs/09-interview-questions/4-production-system-design/2-music-recommendation-feed.md) | Design a music recommendation system (Spotify-style) |
+| `docs/09-面试题/4.生产系统设计/3.为广告排序系统设计评估框架.md` | [`en/docs/09-interview-questions/4-production-system-design/3-ad-ranking-eval-framework.md`](docs/09-interview-questions/4-production-system-design/3-ad-ranking-eval-framework.md) | Design an evaluation framework for an ads ranking system |
 | `docs/09-面试题/4.生产系统设计/4.视频库预测观看时长.md` | `en/docs/09-interview-questions/4-production-system-design/4-predicting-video-watch-time.md` | not translated yet |
 | `docs/09-面试题/4.生产系统设计/5.实时检测和虚假账号.md` | `en/docs/09-interview-questions/4-production-system-design/5-real-time-fake-account-detection.md` | not translated yet |
 | `docs/09-面试题/4.生产系统设计/6.CTR与CVR预估系统设计.md` | `en/docs/09-interview-questions/4-production-system-design/6-ctr-and-cvr-prediction-system.md` | not translated yet |
