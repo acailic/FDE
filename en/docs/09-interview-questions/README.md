@@ -51,43 +51,43 @@ The sidebar and the titles in the tables below all come from each question's own
 
 | # | Question |
 |---|------|
-| 01 | [Walk me through the full RAG pipeline, and where it usually goes wrong](../../../docs/09-面试题/2.RAG和Agent系统/1.RAG流水线.md) |
+| 01 | [A complete walkthrough of the RAG pipeline and the places where it usually breaks](./2-rag-and-agent-systems/1-rag-pipeline.md) |
 | 02 | [Document chunking for retrieval: how do you chunk documents, and how do you judge whether the chunks are good?](../../../docs/09-面试题/2.RAG和Agent系统/2.分块.md) |
-| 03 | [Keyword search vs vector search: what does each actually buy you in a RAG system?](../../../docs/09-面试题/2.RAG和Agent系统/3.向量搜索vs关键词搜索.md) |
-| 04 | [When should you not build an agent? Argue the case against building one](../../../docs/09-面试题/2.RAG和Agent系统/4.什么时候不需要构建agent.md) |
-| 05 | [Before a customer goes live with a RAG system, how would you evaluate it?](../../../docs/09-面试题/2.RAG和Agent系统/5.rag系统评估.md) |
-| 06 | [How would you chunk contracts, Slack threads, and table-heavy PDFs: one pipeline, or several different ones?](../../../docs/09-面试题/2.RAG和Agent系统/6.复杂pdf分块.md) |
-| 07 | [Design a hybrid retrieval stack: BM25, vector search, and a reranker. What problem does each stage fix or solve?](../../../docs/09-面试题/2.RAG和Agent系统/7.设计混合检索.md) |
+| 03 | [Keyword search vs vector search: what do the two actually deliver in a RAG system?](./2-rag-and-agent-systems/3-vector-vs-keyword-search.md) |
+| 04 | [When should you not use an agent? Making the case against building one](./2-rag-and-agent-systems/4-when-you-dont-need-an-agent.md) |
+| 05 | [Before letting a customer launch a RAG system, how would you evaluate it?](./2-rag-and-agent-systems/5-evaluating-rag-systems.md) |
+| 06 | [How would you chunk text from contracts, Slack threads, and table-heavy PDFs: one pipeline or several different ones?](./2-rag-and-agent-systems/6-chunking-complex-pdfs.md) |
+| 07 | [Design a hybrid retrieval stack: BM25, vector retrieval, and a reranker. What does each stage fix or solve?](./2-rag-and-agent-systems/7-designing-hybrid-retrieval.md) |
 | 08 | [A customer's RAG pilot answers only 60% of questions correctly. Debug the root cause](../../../docs/09-面试题/2.RAG和Agent系统/8.诊断准确率只有60的rag.md) |
 | 09 | [The customer's internal industry jargon is breaking retrieval. Fine-tune the embedding model, add a reranker, or rewrite queries?](../../../docs/09-面试题/2.RAG和Agent系统/9.行业术语导致检索失败.md) |
-| 10 | [Design a customer-service agent with order-status lookup and returns tools: how do you keep it safe and useful?](../../../docs/09-面试题/2.RAG和Agent系统/10.设计订单查询和退货工具代理设计.md) |
-| 11 | [A brand wants an agent that never gives financial advice, keeps the brand voice, and never mentions competitors. Design the guardrails.](../../../docs/09-面试题/2.RAG和Agent系统/11.设计防护护栏.md) |
-| 13 | [Your agent workflow takes 30 seconds. Design a streaming user experience, including handling for failures partway through.](../../../docs/09-面试题/2.RAG和Agent系统/13.流式交互设计.md) |
-| 14 | [Build a healthcare document QA system: a wrong answer is worse than no answer. How do you make the system reliably say “I don't know”?](../../../docs/09-面试题/2.RAG和Agent系统/14.构建医疗领域问答系统.md) |
-| 15 | [(body to be written)](../../../docs/09-面试题/2.RAG和Agent系统/15.设计关联引用系统.md) |
+| 10 | [Design a customer-service agent with order-status lookup and returns tools: how do you keep it safe and useful?](./2-rag-and-agent-systems/10-order-lookup-and-returns-agent-tools.md) |
+| 11 | [A brand wants an agent that never gives financial advice, keeps the brand voice, and never mentions competitors. Design the guardrails.](./2-rag-and-agent-systems/11-designing-guardrails.md) |
+| 13 | [Your agent workflow takes 30 seconds. Design the streaming user interaction, including handling for failures mid-run.](./2-rag-and-agent-systems/13-streaming-interaction-design.md) |
+| 14 | [Build a document QA system for healthcare: a wrong answer is worse than no answer. How do you make the system reliably say “I don't know”?](./2-rag-and-agent-systems/14-medical-qa-system.md) |
+| 15 | [(body to be written)](./2-rag-and-agent-systems/15-designing-citation-system.md) |
 | 16 | [(body to be written)](../../../docs/09-面试题/2.RAG和Agent系统/16.设计文本转sql系统.md) |
 | 17 | [(body to be written)](../../../docs/09-面试题/2.RAG和Agent系统/17.MCP暴露给模型.md) |
 | 18 | [(body to be written)](../../../docs/09-面试题/2.RAG和Agent系统/18.批处理流水线处理1000条记录.md) |
 | 19 | [Ingest 40 enterprise data sources (SharePoint, Confluence, Jira, Drive), with incremental sync and deletion handling](../../../docs/09-面试题/2.RAG和Agent系统/19.摄取多个数据源支持批量增删.md) |
 | 20 | [(body to be written)](../../../docs/09-面试题/2.RAG和Agent系统/20.设计评估框架.md) |
-| 21 | [Design RAG for ten million documents with per-user access control: a user must never see data they are not authorized to access](../../../docs/09-面试题/2.RAG和Agent系统/21.千万级带用户权限rag.md) |
+| 21 | [Design a RAG system that serves tens of millions of documents with per-user access control: users must never see data they are not authorized to access](./2-rag-and-agent-systems/21-rag-with-user-permissions-at-scale.md) |
 
 ## 4. Production system design
 
 | # | Question |
 |---|------|
-| 01 | [Design a ranking model for a personalized feed (Instagram style)](../../../docs/09-面试题/4.生产系统设计/1.为个性化信息流设计排序模型.md) |
+| 01 | [Design a ranking model for a personalized feed (Instagram-style)](./4-production-system-design/1-personalized-feed-ranking-model.md) |
 | 02 | [Design a music recommendation system (Spotify style)](../../../docs/09-面试题/4.生产系统设计/2.设计音乐推荐流.md) |
 | 03 | [Design an evaluation framework for an ads ranking system](../../../docs/09-面试题/4.生产系统设计/3.为广告排序系统设计评估框架.md) |
-| 04 | [Predict watch time for a video library (Netflix style) — how would you build this system?](../../../docs/09-面试题/4.生产系统设计/4.视频库预测观看时长.md) |
-| 05 | [Design a system that detects bot accounts and fake accounts in real time](../../../docs/09-面试题/4.生产系统设计/5.实时检测和虚假账号.md) |
-| 06 | [Design a system for predicting ad CTR and CVR](../../../docs/09-面试题/4.生产系统设计/6.CTR与CVR预估系统设计.md) |
+| 04 | [How would you build a system to predict watch time over a video library (Netflix-style)?](./4-production-system-design/4-predicting-video-watch-time.md) |
+| 05 | [Design a system that detects bot accounts and fake accounts in real time](./4-production-system-design/5-real-time-fake-account-detection.md) |
+| 06 | [Designing an ad click-through rate (CTR) and conversion rate (CVR) prediction system](./4-production-system-design/6-ctr-and-cvr-prediction-system.md) |
 | 07 | [Design an ETA prediction system for a maps / navigation app](../../../docs/09-面试题/4.生产系统设计/7.为导航设计ETA.md) |
 | 08 | [Design a large-scale landmark / image recognition system](../../../docs/09-面试题/4.生产系统设计/8.图像识别系统设计.md) |
 | 09 | [Build a payment fraud detection model](../../../docs/09-面试题/4.生产系统设计/9.搭建支付欺诈模型.md) |
-| 10 | [Design a recommendation engine for an online course (or e-commerce) catalog](../../../docs/09-面试题/4.生产系统设计/10.为在线课程设计搜索引擎.md) |
-| 11 | [Design a ranking system for a short-video “For You” feed](../../../docs/09-面试题/4.生产系统设计/11.为短视频信息流设计排序系统.md) |
-| 12 | [Design learning-to-rank (LTR) for marketplace / commerce search](../../../docs/09-面试题/4.生产系统设计/12.为商品交易市场搜索设计排序学习.md) |
+| 10 | [Design a recommendation engine for an online course (or e-commerce) catalog](./4-production-system-design/10-online-course-search-engine.md) |
+| 11 | [Design a ranking system for a short-video “For You” feed](./4-production-system-design/11-short-video-feed-ranking-system.md) |
+| 12 | [Design learning-to-rank (LTR) for product/marketplace search](./4-production-system-design/12-learning-to-rank-marketplace-search.md) |
 
 ## 6. ML infrastructure and serving
 
@@ -144,7 +144,7 @@ The sidebar and the titles in the tables below all come from each question's own
 | # | Question |
 |---|------|
 | 01 | [Tell me about the most ambiguous, ill-defined project you ever owned end to end. What did you do in your first week?](./10-client-facing-craft/1-first-week-on-the-job.md) |
-| 02 | [(body to be written)](../../../docs/09-面试题/10.客户面手艺/2.为啥选择FDE.md) |
+| 02 | [(body to be written)](./10-client-facing-craft/2-why-choose-fde.md) |
 | 03 | [(body to be written)](./10-client-facing-craft/3-long-term-business-travel.md) |
 | 04 | [Tell me about a time you delivered in days what should have taken months. What trade-offs did you make, and how did you decide?](./10-client-facing-craft/4-delivering-in-days.md) |
 | 05 | [How do you learn an unfamiliar domain quickly? How fast do you learn, and how do you verify you actually understand it?](./10-client-facing-craft/5-learning-fast.md) |
@@ -159,9 +159,9 @@ The sidebar and the titles in the tables below all come from each question's own
 | 14 | [(body to be written)](./10-client-facing-craft/14-calibrated-honesty.md) |
 | 15 | [An executive asks you point-blank: “Can it be 100% accurate?” You have to answer without lying and without losing this deal.](./10-client-facing-craft/15-accuracy-expectations.md) |
 | 16 | [Your customer says the pilot just needs to be "good enough". Define the success metrics with them on the spot.](./10-client-facing-craft/16-good-enough-is-fine.md) |
-| 17 | [A customer brings 30 AI use cases. Design a workshop to pick the first one to implement.](../../../docs/09-面试题/10.客户面手艺/17.三十个应用场景挑落地项目.md) |
-| 18 | [Here is a jargon-heavy engineer status update. Rewrite it as an email to the steering committee.](../../../docs/09-面试题/10.客户面手艺/18.专业术语进度同步.md) |
-| 19 | [Your product demo crashes halfway through, in front of the customer. What do you do on the spot?](../../../docs/09-面试题/10.客户面手艺/19.演示崩溃解释.md) |
+| 17 | [A customer brings 30 AI use cases. Design the workshop that picks the first one to implement.](./10-client-facing-craft/17-picking-projects-from-30-use-cases.md) |
+| 18 | [Here is a jargon-heavy engineer status update. Rewrite it as an email to the steering committee.](./10-client-facing-craft/18-jargon-and-progress-updates.md) |
+| 19 | [Your product demo crashes halfway through, in front of the customer. What do you do on the spot?](./10-client-facing-craft/19-explaining-a-demo-crash.md) |
 | 20 | [The customer insists on fine-tuning, but RAG is clearly the better fit, and they will not budge. As a trusted advisor or vendor, what do you do?](./10-client-facing-craft/20-rag-or-fine-tuning.md) |
 | 21 | [You are alone at the client site. The client asks for something out of scope, and your team is asleep in another time zone. You have to decide now.](./10-client-facing-craft/21-out-of-scope-requests.md) |
 ## How to use this

@@ -90,7 +90,7 @@ Example: the system produces 10,000 outputs a day and 5% go to human review — 
 Every additional 1 percentage point routed to human review costs roughly one more reviewer.
 This number turns a breezy “we'll add human review” from a checkbox item into a staffing-level discussion — which is exactly the standing it deserves.
 
-Weigh the ROI against the cost of an error: paying $2 for a paralegal review that avoids a five-figure legal mistake is obviously worth it; human review for a restaurant-recommendation feature is a net loss.
+Weigh the ROI against the cost of an error: paying \$2 for a paralegal review that avoids a five-figure legal mistake is obviously worth it; human review for a restaurant-recommendation feature is a net loss.
 Reviewer fatigue matters too: when only 2% of items are genuinely problematic, reviewer attention drops, and the safety net fails.
 
 > Strong-answer framing: you cannot get hallucinations to zero; you can only choose where on the cost-error curve you operate, and you need an eval set that measures how well answers track the facts so you can make the trade-off rationally. Raise this point before discussing hallucination mitigation with the client.

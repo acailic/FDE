@@ -50,13 +50,13 @@ At 600 tokens per chunk, that fits about 190 chunks. But no retrieval algorithm 
 > Key point: the real bottleneck is often not the window limit but retrieval quality and the model's ability to use the information.
 
 ### Cost example: how a chat session's cost grows with each turn
-> Assume each turn adds 500 tokens, with model input priced at $3 per million tokens.
+> Assume each turn adds 500 tokens, with model input priced at \$3 per million tokens.
 
 |Turn|Context re-sent|Cumulative billed input tokens|Cumulative cost|
 | ---- | ---- | ---- | ---- |
-|Turn 1|500|500|≈$0.0015|
-|Turn 10|5000|≈27500|≈$0.08|
-|Turn 50|25000|≈637500|≈$1.91|
+|Turn 1|500|500|≈\$0.0015|
+|Turn 10|5000|≈27500|≈\$0.08|
+|Turn 50|25000|≈637500|≈\$1.91|
 
 Per-turn cost grows with the **square** of the number of turns, because turn N re-sends everything from turns 1 through N‑1. A long session can cost hundreds of times more than a short conversation.
 That is why prompt caching, history summarization, and truncation exist; and it is a phenomenon production engineering runs into constantly: traffic did not grow, but the LLM bill doubled.
