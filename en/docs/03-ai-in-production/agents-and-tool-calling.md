@@ -186,7 +186,7 @@ When you need to dig into agent concepts, head to [Concept courses 10 · Retriev
 | Harness open-source comparison (Pi/Hermes/OpenClaw) | [32](../../../docs/10-概念课程/02-检索与Agent/32-Agent-Harness开源实践对照.md) (diagrams scattered across 07/08/09/11/13/16/23) |
 | Agent development experience (text overview) | [Agent development experience](./agent-development-experience.md) |
 
-For the spoken take on "when not to use an agent", see [interview question 19](../../../docs/09-面试题/1.LLM和AI基础/19.反对使用智能体理由.md).
+For the spoken take on "when not to use an agent", see [interview question 19](../09-interview-questions/1-llm-and-ai-fundamentals/19-arguments-against-agents.md).
 
 ## References and sources
 
