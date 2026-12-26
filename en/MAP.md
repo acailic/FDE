@@ -25,7 +25,7 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/09-面试题/2.RAG和Agent系统` | 20 | 20 |
 | `docs/09-面试题/4.生产系统设计` | 12 | 12 |
 | `docs/09-面试题/README.md` | 1 | 1 |
-| `docs/10-概念课程/01-LLM与GenAI基础` | 33 | 21 |
+| `docs/10-概念课程/01-LLM与GenAI基础` | 33 | 27 |
 | `docs/10-概念课程/02-检索与Agent` | 33 | 0 |
 | `docs/10-概念课程/03-评测与ML基础` | 25 | 0 |
 | `docs/10-概念课程/04-生产系统设计` | 21 | 0 |
@@ -38,7 +38,7 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/10-概念课程/11-后端开发第一性原理` | 32 | 0 |
 | `docs/10-概念课程/README.md` | 1 | 0 |
 | `docs/templates` | 9 | 9 |
-| **Total** | **417** | **222** |
+| **Total** | **417** | **228** |
 
 ## File map
 
@@ -260,12 +260,12 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/10-概念课程/01-LLM与GenAI基础/22-推理时计算Inference-Time-Compute.md` | [`en/docs/10-concept-courses/01-llm-and-genai-fundamentals/22-inference-time-compute.md`](docs/10-concept-courses/01-llm-and-genai-fundamentals/22-inference-time-compute.md) | Inference-Time Compute |
 | `docs/10-概念课程/01-LLM与GenAI基础/23-多模态与VLM.md` | [`en/docs/10-concept-courses/01-llm-and-genai-fundamentals/23-multimodal-and-vlm.md`](docs/10-concept-courses/01-llm-and-genai-fundamentals/23-multimodal-and-vlm.md) | Multimodal and VLM |
 | `docs/10-概念课程/01-LLM与GenAI基础/24-Diffusion扩散模型.md` | [`en/docs/10-concept-courses/01-llm-and-genai-fundamentals/24-diffusion-models.md`](docs/10-concept-courses/01-llm-and-genai-fundamentals/24-diffusion-models.md) | Diffusion models |
-| `docs/10-概念课程/01-LLM与GenAI基础/25-语音与Voice-AI.md` | `en/docs/10-concept-courses/01-llm-and-genai-fundamentals/25-speech-and-voice-ai.md` | not translated yet |
-| `docs/10-概念课程/01-LLM与GenAI基础/26-自回归解码.md` | `en/docs/10-concept-courses/01-llm-and-genai-fundamentals/26-autoregressive-decoding.md` | not translated yet |
-| `docs/10-概念课程/01-LLM与GenAI基础/27-模型路由与级联.md` | `en/docs/10-concept-courses/01-llm-and-genai-fundamentals/27-model-routing-and-cascading.md` | not translated yet |
-| `docs/10-概念课程/01-LLM与GenAI基础/28-Prompt缓存与语义缓存.md` | `en/docs/10-concept-courses/01-llm-and-genai-fundamentals/28-prompt-cache-and-semantic-cache.md` | not translated yet |
-| `docs/10-概念课程/01-LLM与GenAI基础/29-企业部署模型选型.md` | `en/docs/10-concept-courses/01-llm-and-genai-fundamentals/29-enterprise-deployment-model-selection.md` | not translated yet |
-| `docs/10-概念课程/01-LLM与GenAI基础/30-结构化输出与Schema校验.md` | `en/docs/10-concept-courses/01-llm-and-genai-fundamentals/30-structured-output-and-schema-validation.md` | not translated yet |
+| `docs/10-概念课程/01-LLM与GenAI基础/25-语音与Voice-AI.md` | [`en/docs/10-concept-courses/01-llm-and-genai-fundamentals/25-speech-and-voice-ai.md`](docs/10-concept-courses/01-llm-and-genai-fundamentals/25-speech-and-voice-ai.md) | Speech and Voice AI |
+| `docs/10-概念课程/01-LLM与GenAI基础/26-自回归解码.md` | [`en/docs/10-concept-courses/01-llm-and-genai-fundamentals/26-autoregressive-decoding.md`](docs/10-concept-courses/01-llm-and-genai-fundamentals/26-autoregressive-decoding.md) | Autoregressive decoding |
+| `docs/10-概念课程/01-LLM与GenAI基础/27-模型路由与级联.md` | [`en/docs/10-concept-courses/01-llm-and-genai-fundamentals/27-model-routing-and-cascading.md`](docs/10-concept-courses/01-llm-and-genai-fundamentals/27-model-routing-and-cascading.md) | Model routing and cascading |
+| `docs/10-概念课程/01-LLM与GenAI基础/28-Prompt缓存与语义缓存.md` | [`en/docs/10-concept-courses/01-llm-and-genai-fundamentals/28-prompt-cache-and-semantic-cache.md`](docs/10-concept-courses/01-llm-and-genai-fundamentals/28-prompt-cache-and-semantic-cache.md) | Prompt cache and semantic cache |
+| `docs/10-概念课程/01-LLM与GenAI基础/29-企业部署模型选型.md` | [`en/docs/10-concept-courses/01-llm-and-genai-fundamentals/29-enterprise-deployment-model-selection.md`](docs/10-concept-courses/01-llm-and-genai-fundamentals/29-enterprise-deployment-model-selection.md) | Enterprise deployment model selection |
+| `docs/10-概念课程/01-LLM与GenAI基础/30-结构化输出与Schema校验.md` | [`en/docs/10-concept-courses/01-llm-and-genai-fundamentals/30-structured-output-and-schema-validation.md`](docs/10-concept-courses/01-llm-and-genai-fundamentals/30-structured-output-and-schema-validation.md) | Structured output and schema validation |
 | `docs/10-概念课程/01-LLM与GenAI基础/31-System-One决策模型Jev.md` | [`en/docs/10-concept-courses/01-llm-and-genai-fundamentals/31-system-one-decision-model-jev.md`](docs/10-concept-courses/01-llm-and-genai-fundamentals/31-system-one-decision-model-jev.md) | The System One decision model (Jev) |
 | `docs/10-概念课程/01-LLM与GenAI基础/README.md` | [`en/docs/10-concept-courses/01-llm-and-genai-fundamentals/README.md`](docs/10-concept-courses/01-llm-and-genai-fundamentals/README.md) | LLM and GenAI fundamentals (concept course) |
 | `docs/10-概念课程/01-LLM与GenAI基础/agent-harness图册.md` | [`en/docs/10-concept-courses/01-llm-and-genai-fundamentals/agent-harness-diagrams.md`](docs/10-concept-courses/01-llm-and-genai-fundamentals/agent-harness-diagrams.md) | 33 · Agent Harness diagram catalog (complete) |
