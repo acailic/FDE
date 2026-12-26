@@ -22,7 +22,7 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/09-面试题/08-AI安全隐私与治理` | 20 | 20 |
 | `docs/09-面试题/1.LLM和AI基础` | 20 | 20 |
 | `docs/09-面试题/10.客户面手艺` | 21 | 21 |
-| `docs/09-面试题/2.RAG和Agent系统` | 20 | 14 |
+| `docs/09-面试题/2.RAG和Agent系统` | 20 | 20 |
 | `docs/09-面试题/4.生产系统设计` | 12 | 12 |
 | `docs/09-面试题/README.md` | 1 | 1 |
 | `docs/10-概念课程/01-LLM与GenAI基础` | 33 | 15 |
@@ -38,7 +38,7 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/10-概念课程/11-后端开发第一性原理` | 32 | 0 |
 | `docs/10-概念课程/README.md` | 1 | 0 |
 | `docs/templates` | 9 | 9 |
-| **Total** | **417** | **210** |
+| **Total** | **417** | **216** |
 
 ## File map
 
@@ -209,12 +209,12 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/09-面试题/2.RAG和Agent系统/13.流式交互设计.md` | [`en/docs/09-interview-questions/2-rag-and-agent-systems/13-streaming-interaction-design.md`](docs/09-interview-questions/2-rag-and-agent-systems/13-streaming-interaction-design.md) | Your agent workflow takes 30 seconds. Design the streaming user interaction, including ha… |
 | `docs/09-面试题/2.RAG和Agent系统/14.构建医疗领域问答系统.md` | [`en/docs/09-interview-questions/2-rag-and-agent-systems/14-medical-qa-system.md`](docs/09-interview-questions/2-rag-and-agent-systems/14-medical-qa-system.md) | Build a document QA system for healthcare: a wrong answer is worse than no answer. How do… |
 | `docs/09-面试题/2.RAG和Agent系统/15.设计关联引用系统.md` | [`en/docs/09-interview-questions/2-rag-and-agent-systems/15-designing-citation-system.md`](docs/09-interview-questions/2-rag-and-agent-systems/15-designing-citation-system.md) | Every sentence the model outputs must tie back to a source passage: designing the citatio… |
-| `docs/09-面试题/2.RAG和Agent系统/16.设计文本转sql系统.md` | `en/docs/09-interview-questions/2-rag-and-agent-systems/16-designing-text-to-sql.md` | not translated yet |
-| `docs/09-面试题/2.RAG和Agent系统/17.MCP暴露给模型.md` | `en/docs/09-interview-questions/2-rag-and-agent-systems/17-exposing-mcp-to-the-model.md` | not translated yet |
-| `docs/09-面试题/2.RAG和Agent系统/18.批处理流水线处理1000条记录.md` | `en/docs/09-interview-questions/2-rag-and-agent-systems/18-batch-pipeline-1000-records.md` | not translated yet |
-| `docs/09-面试题/2.RAG和Agent系统/19.摄取多个数据源支持批量增删.md` | `en/docs/09-interview-questions/2-rag-and-agent-systems/19-multi-source-ingestion-batch-updates.md` | not translated yet |
-| `docs/09-面试题/2.RAG和Agent系统/2.分块.md` | `en/docs/09-interview-questions/2-rag-and-agent-systems/2-chunking.md` | not translated yet |
-| `docs/09-面试题/2.RAG和Agent系统/20.设计评估框架.md` | `en/docs/09-interview-questions/2-rag-and-agent-systems/20-designing-eval-framework.md` | not translated yet |
+| `docs/09-面试题/2.RAG和Agent系统/16.设计文本转sql系统.md` | [`en/docs/09-interview-questions/2-rag-and-agent-systems/16-designing-text-to-sql.md`](docs/09-interview-questions/2-rag-and-agent-systems/16-designing-text-to-sql.md) | Designing text-to-SQL for executives: never let a plausible-looking but wrong query misle… |
+| `docs/09-面试题/2.RAG和Agent系统/17.MCP暴露给模型.md` | [`en/docs/09-interview-questions/2-rag-and-agent-systems/17-exposing-mcp-to-the-model.md`](docs/09-interview-questions/2-rag-and-agent-systems/17-exposing-mcp-to-the-model.md) | The customer wants to expose internal APIs to the model via MCP. Security design: authent… |
+| `docs/09-面试题/2.RAG和Agent系统/18.批处理流水线处理1000条记录.md` | [`en/docs/09-interview-questions/2-rag-and-agent-systems/18-batch-pipeline-1000-records.md`](docs/09-interview-questions/2-rag-and-agent-systems/18-batch-pipeline-1000-records.md) | Run an LLM nightly over 10 million records, within budget. Design the batch pipeline |
+| `docs/09-面试题/2.RAG和Agent系统/19.摄取多个数据源支持批量增删.md` | [`en/docs/09-interview-questions/2-rag-and-agent-systems/19-multi-source-ingestion-batch-updates.md`](docs/09-interview-questions/2-rag-and-agent-systems/19-multi-source-ingestion-batch-updates.md) | Ingest 40 enterprise data sources (SharePoint, Confluence, Jira, Drive) with incremental… |
+| `docs/09-面试题/2.RAG和Agent系统/2.分块.md` | [`en/docs/09-interview-questions/2-rag-and-agent-systems/2-chunking.md`](docs/09-interview-questions/2-rag-and-agent-systems/2-chunking.md) | Chunking documents for retrieval: how do you chunk documents for retrieval, and how do yo… |
+| `docs/09-面试题/2.RAG和Agent系统/20.设计评估框架.md` | [`en/docs/09-interview-questions/2-rag-and-agent-systems/20-designing-eval-framework.md`](docs/09-interview-questions/2-rag-and-agent-systems/20-designing-eval-framework.md) | Design a complete evaluation framework for an LLM product: an offline golden set, an LLM… |
 | `docs/09-面试题/2.RAG和Agent系统/21.千万级带用户权限rag.md` | [`en/docs/09-interview-questions/2-rag-and-agent-systems/21-rag-with-user-permissions-at-scale.md`](docs/09-interview-questions/2-rag-and-agent-systems/21-rag-with-user-permissions-at-scale.md) | Design a RAG system that serves tens of millions of documents with per-user access contro… |
 | `docs/09-面试题/2.RAG和Agent系统/3.向量搜索vs关键词搜索.md` | [`en/docs/09-interview-questions/2-rag-and-agent-systems/3-vector-vs-keyword-search.md`](docs/09-interview-questions/2-rag-and-agent-systems/3-vector-vs-keyword-search.md) | Keyword search vs vector search: what do the two actually deliver in a RAG system? |
 | `docs/09-面试题/2.RAG和Agent系统/4.什么时候不需要构建agent.md` | [`en/docs/09-interview-questions/2-rag-and-agent-systems/4-when-you-dont-need-an-agent.md`](docs/09-interview-questions/2-rag-and-agent-systems/4-when-you-dont-need-an-agent.md) | When should you not use an agent? Making the case against building one |
