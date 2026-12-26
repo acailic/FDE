@@ -32,13 +32,13 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/10-概念课程/05-MLOps与生命周期` | 8 | 8 |
 | `docs/10-概念课程/06-ML基础设施与Serving` | 11 | 11 |
 | `docs/10-概念课程/07-数据与SQL工程` | 15 | 15 |
-| `docs/10-概念课程/08-AI安全隐私与治理` | 17 | 12 |
-| `docs/10-概念课程/09-编码与工程手艺` | 11 | 5 |
-| `docs/10-概念课程/10-客户面手艺` | 9 | 0 |
+| `docs/10-概念课程/08-AI安全隐私与治理` | 17 | 17 |
+| `docs/10-概念课程/09-编码与工程手艺` | 11 | 11 |
+| `docs/10-概念课程/10-客户面手艺` | 9 | 9 |
 | `docs/10-概念课程/11-后端开发第一性原理` | 32 | 0 |
 | `docs/10-概念课程/README.md` | 1 | 0 |
 | `docs/templates` | 9 | 9 |
-| **Total** | **417** | **364** |
+| **Total** | **417** | **384** |
 
 ## File map
 
@@ -394,31 +394,31 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/10-概念课程/08-AI安全隐私与治理/10-RBAC-ABAC与Agent运行时身份.md` | [`en/docs/10-concept-courses/08-ai-security-privacy-and-governance/10-rbac-abac-and-agent-runtime-identity.md`](docs/10-concept-courses/08-ai-security-privacy-and-governance/10-rbac-abac-and-agent-runtime-identity.md) | RBAC, ABAC and agent runtime identity |
 | `docs/10-概念课程/08-AI安全隐私与治理/11-数据驻留与主权.md` | [`en/docs/10-concept-courses/08-ai-security-privacy-and-governance/11-data-residency-and-sovereignty.md`](docs/10-concept-courses/08-ai-security-privacy-and-governance/11-data-residency-and-sovereignty.md) | Data residency and sovereignty |
 | `docs/10-概念课程/08-AI安全隐私与治理/12-IAM与最小权限.md` | [`en/docs/10-concept-courses/08-ai-security-privacy-and-governance/12-iam-and-least-privilege.md`](docs/10-concept-courses/08-ai-security-privacy-and-governance/12-iam-and-least-privilege.md) | IAM and least privilege |
-| `docs/10-概念课程/08-AI安全隐私与治理/13-OAuth2-JWT与服务凭证.md` | `en/docs/10-concept-courses/08-ai-security-privacy-and-governance/13-oauth2-jwt-and-service-credentials.md` | not translated yet |
-| `docs/10-概念课程/08-AI安全隐私与治理/14-AI事件响应.md` | `en/docs/10-concept-courses/08-ai-security-privacy-and-governance/14-ai-incident-response.md` | not translated yet |
-| `docs/10-概念课程/08-AI安全隐私与治理/15-Secrets管理.md` | `en/docs/10-concept-courses/08-ai-security-privacy-and-governance/15-secrets-management.md` | not translated yet |
-| `docs/10-概念课程/08-AI安全隐私与治理/16-Agent沙箱与执行隔离.md` | `en/docs/10-concept-courses/08-ai-security-privacy-and-governance/16-agent-sandboxing-and-execution-isolation.md` | not translated yet |
-| `docs/10-概念课程/08-AI安全隐私与治理/README.md` | `en/docs/10-concept-courses/08-ai-security-privacy-and-governance/README.md` | not translated yet |
-| `docs/10-概念课程/09-编码与工程手艺/01-脏数据解析.md` | `en/docs/10-concept-courses/09-coding-and-engineering-craft/01-dirty-data-parsing.md` | not translated yet |
-| `docs/10-概念课程/09-编码与工程手艺/02-可测试性与依赖注入.md` | `en/docs/10-concept-courses/09-coding-and-engineering-craft/02-testability-and-dependency-injection.md` | not translated yet |
-| `docs/10-概念课程/09-编码与工程手艺/03-流式与背压.md` | `en/docs/10-concept-courses/09-coding-and-engineering-craft/03-streaming-and-backpressure.md` | not translated yet |
-| `docs/10-概念课程/09-编码与工程手艺/04-双指针与滑动窗口.md` | `en/docs/10-concept-courses/09-coding-and-engineering-craft/04-two-pointers-and-sliding-window.md` | not translated yet |
-| `docs/10-概念课程/09-编码与工程手艺/05-堆与Top-K.md` | `en/docs/10-concept-courses/09-coding-and-engineering-craft/05-heaps-and-top-k.md` | not translated yet |
-| `docs/10-概念课程/09-编码与工程手艺/06-图遍历与拓扑排序.md` | `en/docs/10-concept-courses/09-coding-and-engineering-craft/06-graph-traversal-and-topological-sort.md` | not translated yet |
+| `docs/10-概念课程/08-AI安全隐私与治理/13-OAuth2-JWT与服务凭证.md` | [`en/docs/10-concept-courses/08-ai-security-privacy-and-governance/13-oauth2-jwt-and-service-credentials.md`](docs/10-concept-courses/08-ai-security-privacy-and-governance/13-oauth2-jwt-and-service-credentials.md) | OAuth2, JWT, and service credentials |
+| `docs/10-概念课程/08-AI安全隐私与治理/14-AI事件响应.md` | [`en/docs/10-concept-courses/08-ai-security-privacy-and-governance/14-ai-incident-response.md`](docs/10-concept-courses/08-ai-security-privacy-and-governance/14-ai-incident-response.md) | AI incident response |
+| `docs/10-概念课程/08-AI安全隐私与治理/15-Secrets管理.md` | [`en/docs/10-concept-courses/08-ai-security-privacy-and-governance/15-secrets-management.md`](docs/10-concept-courses/08-ai-security-privacy-and-governance/15-secrets-management.md) | Secrets management |
+| `docs/10-概念课程/08-AI安全隐私与治理/16-Agent沙箱与执行隔离.md` | [`en/docs/10-concept-courses/08-ai-security-privacy-and-governance/16-agent-sandboxing-and-execution-isolation.md`](docs/10-concept-courses/08-ai-security-privacy-and-governance/16-agent-sandboxing-and-execution-isolation.md) | Agent sandboxing and execution isolation |
+| `docs/10-概念课程/08-AI安全隐私与治理/README.md` | [`en/docs/10-concept-courses/08-ai-security-privacy-and-governance/README.md`](docs/10-concept-courses/08-ai-security-privacy-and-governance/README.md) | AI security, privacy, and governance (concept course) |
+| `docs/10-概念课程/09-编码与工程手艺/01-脏数据解析.md` | [`en/docs/10-concept-courses/09-coding-and-engineering-craft/01-dirty-data-parsing.md`](docs/10-concept-courses/09-coding-and-engineering-craft/01-dirty-data-parsing.md) | 01 · Dirty data parsing |
+| `docs/10-概念课程/09-编码与工程手艺/02-可测试性与依赖注入.md` | [`en/docs/10-concept-courses/09-coding-and-engineering-craft/02-testability-and-dependency-injection.md`](docs/10-concept-courses/09-coding-and-engineering-craft/02-testability-and-dependency-injection.md) | 02 · Testability and dependency injection |
+| `docs/10-概念课程/09-编码与工程手艺/03-流式与背压.md` | [`en/docs/10-concept-courses/09-coding-and-engineering-craft/03-streaming-and-backpressure.md`](docs/10-concept-courses/09-coding-and-engineering-craft/03-streaming-and-backpressure.md) | 03 · Streaming and backpressure |
+| `docs/10-概念课程/09-编码与工程手艺/04-双指针与滑动窗口.md` | [`en/docs/10-concept-courses/09-coding-and-engineering-craft/04-two-pointers-and-sliding-window.md`](docs/10-concept-courses/09-coding-and-engineering-craft/04-two-pointers-and-sliding-window.md) | 04 · Two pointers and sliding windows |
+| `docs/10-概念课程/09-编码与工程手艺/05-堆与Top-K.md` | [`en/docs/10-concept-courses/09-coding-and-engineering-craft/05-heaps-and-top-k.md`](docs/10-concept-courses/09-coding-and-engineering-craft/05-heaps-and-top-k.md) | 05 · Heaps and Top-K |
+| `docs/10-概念课程/09-编码与工程手艺/06-图遍历与拓扑排序.md` | [`en/docs/10-concept-courses/09-coding-and-engineering-craft/06-graph-traversal-and-topological-sort.md`](docs/10-concept-courses/09-coding-and-engineering-craft/06-graph-traversal-and-topological-sort.md) | 06 · Graph traversal and topological sort |
 | `docs/10-概念课程/09-编码与工程手艺/07-缓存与淘汰.md` | [`en/docs/10-concept-courses/09-coding-and-engineering-craft/07-caching-and-eviction.md`](docs/10-concept-courses/09-coding-and-engineering-craft/07-caching-and-eviction.md) | 07 · Caching and eviction |
 | `docs/10-概念课程/09-编码与工程手艺/08-并发与GIL.md` | [`en/docs/10-concept-courses/09-coding-and-engineering-craft/08-concurrency-and-gil.md`](docs/10-concept-courses/09-coding-and-engineering-craft/08-concurrency-and-gil.md) | 08 · Concurrency and the GIL |
 | `docs/10-概念课程/09-编码与工程手艺/09-数值稳定性.md` | [`en/docs/10-concept-courses/09-coding-and-engineering-craft/09-numerical-stability.md`](docs/10-concept-courses/09-coding-and-engineering-craft/09-numerical-stability.md) | 09 · Numerical stability |
 | `docs/10-概念课程/09-编码与工程手艺/10-Big-O真正重要的复杂度.md` | [`en/docs/10-concept-courses/09-coding-and-engineering-craft/10-big-o-complexity-that-really-matters.md`](docs/10-concept-courses/09-coding-and-engineering-craft/10-big-o-complexity-that-really-matters.md) | 10 · Big-O complexity that really matters |
 | `docs/10-概念课程/09-编码与工程手艺/README.md` | [`en/docs/10-concept-courses/09-coding-and-engineering-craft/README.md`](docs/10-concept-courses/09-coding-and-engineering-craft/README.md) | 09 · Coding and engineering craft |
-| `docs/10-概念课程/10-客户面手艺/01-需求发现Requirements-Discovery.md` | `en/docs/10-concept-courses/10-client-facing-craft/01-requirements-discovery.md` | not translated yet |
-| `docs/10-概念课程/10-客户面手艺/02-模糊问题定范围Scoping.md` | `en/docs/10-concept-courses/10-client-facing-craft/02-scoping-vague-problems.md` | not translated yet |
-| `docs/10-概念课程/10-客户面手艺/03-试点验收标准Pilot-Acceptance.md` | `en/docs/10-concept-courses/10-client-facing-craft/03-pilot-acceptance-criteria.md` | not translated yet |
-| `docs/10-概念课程/10-客户面手艺/04-向非工程师讲清取舍.md` | `en/docs/10-concept-courses/10-client-facing-craft/04-explaining-trade-offs-to-non-engineers.md` | not translated yet |
-| `docs/10-概念课程/10-客户面手艺/05-部署决策权Deployment-Decision-Rights.md` | `en/docs/10-concept-courses/10-client-facing-craft/05-deployment-decision-rights.md` | not translated yet |
-| `docs/10-概念课程/10-客户面手艺/06-AI价值兑现Benefits-Realization.md` | `en/docs/10-concept-courses/10-client-facing-craft/06-ai-benefits-realization.md` | not translated yet |
-| `docs/10-概念课程/10-客户面手艺/07-干系人管理Stakeholder.md` | `en/docs/10-concept-courses/10-client-facing-craft/07-stakeholder-management.md` | not translated yet |
-| `docs/10-概念课程/10-客户面手艺/08-现场Demo翻车救援.md` | `en/docs/10-concept-courses/10-client-facing-craft/08-live-demo-rescue.md` | not translated yet |
-| `docs/10-概念课程/10-客户面手艺/README.md` | `en/docs/10-concept-courses/10-client-facing-craft/README.md` | not translated yet |
+| `docs/10-概念课程/10-客户面手艺/01-需求发现Requirements-Discovery.md` | [`en/docs/10-concept-courses/10-client-facing-craft/01-requirements-discovery.md`](docs/10-concept-courses/10-client-facing-craft/01-requirements-discovery.md) | 01 · Requirements discovery |
+| `docs/10-概念课程/10-客户面手艺/02-模糊问题定范围Scoping.md` | [`en/docs/10-concept-courses/10-client-facing-craft/02-scoping-vague-problems.md`](docs/10-concept-courses/10-client-facing-craft/02-scoping-vague-problems.md) | 02 · Scoping vague problems |
+| `docs/10-概念课程/10-客户面手艺/03-试点验收标准Pilot-Acceptance.md` | [`en/docs/10-concept-courses/10-client-facing-craft/03-pilot-acceptance-criteria.md`](docs/10-concept-courses/10-client-facing-craft/03-pilot-acceptance-criteria.md) | 03 · Pilot acceptance criteria |
+| `docs/10-概念课程/10-客户面手艺/04-向非工程师讲清取舍.md` | [`en/docs/10-concept-courses/10-client-facing-craft/04-explaining-trade-offs-to-non-engineers.md`](docs/10-concept-courses/10-client-facing-craft/04-explaining-trade-offs-to-non-engineers.md) | 04 · Explaining trade-offs to non-engineers |
+| `docs/10-概念课程/10-客户面手艺/05-部署决策权Deployment-Decision-Rights.md` | [`en/docs/10-concept-courses/10-client-facing-craft/05-deployment-decision-rights.md`](docs/10-concept-courses/10-client-facing-craft/05-deployment-decision-rights.md) | 05 · Deployment decision rights |
+| `docs/10-概念课程/10-客户面手艺/06-AI价值兑现Benefits-Realization.md` | [`en/docs/10-concept-courses/10-client-facing-craft/06-ai-benefits-realization.md`](docs/10-concept-courses/10-client-facing-craft/06-ai-benefits-realization.md) | 06 · AI benefits realization |
+| `docs/10-概念课程/10-客户面手艺/07-干系人管理Stakeholder.md` | [`en/docs/10-concept-courses/10-client-facing-craft/07-stakeholder-management.md`](docs/10-concept-courses/10-client-facing-craft/07-stakeholder-management.md) | 07 · Stakeholder management |
+| `docs/10-概念课程/10-客户面手艺/08-现场Demo翻车救援.md` | [`en/docs/10-concept-courses/10-client-facing-craft/08-live-demo-rescue.md`](docs/10-concept-courses/10-client-facing-craft/08-live-demo-rescue.md) | 08 · Live demo rescue |
+| `docs/10-概念课程/10-客户面手艺/README.md` | [`en/docs/10-concept-courses/10-client-facing-craft/README.md`](docs/10-concept-courses/10-client-facing-craft/README.md) | 10 · Client-facing craft |
 | `docs/10-概念课程/11-后端开发第一性原理/01-后端第一性原理路线图.md` | `en/docs/10-concept-courses/11-backend-development-first-principles/01-backend-first-principles-roadmap.md` | not translated yet |
 | `docs/10-概念课程/11-后端开发第一性原理/02-真正后端工程师的学习路径.md` | `en/docs/10-concept-courses/11-backend-development-first-principles/02-real-backend-engineer-learning-path.md` | not translated yet |
 | `docs/10-概念课程/11-后端开发第一性原理/03-什么是后端如何工作为何需要.md` | `en/docs/10-concept-courses/11-backend-development-first-principles/03-what-is-a-backend-how-and-why.md` | not translated yet |
