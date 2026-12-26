@@ -49,7 +49,7 @@
 - [ ] Private cluster / VPN / Interconnect?  
 - [ ] Is the GPU quota enough?  
 
-The full template is in [the site survey template guide](../../../docs/08-工具箱与清单/现场勘察与范围文档.md).
+The full template is in [the site survey template guide](../08-toolbox-and-checklists/site-survey-and-scope-document.md).
 
 ---
 

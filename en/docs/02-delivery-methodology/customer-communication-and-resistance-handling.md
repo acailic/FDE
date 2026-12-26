@@ -15,7 +15,7 @@ A large part of an FDE's leverage is **communication quality**: the same technic
 | IT/security | Exact data flows, permissions, change windows | As needed + communicate early |
 | Internal product | Field patterns and requirements | Regular syncs |
 
-Template: [weekly report template](../../../docs/08-工具箱与清单/周报模板.md)
+Template: [Weekly report template](../08-toolbox-and-checklists/weekly-report-template.md)
 
 ---
 

@@ -48,7 +48,7 @@ AI projects are especially prone to pretending Design is done before Deploy — 
 - Discovery notes (problem statement, users, metrics, constraints, risks, open questions)
 - An initial scope hypothesis (to be confirmed in Design)
 
-Template: [discovery interview outline](../../../docs/08-工具箱与清单/发现访谈提纲.md)
+Template: [Discovery interview outline](../08-toolbox-and-checklists/discovery-interview-outline.md)
 
 ### Exit checklist
 
@@ -82,7 +82,7 @@ Decision aid: [Architecture decision tree](../03-ai-in-production/architecture-d
 - POC/Pilot acceptance criteria (checkable)
 - A risk register and mitigations
 
-Template: [POC acceptance form](../../../docs/08-工具箱与清单/POC验收表.md)
+Template: [POC acceptance checklist](../08-toolbox-and-checklists/poc-acceptance-checklist.md)
 
 ### Exit checklist
 
@@ -108,7 +108,7 @@ Template: [POC acceptance form](../../../docs/08-工具箱与清单/POC验收表
 5. Phased rollout (shadow mode → suggestion mode → automatic mode, etc.)
 6. Handoff plan (who is on call?)
 
-Checklists: [production go-live checklist](../../../docs/08-工具箱与清单/生产Go-Live清单.md), [Productionization checklist](../03-ai-in-production/productionization-checklist.md)
+Checklists: [Production go-live checklist](../08-toolbox-and-checklists/production-go-live-checklist.md), [Productionization checklist](../03-ai-in-production/productionization-checklist.md)
 
 ### Exit deliverables
 
@@ -188,7 +188,7 @@ In reality the stages overlap, but obey these rules:
 
 **Insurance company example (same video, usable as Decomposition material):** the customer believes slow claims are a "platform problem" → discovery reveals it is actually manual document review before claims → Design builds "read the documents + cross-check the policy + structured summary" and does **not** make claim decisions automatically → Prove tells the story in "hours → minutes" and dollar figures.
 
-For a low-cost end-to-end exercise (an e-commerce chat assistant + RAG + Docker), see [Take-home and demos §10](../../../docs/04-面试通关/Take-home与演示.md).
+For a low-cost end-to-end exercise (an e-commerce chat assistant + RAG + Docker), see [Take-home and demos §10](../04-interviews/take-home-and-demo.md).
 
 ---
 

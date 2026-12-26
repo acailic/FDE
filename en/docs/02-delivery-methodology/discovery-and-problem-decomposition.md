@@ -17,7 +17,7 @@ An FDE's day usually starts with a dangerous sentence: "We want to build AI + __
 
 ## 2. The discovery interview: what to ask
 
-The full outline is in [the discovery interview outline](../../../docs/08-工具箱与清单/发现访谈提纲.md). The core six questions:
+The full outline is in [Discovery interview outline](../08-toolbox-and-checklists/discovery-interview-outline.md). The core six questions:
 
 | # | How to ask it | What you are digging for |
 |---|------|------------|

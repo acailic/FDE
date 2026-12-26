@@ -50,7 +50,7 @@ flowchart TD
 - [ ] The cost model is acceptable
 - [ ] Support and change processes are clear
 
-Acceptance forms: [POC acceptance form](../../../docs/08-工具箱与清单/POC验收表.md), [go-live checklist](../../../docs/08-工具箱与清单/生产Go-Live清单.md)
+Acceptance forms: [POC acceptance checklist](../08-toolbox-and-checklists/poc-acceptance-checklist.md), [go-live checklist](../08-toolbox-and-checklists/production-go-live-checklist.md)
 
 ---
 
@@ -156,7 +156,7 @@ Copy it to the wiki; a pilot without frozen metrics does not, by default, count 
 | Secrets and cost | `.env` + gitignore; record the dollar cost of a single POC run (at tutorial scale it can stay under a dollar) |
 | AI-assisted coding | Use Copilot/Claude heavily, but **review line by line**; the FDE is accountable for correctness |
 
-The full exercise checklist is in [Take-home and demos §10](../../../docs/04-面试通关/Take-home与演示.md); RAG details in [RAG practice essentials](../03-ai-in-production/rag-practice-essentials.md).
+The full exercise checklist is in [Take-home and demos §10](../04-interviews/take-home-and-demo.md); RAG details in [RAG practice essentials](../03-ai-in-production/rag-practice-essentials.md).
 
 ---
 
@@ -166,7 +166,7 @@ The full exercise checklist is in [Take-home and demos §10](../../../docs/04-�
 - [ ] Define a pilot slice on one page
 - [ ] If starting from zero: build a weekend-scale `/ask` + RAG + Docker mini POC per §9
 - [ ] Read [Customer communication and resistance handling](./customer-communication-and-resistance-handling.md)
-- [ ] Open the [POC acceptance form](../../../docs/08-工具箱与清单/POC验收表.md) and tick through it
+- [ ] Open the [POC acceptance checklist](../08-toolbox-and-checklists/poc-acceptance-checklist.md) and tick through it
 
 ## References and sources
 

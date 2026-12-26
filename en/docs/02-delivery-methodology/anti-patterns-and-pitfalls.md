@@ -111,7 +111,7 @@ Starting from ChatGPT-style "general capability" and hunting for an enterprise p
 
 ### Treating the FDE as an extension of marketing
 
-If an early-stage company treats it as "just sending a few more people to accompany customers", with nothing flowing back into the product, it becomes expensive outsourcing. See [What is an FDE §8](../01-understanding-the-role/what-is-fde.md), [solution productization](../../../docs/05-能力补强/解决方案产品化.md).
+If an early-stage company treats it as "just sending a few more people to accompany customers", with nothing flowing back into the product, it becomes expensive outsourcing. See [What is an FDE §8](../01-understanding-the-role/what-is-fde.md), [solution productization](../05-skill-building/solution-productization.md).
 
 ---
 
