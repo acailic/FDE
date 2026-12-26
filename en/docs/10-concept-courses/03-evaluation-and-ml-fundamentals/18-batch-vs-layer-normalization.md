@@ -33,7 +33,7 @@ Trade-offs: it is not that "BN is obsolete" — the task and the batch shape dec
 
 ## Related notes in this knowledge base
 
-- Same track: [03-Gradient descent and learning rate](./03-gradient-descent-and-learning-rate.md), [20-Neural network basics: from perceptron to MLP](../../../../docs/10-概念课程/03-评测与ML基础/20-神经网络基础感知机到MLP.md)
+- Same track: [03-Gradient descent and learning rate](./03-gradient-descent-and-learning-rate.md), [20-Neural network basics: from perceptron to MLP](./20-neural-network-basics-perceptron-to-mlp.md)
 
 ## References and sources
 

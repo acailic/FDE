@@ -35,7 +35,7 @@ Trade-offs: joint training is stable but heavy; multiple adapters are flexible b
 
 ## Related notes in this knowledge base
 
-- Same track: [03-Gradient descent and learning rate](./03-gradient-descent-and-learning-rate.md), [05-Overfitting and regularization](../../../../docs/10-概念课程/03-评测与ML基础/05-过拟合与正则化.md)
+- Same track: [03-Gradient descent and learning rate](./03-gradient-descent-and-learning-rate.md), [05-Overfitting and regularization](./05-overfitting-and-regularization.md)
 - [RAG in practice: the essentials](../../03-ai-in-production/rag-practice-essentials.md)
 
 ## References and sources

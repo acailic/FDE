@@ -41,7 +41,7 @@ Trade-off: speed vs credibility. In regulated domains, be cautious about using s
 ## Related notes in this knowledge base
 
 - [Evals and guardrails](../../03-ai-in-production/eval-and-guardrails.md)
-- Same track: [06-Golden datasets and eval sets](../../../../docs/10-概念课程/03-评测与ML基础/06-金标数据集与Eval集.md), [14-Benchmarks and their limits](./14-benchmarks-and-their-limits.md)
+- Same track: [06-Golden datasets and eval sets](./06-golden-set-and-eval-set.md), [14-Benchmarks and their limits](./14-benchmarks-and-their-limits.md)
 
 ## References and sources
 

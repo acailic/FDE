@@ -33,7 +33,7 @@ Never write "reach a certain public leaderboard score" into an SOW. Write busine
 ## Related notes in this knowledge base
 
 - [Architecture decision tree](../../03-ai-in-production/architecture-decision-tree.md)
-- Same track: [06-Golden datasets and eval sets](../../../../docs/10-概念课程/03-评测与ML基础/06-金标数据集与Eval集.md), [12-Offline vs online evaluation](./12-offline-vs-online-eval.md)
+- Same track: [06-Golden datasets and eval sets](./06-golden-set-and-eval-set.md), [12-Offline vs online evaluation](./12-offline-vs-online-eval.md)
 
 ## References and sources
 

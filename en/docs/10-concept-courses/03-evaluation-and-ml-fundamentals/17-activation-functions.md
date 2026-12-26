@@ -33,7 +33,7 @@ The interview does not require memorizing every curve, but you must be able to e
 
 ## Related notes in this knowledge base
 
-- Same track: [20-Neural network basics: from perceptron to MLP](../../../../docs/10-概念课程/03-评测与ML基础/20-神经网络基础感知机到MLP.md), [16-Loss functions](./16-loss-functions.md)
+- Same track: [20-Neural network basics: from perceptron to MLP](./20-neural-network-basics-perceptron-to-mlp.md), [16-Loss functions](./16-loss-functions.md)
 
 ## References and sources
 
