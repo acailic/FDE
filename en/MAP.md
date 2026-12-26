@@ -25,7 +25,7 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/09-面试题/2.RAG和Agent系统` | 20 | 20 |
 | `docs/09-面试题/4.生产系统设计` | 12 | 12 |
 | `docs/09-面试题/README.md` | 1 | 1 |
-| `docs/10-概念课程/01-LLM与GenAI基础` | 33 | 15 |
+| `docs/10-概念课程/01-LLM与GenAI基础` | 33 | 21 |
 | `docs/10-概念课程/02-检索与Agent` | 33 | 0 |
 | `docs/10-概念课程/03-评测与ML基础` | 25 | 0 |
 | `docs/10-概念课程/04-生产系统设计` | 21 | 0 |
@@ -38,7 +38,7 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/10-概念课程/11-后端开发第一性原理` | 32 | 0 |
 | `docs/10-概念课程/README.md` | 1 | 0 |
 | `docs/templates` | 9 | 9 |
-| **Total** | **417** | **216** |
+| **Total** | **417** | **222** |
 
 ## File map
 
@@ -254,12 +254,12 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/10-概念课程/01-LLM与GenAI基础/16-KV-Cache.md` | [`en/docs/10-concept-courses/01-llm-and-genai-fundamentals/16-kv-cache.md`](docs/10-concept-courses/01-llm-and-genai-fundamentals/16-kv-cache.md) | KV Cache |
 | `docs/10-概念课程/01-LLM与GenAI基础/17-LoRA与参数高效微调.md` | [`en/docs/10-concept-courses/01-llm-and-genai-fundamentals/17-lora-and-parameter-efficient-fine-tuning.md`](docs/10-concept-courses/01-llm-and-genai-fundamentals/17-lora-and-parameter-efficient-fine-tuning.md) | LoRA and parameter-efficient fine-tuning |
 | `docs/10-概念课程/01-LLM与GenAI基础/18-DPO直接偏好优化.md` | [`en/docs/10-concept-courses/01-llm-and-genai-fundamentals/18-dpo-direct-preference-optimization.md`](docs/10-concept-courses/01-llm-and-genai-fundamentals/18-dpo-direct-preference-optimization.md) | DPO direct preference optimization |
-| `docs/10-概念课程/01-LLM与GenAI基础/19-PPO与GRPO策略优化.md` | `en/docs/10-concept-courses/01-llm-and-genai-fundamentals/19-ppo-and-grpo-policy-optimization.md` | not translated yet |
-| `docs/10-概念课程/01-LLM与GenAI基础/20-MoE混合专家.md` | `en/docs/10-concept-courses/01-llm-and-genai-fundamentals/20-moe-mixture-of-experts.md` | not translated yet |
-| `docs/10-概念课程/01-LLM与GenAI基础/21-Scaling-Laws缩放律.md` | `en/docs/10-concept-courses/01-llm-and-genai-fundamentals/21-scaling-laws.md` | not translated yet |
-| `docs/10-概念课程/01-LLM与GenAI基础/22-推理时计算Inference-Time-Compute.md` | `en/docs/10-concept-courses/01-llm-and-genai-fundamentals/22-inference-time-compute.md` | not translated yet |
-| `docs/10-概念课程/01-LLM与GenAI基础/23-多模态与VLM.md` | `en/docs/10-concept-courses/01-llm-and-genai-fundamentals/23-multimodal-and-vlm.md` | not translated yet |
-| `docs/10-概念课程/01-LLM与GenAI基础/24-Diffusion扩散模型.md` | `en/docs/10-concept-courses/01-llm-and-genai-fundamentals/24-diffusion-models.md` | not translated yet |
+| `docs/10-概念课程/01-LLM与GenAI基础/19-PPO与GRPO策略优化.md` | [`en/docs/10-concept-courses/01-llm-and-genai-fundamentals/19-ppo-and-grpo-policy-optimization.md`](docs/10-concept-courses/01-llm-and-genai-fundamentals/19-ppo-and-grpo-policy-optimization.md) | PPO and GRPO policy optimization |
+| `docs/10-概念课程/01-LLM与GenAI基础/20-MoE混合专家.md` | [`en/docs/10-concept-courses/01-llm-and-genai-fundamentals/20-moe-mixture-of-experts.md`](docs/10-concept-courses/01-llm-and-genai-fundamentals/20-moe-mixture-of-experts.md) | MoE: Mixture of Experts |
+| `docs/10-概念课程/01-LLM与GenAI基础/21-Scaling-Laws缩放律.md` | [`en/docs/10-concept-courses/01-llm-and-genai-fundamentals/21-scaling-laws.md`](docs/10-concept-courses/01-llm-and-genai-fundamentals/21-scaling-laws.md) | Scaling Laws |
+| `docs/10-概念课程/01-LLM与GenAI基础/22-推理时计算Inference-Time-Compute.md` | [`en/docs/10-concept-courses/01-llm-and-genai-fundamentals/22-inference-time-compute.md`](docs/10-concept-courses/01-llm-and-genai-fundamentals/22-inference-time-compute.md) | Inference-Time Compute |
+| `docs/10-概念课程/01-LLM与GenAI基础/23-多模态与VLM.md` | [`en/docs/10-concept-courses/01-llm-and-genai-fundamentals/23-multimodal-and-vlm.md`](docs/10-concept-courses/01-llm-and-genai-fundamentals/23-multimodal-and-vlm.md) | Multimodal and VLM |
+| `docs/10-概念课程/01-LLM与GenAI基础/24-Diffusion扩散模型.md` | [`en/docs/10-concept-courses/01-llm-and-genai-fundamentals/24-diffusion-models.md`](docs/10-concept-courses/01-llm-and-genai-fundamentals/24-diffusion-models.md) | Diffusion models |
 | `docs/10-概念课程/01-LLM与GenAI基础/25-语音与Voice-AI.md` | `en/docs/10-concept-courses/01-llm-and-genai-fundamentals/25-speech-and-voice-ai.md` | not translated yet |
 | `docs/10-概念课程/01-LLM与GenAI基础/26-自回归解码.md` | `en/docs/10-concept-courses/01-llm-and-genai-fundamentals/26-autoregressive-decoding.md` | not translated yet |
 | `docs/10-概念课程/01-LLM与GenAI基础/27-模型路由与级联.md` | `en/docs/10-concept-courses/01-llm-and-genai-fundamentals/27-model-routing-and-cascading.md` | not translated yet |
