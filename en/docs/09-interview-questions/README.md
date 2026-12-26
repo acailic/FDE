@@ -35,14 +35,14 @@ The sidebar and the titles in the tables below all come from each question's own
 | 07 | [Why is the dot product the similarity score in attention mechanisms and embedding vectors? When do you need normalization to compute cosine similarity?](../../../docs/09-面试题/1.LLM和AI基础/7.点积是注意力机制与嵌入向量中的相似度得分.md) |
 | 08 | [What is the difference between a base model and an instruct model? Why should a customer care?](../../../docs/09-面试题/1.LLM和AI基础/8.基础指令模型区别.md) |
 | 09 | [Why do large models hallucinate?](../../../docs/09-面试题/1.LLM和AI基础/9.什么是LLM幻觉.md) |
-| 10 | [You are building a classifier to flag risky contract clauses. Should you optimize precision or recall?](../../../docs/09-面试题/1.LLM和AI基础/10.分类器精确率和召回率选择.md) |
-| 11 | [The customer wants the model to “know our documents”: prompt engineering, RAG, or fine-tuning — how do you choose?](../../../docs/09-面试题/1.LLM和AI基础/11.prompt-rag微调选择.md) |
-| 12 | [Your prompt plus the retrieved documents exceeds the context window. What options do you have, and what are the trade-offs of each?](../../../docs/09-面试题/1.LLM和AI基础/12.超出上下文窗口.md) |
-| 13 | [Why does vector search return “relevant but wrong” results? How do you fix it?](../../../docs/09-面试题/1.LLM和AI基础/13.rag搜索准确性.md) |
-| 14 | [Give me three concrete hallucination mitigation approaches, and the cost of each](../../../docs/09-面试题/1.LLM和AI基础/14.幻觉缓解方案.md) |
-| 15 | [When does fine-tuning beat few-shot prompting? How much data do you need? How do you prevent the model from regressing?](../../../docs/09-面试题/1.LLM和AI基础/15.微调何时优于少样本提示.md) |
-| 16 | [What is the “lost in the middle” phenomenon? How does it change how a RAG system assembles context?](../../../docs/09-面试题/1.LLM和AI基础/16.rag系统上下文组装.md) |
-| 17 | [What are the failure modes of tool / function calling? How do you handle them in production?](../../../docs/09-面试题/1.LLM和AI基础/17.工具调用失败.md) |
+| 10 | [You are building a classifier to flag risky contract clauses. Should you optimize precision or recall?](./1-llm-and-ai-fundamentals/10-classifier-precision-vs-recall.md) |
+| 11 | [The client wants the model to “know our documents”: prompt engineering, RAG, or fine-tuning — how do you choose?](./1-llm-and-ai-fundamentals/11-prompt-vs-rag-vs-fine-tuning.md) |
+| 12 | [Your prompt plus the retrieved documents exceed the context window. What options do you have, and what are the trade-offs of each?](./1-llm-and-ai-fundamentals/12-exceeding-the-context-window.md) |
+| 13 | [Why does vector search return “relevant but wrong” results? How do you fix it?](./1-llm-and-ai-fundamentals/13-rag-search-accuracy.md) |
+| 14 | [Give me three concrete hallucination mitigation techniques and the cost of each](./1-llm-and-ai-fundamentals/14-hallucination-mitigation.md) |
+| 15 | [When does fine-tuning beat few-shot prompting? How much data do you need? How do you prevent model performance regression?](./1-llm-and-ai-fundamentals/15-when-fine-tuning-beats-few-shot.md) |
+| 16 | [What is the “lost in the middle” phenomenon, and how does it change how a RAG system assembles context?](./1-llm-and-ai-fundamentals/16-rag-context-assembly.md) |
+| 17 | [What are the failure modes of tool/function calling, and how do you handle them in production?](./1-llm-and-ai-fundamentals/17-tool-calling-failures.md) |
 | 18 | [You need the LLM to output guaranteed-usable JSON, but it keeps breaking the schema. What do you do?](../../../docs/09-面试题/1.LLM和AI基础/18.JSON破坏模式问题.md) |
 | 19 | [When should you not use an agent? Argue the case against agents](../../../docs/09-面试题/1.LLM和AI基础/19.反对使用智能体理由.md) |
 | 20 | [A customer says your LLM application is too slow. Give five ways to cut latency, and the trade-offs of each](../../../docs/09-面试题/1.LLM和AI基础/20.降低延迟和成本方法.md) |
@@ -94,32 +94,32 @@ The sidebar and the titles in the tables below all come from each question's own
 | # | Question |
 |---|------|
 | 01 | [Explain how the CUDA execution model maps to hardware: grid, thread block, warp, streaming multiprocessor (SM)](./6-ml-infrastructure-and-serving/1-cuda-execution-model-hardware-mapping.md) |
-| 02 | [Walk me through the GPU memory hierarchy: registers, shared memory, L2 cache, HBM. Where does each kind of data live, and why?](../../../docs/09-面试题/06-ML基础设施与Serving/2.梳理gpu的存储层次.md) |
-| 03 | [What is warp divergence? Why does it hurt performance?](../../../docs/09-面试题/06-ML基础设施与Serving/3.线程束分化.md) |
-| 04 | [Explain memory coalescing and shared-memory bank conflicts. If a CUDA kernel has both problems, how do you fix them?](../../../docs/09-面试题/06-ML基础设施与Serving/4.内存合并访问和共享内存体冲突.md) |
-| 05 | [What is occupancy? When choosing a block size, how do you trade it off against register and shared memory usage?](../../../docs/09-面试题/06-ML基础设施与Serving/5.占用率权衡寄存器和共享内存.md) |
-| 06 | [How do you tell whether a kernel is memory-bound or compute-bound?](../../../docs/09-面试题/06-ML基础设施与Serving/6.内存受限和计算受限.md) |
-| 07 | [Have you worked on machine learning GPU workloads?](../../../docs/09-面试题/06-ML基础设施与Serving/7.GPU-payload.md) |
-| 08 | [Compare data parallelism, tensor parallelism, and pipeline parallelism: when do you use each, and how do they combine into 3D parallelism?](../../../docs/09-面试题/06-ML基础设施与Serving/8.TP-DP-PP.md) |
+| 02 | [Walk me through the GPU memory hierarchy: registers, shared memory, L2 cache, HBM. Where does data live at each level, and why?](./6-ml-infrastructure-and-serving/2-gpu-memory-hierarchy.md) |
+| 03 | [What is warp divergence, and why does it hurt performance?](./6-ml-infrastructure-and-serving/3-warp-divergence.md) |
+| 04 | [Explain memory coalescing and shared-memory bank conflicts. If a CUDA kernel has both problems at once, how do you fix it?](./6-ml-infrastructure-and-serving/4-coalesced-access-and-bank-conflicts.md) |
+| 05 | [What is occupancy? When choosing a block size, how do you trade it off against register and shared memory usage?](./6-ml-infrastructure-and-serving/5-occupancy-tradeoff-registers-shared-memory.md) |
+| 06 | [How do you tell whether a kernel is memory-bound or compute-bound?](./6-ml-infrastructure-and-serving/6-memory-bound-vs-compute-bound.md) |
+| 07 | [Have you worked on ML GPU workloads?](./6-ml-infrastructure-and-serving/7-gpu-payload.md) |
+| 08 | [Compare data parallelism, tensor parallelism, and pipeline parallelism: when do you use each, and how do they combine into 3D parallelism?](./6-ml-infrastructure-and-serving/8-tp-dp-pp.md) |
 | 09 | [Explain how Ring All-Reduce works and derive its communication cost](../../../docs/09-面试题/06-ML基础设施与Serving/9.Ring-All-Reduce.md) |
 | 10 | [What exactly do ZeRO and FSDP shard? How much GPU memory does each stage save? Where does gradient checkpointing fit in?](./6-ml-infrastructure-and-serving/10-zero-and-fsdp.md) |
 | 11 | [We need to train a 100-billion-parameter model that cannot fit in a single GPU's memory. Design the data and model parallelism plan.](./6-ml-infrastructure-and-serving/11-training-100b-parameter-models.md) |
 | 12 | [Does pipeline parallelism run over a scale-out network across nodes, or only within a single node? Map tensor parallelism (TP), pipeline parallelism (PP), and data parallelism (DP) onto the cluster's network topology.](./6-ml-infrastructure-and-serving/12-pipeline-parallelism.md) |
-| 13 | [What does NCCL actually do? Why can GPU utilization read 100% when the job is communication-bound?](../../../docs/09-面试题/06-ML基础设施与Serving/13.NCCL.md) |
-| 14 | [For a GPU training cluster, how do you choose between InfiniBand and RoCE?](../../../docs/09-面试题/06-ML基础设施与Serving/14.gpu训练集群选择.md) |
-| 15 | [How do you handle expert load balancing in MoE models? What happens if 90% of tokens route to 10% of the experts?](../../../docs/09-面试题/06-ML基础设施与Serving/15.moe.md) |
-| 16 | [Your training code compiles and runs, but the loss stays flat. Walk me through your debugging process.](../../../docs/09-面试题/06-ML基础设施与Serving/16.调试流程.md) |
-| 17 | [How do you keep a multi-week training job running reliably through hardware failures and stragglers?](../../../docs/09-面试题/06-ML基础设施与Serving/17.保障持续数周的训练任务稳定运行.md) |
-| 18 | [What is your experience with ML infrastructure, including distributed GPU clusters?](../../../docs/09-面试题/06-ML基础设施与Serving/18.ML基础设施经验.md) |
-| 19 | [What is the KV cache? Why does it take up most of the GPU memory in inference serving? How do you estimate its size? Work it out for a 70B model.](../../../docs/09-面试题/06-ML基础设施与Serving/19.kvcache.md) |
+| 13 | [What does NCCL actually do? And why does GPU utilization still read 100% when a job is communication-bound?](./6-ml-infrastructure-and-serving/13-nccl.md) |
+| 14 | [For a GPU training cluster, how do you choose between InfiniBand and RoCE?](./6-ml-infrastructure-and-serving/14-choosing-gpu-training-clusters.md) |
+| 15 | [How do you handle expert load balancing in MoE models? What happens if 90% of tokens get routed to 10% of the experts?](./6-ml-infrastructure-and-serving/15-moe.md) |
+| 16 | [Your training code compiles and runs, but the loss stays flat. Walk me through your debugging workflow.](./6-ml-infrastructure-and-serving/16-debugging-workflow.md) |
+| 17 | [How do you keep a multi-week training job running stably through hardware failures and stragglers?](./6-ml-infrastructure-and-serving/17-keeping-multi-week-training-stable.md) |
+| 18 | [What is your experience with ML infrastructure, including distributed GPU clusters?](./6-ml-infrastructure-and-serving/18-ml-infrastructure-experience.md) |
+| 19 | [What is the KV cache? Why does it eat most of the GPU memory in inference serving? How do you estimate its size? Work the numbers for a 70B model.](./6-ml-infrastructure-and-serving/19-kv-cache.md) |
 | 20 | [How does PagedAttention in vLLM work, and what problem does it actually solve?](./6-ml-infrastructure-and-serving/20-paged-attention.md) |
 
 ## 8. AI security, privacy and governance
 
 | # | Question |
 |---|------|
-| 01 | [Explain direct and indirect prompt injection, and how each breaks LLM applications.](../../../docs/09-面试题/08-AI安全隐私与治理/1.直接提示注入和间接提示注入.md) |
-| 02 | [(body to be written)](../../../docs/09-面试题/08-AI安全隐私与治理/2.模型越狱和提示词注入.md) |
+| 01 | [Explain direct and indirect prompt injection, and how each breaks LLM applications.](./8-ai-security-privacy-and-governance/1-direct-and-indirect-prompt-injection.md) |
+| 02 | [(body to be written)](./8-ai-security-privacy-and-governance/2-jailbreaks-and-prompt-injection.md) |
 | 03 | [(body to be written)](../../../docs/09-面试题/08-AI安全隐私与治理/3.系统提示词泄漏和预防.md) |
 | 04 | [Walk me through the OWASP Top 10 for LLMs. If you are deploying enterprise agents, which two risks would you prioritize?](../../../docs/09-面试题/08-AI安全隐私与治理/4.OWASP大模型风险.md) |
 | 05 | [(body to be written)](../../../docs/09-面试题/08-AI安全隐私与治理/5.过度自主权限.md) |
@@ -127,17 +127,17 @@ The sidebar and the titles in the tables below all come from each question's own
 | 07 | [(body to be written)](../../../docs/09-面试题/08-AI安全隐私与治理/7.MITRE_ATLAS.md) |
 | 08 | [(body to be written)](../../../docs/09-面试题/08-AI安全隐私与治理/8.防御提示词泄漏.md) |
 | 09 | [(body to be written)](../../../docs/09-面试题/08-AI安全隐私与治理/9.rag投毒攻击.md) |
-| 10 | [(body to be written)](../../../docs/09-面试题/08-AI安全隐私与治理/10.工具投毒和提示注入.md) |
-| 11 | [Walk me step by step through how you would red-team a client-facing generative AI chatbot.](../../../docs/09-面试题/08-AI安全隐私与治理/11.对chatbot做红队测试.md) |
-| 12 | [Design an ongoing AI red teaming program: team, harm taxonomy, cadence, and what to automate first with PyRIT](../../../docs/09-面试题/08-AI安全隐私与治理/12.持续化AI红队项目设计.md) |
-| 13 | [(body to be written)](../../../docs/09-面试题/08-AI安全隐私与治理/13.安全护栏设计.md) |
+| 10 | [(body to be written)](./8-ai-security-privacy-and-governance/10-tool-poisoning-and-prompt-injection.md) |
+| 11 | [Walk me step by step through how you would red-team a client-facing generative AI chatbot.](./8-ai-security-privacy-and-governance/11-red-teaming-a-chatbot.md) |
+| 12 | [Designing a continuous AI red team program: team, harm taxonomy, cadence, and what to automate with PyRIT first](./8-ai-security-privacy-and-governance/12-continuous-ai-red-team-program.md) |
+| 13 | [(body to be written)](./8-ai-security-privacy-and-governance/13-safety-guardrails-design.md) |
 | 14 | [Compare PII detection approaches: regex, entropy, named entity recognition, external APIs. Why can regex alone not catch person names?](../../../docs/09-面试题/08-AI安全隐私与治理/14.PII.md) |
-| 15 | [Should PII redaction live at the AI gateway layer or the application layer? Argue the trade-offs of the two.](../../../docs/09-面试题/08-AI安全隐私与治理/15.PII网管层应用层.md) |
-| 16 | [Design a PII redaction system for an LLM pipeline](../../../docs/09-面试题/08-AI安全隐私与治理/16.PII脱敏系统设计.md) |
-| 17 | [Prompts and outputs contain personal data. Under GDPR, what does every call to an external LLM API mean?](../../../docs/09-面试题/08-AI安全隐私与治理/17.提示词和输出包含个人数据.md) |
-| 18 | [A customer asks: “Will you train models on our data?” Give a precise answer, and explain zero data retention (ZDR)](../../../docs/09-面试题/08-AI安全隐私与治理/18.数据安全问题.md) |
-| 19 | [A customer says: “Our data cannot leave our environment.” Lay out the deployment options for me, and what each one actually achieves.](../../../docs/09-面试题/08-AI安全隐私与治理/19.数据私有化部署方案.md) |
-| 20 | [A hospital wants to build LLM features on top of patient records. What does HIPAA actually require of your design?](../../../docs/09-面试题/08-AI安全隐私与治理/20.医院搭建LLM.md) |
+| 15 | [Should personally identifiable information (PII) redaction happen at the AI gateway layer or the application layer? Discuss the trade-offs between the two.](./8-ai-security-privacy-and-governance/15-pii-gateway-and-application-layers.md) |
+| 16 | [Design a PII redaction system for an LLM pipeline](./8-ai-security-privacy-and-governance/16-pii-redaction-system-design.md) |
+| 17 | [Prompts and outputs contain personal data. Under GDPR, what does every call to an external LLM API mean?](./8-ai-security-privacy-and-governance/17-personal-data-in-prompts-and-outputs.md) |
+| 18 | [A customer asks: “Will you train models on our data?” Give a precise answer, and explain zero data retention (ZDR)](./8-ai-security-privacy-and-governance/18-data-security-issues.md) |
+| 19 | [A customer says: “Our data cannot leave our environment.” Lay out the deployment options for me, and what each one actually achieves.](./8-ai-security-privacy-and-governance/19-private-data-deployment-plan.md) |
+| 20 | [A hospital wants to build LLM features on top of patient records. What does HIPAA actually require of your design?](./8-ai-security-privacy-and-governance/20-building-llm-in-a-hospital.md) |
 
 ## 10. Client-facing craft
 
