@@ -148,7 +148,7 @@ Compare with the low-cost discipline in [POC to production §9](../02-delivery-m
 
 ## 11. Going deeper with the concept courses (optional)
 
-This essentials note leans toward "ready for go-live"; when you need to dig into a single concept, turn to [10 Concept courses · Retrieval and agents](../../../docs/10-概念课程/02-检索与Agent/README.md):
+This essentials note leans toward "ready for go-live"; when you need to dig into a single concept, turn to [10 Concept courses · Retrieval and agents](../10-concept-courses/02-retrieval-and-agents/README.md):
 
 | Topic | Concept course |
 |------|--------|
@@ -156,9 +156,9 @@ This essentials note leans toward "ready for go-live"; when you need to dig into
 | Chunking | [04 Chunking strategies](../10-concept-courses/02-retrieval-and-agents/04-chunking-strategies.md) |
 | Hybrid retrieval / BM25 | [03](../10-concept-courses/02-retrieval-and-agents/03-hybrid-search.md) · [12](../10-concept-courses/02-retrieval-and-agents/12-tf-idf-and-bm25.md) |
 | Reranking / ANN | [05](../10-concept-courses/02-retrieval-and-agents/05-rerank-and-two-stage-retrieval.md) · [06](../10-concept-courses/02-retrieval-and-agents/06-ann-approximate-nearest-neighbor.md) |
-| Permission-aware RAG | [18](../../../docs/10-概念课程/02-检索与Agent/18-权限感知RAG.md) |
-| GraphRAG / HyDE | [21](../../../docs/10-概念课程/02-检索与Agent/21-GraphRAG与Contextual-Retrieval.md) · [22](../../../docs/10-概念课程/02-检索与Agent/22-查询改写扩展与HyDE.md) |
-| Evaluation | [Evaluating RAG systems](../../../docs/10-概念课程/03-评测与ML基础/09-评测RAG系统.md) |
+| Permission-aware RAG | [18](../10-concept-courses/02-retrieval-and-agents/18-permission-aware-rag.md) |
+| GraphRAG / HyDE | [21](../10-concept-courses/02-retrieval-and-agents/21-graphrag-and-contextual-retrieval.md) · [22](../10-concept-courses/02-retrieval-and-agents/22-query-rewriting-expansion-and-hyde.md) |
+| Evaluation | [Evaluating RAG systems](../10-concept-courses/03-evaluation-and-ml-fundamentals/09-evaluating-rag-systems.md) |
 
 For spoken practice, go back to [09 Interview questions](../09-interview-questions/README.md).
 

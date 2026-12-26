@@ -3,7 +3,7 @@
 
 **Practical engineering experience** distilled from comparing open-source harnesses — Pi / Hermes / OpenClaw / Codex / Claude Code — and from practice with context compression, security isolation, and subagent orchestration. It leans toward "how to build systems," not a brand tour of frameworks.
 
-> The full open-source comparison table is in [32-Agent-Harness open-source practice comparison](../../../docs/10-概念课程/02-检索与Agent/32-Agent-Harness开源实践对照.md). The concepts are split across 07/08/09/11/13/16/23. Source notes: [pictures/notes.md](../../../pictures/notes.md).
+> The full open-source comparison table is in [32-Agent-Harness open-source practice comparison](../10-concept-courses/02-retrieval-and-agents/32-agent-harness-open-source-comparison.md). The concepts are split across 07/08/09/11/13/16/23. Source notes: [pictures/notes.md](../../../pictures/notes.md).
 
 ---
 
@@ -382,7 +382,7 @@ Line count in the middle range is not a score: a thin loop is clear but lacks en
 | Topic | Document |
 |------|------|
 | Tools and HITL in the field | [Agents and tool calling](./agents-and-tool-calling.md) |
-| The full open-source comparison | [32-Agent-Harness open-source practice comparison](../../../docs/10-概念课程/02-检索与Agent/32-Agent-Harness开源实践对照.md) |
+| The full open-source comparison | [32-Agent-Harness open-source practice comparison](../10-concept-courses/02-retrieval-and-agents/32-agent-harness-open-source-comparison.md) |
 | Loop / tools / window / orchestration / memory / sandbox / failure | Concept notes 07 · 08 · 13 · 09 · 11 · 16 · 23 |
 | The production checklist | [Productionization checklist](./productionization-checklist.md) |
 

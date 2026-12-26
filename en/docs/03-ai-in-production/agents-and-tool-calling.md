@@ -174,16 +174,16 @@ The example must **prove convincingly that the future is achievable**, yet not b
 
 ## 12. Going deeper with the concept courses (optional)
 
-When you need to dig into agent concepts, head to [Concept courses 10 · Retrieval and agents](../../../docs/10-概念课程/02-检索与Agent/README.md):
+When you need to dig into agent concepts, head to [Concept courses 10 · Retrieval and agents](../10-concept-courses/02-retrieval-and-agents/README.md):
 
 | Topic | Concept notes |
 |------|--------|
 | Agent overview / tool calling | [07](../10-concept-courses/02-retrieval-and-agents/07-ai-agents-and-tool-use.md) · [08](../10-concept-courses/02-retrieval-and-agents/08-tools-and-function-calling.md) |
-| Workflow vs agent / ReAct | [15](../10-concept-courses/02-retrieval-and-agents/15-agent-vs-workflow-vs-single-call.md) · [16](../../../docs/10-概念课程/02-检索与Agent/16-ReAct循环.md) |
-| Guardrails / HITL | [10](../10-concept-courses/02-retrieval-and-agents/10-guardrails.md) · [20](../../../docs/10-概念课程/02-检索与Agent/20-有界自主与人在回路.md) |
-| MCP / A2A / AG-UI | [14](../10-concept-courses/02-retrieval-and-agents/14-mcp-model-context-protocol.md) · [26](../../../docs/10-概念课程/02-检索与Agent/26-A2A智能体互操作.md) · [28](../../../docs/10-概念课程/02-检索与Agent/28-AG-UI协议.md) |
-| Trajectory evaluation | [17](../../../docs/10-概念课程/02-检索与Agent/17-Agent轨迹评测.md) |
-| Harness open-source comparison (Pi/Hermes/OpenClaw) | [32](../../../docs/10-概念课程/02-检索与Agent/32-Agent-Harness开源实践对照.md) (diagrams scattered across 07/08/09/11/13/16/23) |
+| Workflow vs agent / ReAct | [15](../10-concept-courses/02-retrieval-and-agents/15-agent-vs-workflow-vs-single-call.md) · [16](../10-concept-courses/02-retrieval-and-agents/16-react-loop.md) |
+| Guardrails / HITL | [10](../10-concept-courses/02-retrieval-and-agents/10-guardrails.md) · [20](../10-concept-courses/02-retrieval-and-agents/20-bounded-autonomy-and-hitl.md) |
+| MCP / A2A / AG-UI | [14](../10-concept-courses/02-retrieval-and-agents/14-mcp-model-context-protocol.md) · [26](../10-concept-courses/02-retrieval-and-agents/26-a2a-agent-interoperability.md) · [28](../10-concept-courses/02-retrieval-and-agents/28-ag-ui-protocol.md) |
+| Trajectory evaluation | [17](../10-concept-courses/02-retrieval-and-agents/17-agent-trajectory-eval.md) |
+| Harness open-source comparison (Pi/Hermes/OpenClaw) | [32](../10-concept-courses/02-retrieval-and-agents/32-agent-harness-open-source-comparison.md) (diagrams scattered across 07/08/09/11/13/16/23) |
 | Agent development experience (text overview) | [Agent development experience](./agent-development-experience.md) |
 
 For the spoken take on "when not to use an agent", see [interview question 19](../09-interview-questions/1-llm-and-ai-fundamentals/19-arguments-against-agents.md).
