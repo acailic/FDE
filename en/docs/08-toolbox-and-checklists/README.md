@@ -10,9 +10,9 @@ The **copyable template bodies** are in [docs/templates/](../../../docs/template
 | [POC acceptance checklist](./poc-acceptance-checklist.md) | [templates/poc-acceptance-checklist.md](../../../docs/templates/POC验收表.md) |
 | [Production go-live checklist](./production-go-live-checklist.md) | [templates/go-live-checklist.md](../../../docs/templates/Go-Live检查表.md) |
 | [Weekly report template](./weekly-report-template.md) | [templates/weekly-report.md](../../../docs/templates/周报.md) |
-| [Site survey and scope documents](./site-survey-and-scope-document.md) | [SiteSurvey](../../../docs/templates/现场勘察SiteSurvey.md) / [PRD](../../../docs/templates/技术范围PRD.md) / [WES](../../../docs/templates/高管周报WES.md) |
+| [Site survey and scope documents](./site-survey-and-scope-document.md) | [SiteSurvey](../templates/site-survey.md) / [PRD](../../../docs/templates/技术范围PRD.md) / [WES](../templates/executive-weekly-report-wes.md) |
 | — | [templates/decision-memo.md](../../../docs/templates/决策备忘录.md) |
-| — | [templates/problem-statement.md](../../../docs/templates/问题陈述.md) |
+| — | [templates/problem-statement.md](../templates/problem-statement.md) |
 
 Suggestion: create a folder for each real or mock project, copy the templates in, and fill them out.
 

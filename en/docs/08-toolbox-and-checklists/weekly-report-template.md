@@ -2,7 +2,7 @@
 # Weekly report template
 
 Fill-in version: [templates/weekly-report.md](../../../docs/templates/周报.md).  
-For the executive version, also use: [templates/executive-weekly-report-wes.md](../../../docs/templates/高管周报WES.md).  
+For the executive version, also use: [templates/executive-weekly-report-wes.md](../templates/executive-weekly-report-wes.md).  
 For the principles, see [Customer communication and resistance handling](../02-delivery-methodology/customer-communication-and-resistance-handling.md).
 
 ---
