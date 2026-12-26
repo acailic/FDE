@@ -30,15 +30,15 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/10-概念课程/03-评测与ML基础` | 25 | 25 |
 | `docs/10-概念课程/04-生产系统设计` | 21 | 21 |
 | `docs/10-概念课程/05-MLOps与生命周期` | 8 | 8 |
-| `docs/10-概念课程/06-ML基础设施与Serving` | 11 | 5 |
-| `docs/10-概念课程/07-数据与SQL工程` | 15 | 3 |
+| `docs/10-概念课程/06-ML基础设施与Serving` | 11 | 11 |
+| `docs/10-概念课程/07-数据与SQL工程` | 15 | 9 |
 | `docs/10-概念课程/08-AI安全隐私与治理` | 17 | 0 |
 | `docs/10-概念课程/09-编码与工程手艺` | 11 | 0 |
 | `docs/10-概念课程/10-客户面手艺` | 9 | 0 |
 | `docs/10-概念课程/11-后端开发第一性原理` | 32 | 0 |
 | `docs/10-概念课程/README.md` | 1 | 0 |
 | `docs/templates` | 9 | 9 |
-| **Total** | **417** | **329** |
+| **Total** | **417** | **341** |
 
 ## File map
 
@@ -356,12 +356,12 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/10-概念课程/05-MLOps与生命周期/06-模型版本与迁移.md` | [`en/docs/10-concept-courses/05-mlops-and-lifecycle/06-model-versioning-and-migration.md`](docs/10-concept-courses/05-mlops-and-lifecycle/06-model-versioning-and-migration.md) | Model versioning and migration (vendor model generations) |
 | `docs/10-概念课程/05-MLOps与生命周期/07-Eval回归套件与CI门禁.md` | [`en/docs/10-concept-courses/05-mlops-and-lifecycle/07-eval-regression-suites-and-ci-gates.md`](docs/10-concept-courses/05-mlops-and-lifecycle/07-eval-regression-suites-and-ci-gates.md) | Eval regression suites and CI gates |
 | `docs/10-概念课程/05-MLOps与生命周期/README.md` | [`en/docs/10-concept-courses/05-mlops-and-lifecycle/README.md`](docs/10-concept-courses/05-mlops-and-lifecycle/README.md) | 05 · MLOps and the lifecycle |
-| `docs/10-概念课程/06-ML基础设施与Serving/01-GPU显存与VRAM.md` | `en/docs/10-concept-courses/06-ml-infrastructure-and-serving/01-gpu-memory-and-vram.md` | not translated yet |
-| `docs/10-概念课程/06-ML基础设施与Serving/02-量化Quantization.md` | `en/docs/10-concept-courses/06-ml-infrastructure-and-serving/02-quantization.md` | not translated yet |
-| `docs/10-概念课程/06-ML基础设施与Serving/03-知识蒸馏Distillation.md` | `en/docs/10-concept-courses/06-ml-infrastructure-and-serving/03-knowledge-distillation.md` | not translated yet |
-| `docs/10-概念课程/06-ML基础设施与Serving/04-推理Serving-vLLM-TGI.md` | `en/docs/10-concept-courses/06-ml-infrastructure-and-serving/04-inference-serving-vllm-tgi.md` | not translated yet |
-| `docs/10-概念课程/06-ML基础设施与Serving/05-连续批处理Continuous-Batching.md` | `en/docs/10-concept-courses/06-ml-infrastructure-and-serving/05-continuous-batching.md` | not translated yet |
-| `docs/10-概念课程/06-ML基础设施与Serving/06-PagedAttention.md` | `en/docs/10-concept-courses/06-ml-infrastructure-and-serving/06-paged-attention.md` | not translated yet |
+| `docs/10-概念课程/06-ML基础设施与Serving/01-GPU显存与VRAM.md` | [`en/docs/10-concept-courses/06-ml-infrastructure-and-serving/01-gpu-memory-and-vram.md`](docs/10-concept-courses/06-ml-infrastructure-and-serving/01-gpu-memory-and-vram.md) | GPU memory and VRAM |
+| `docs/10-概念课程/06-ML基础设施与Serving/02-量化Quantization.md` | [`en/docs/10-concept-courses/06-ml-infrastructure-and-serving/02-quantization.md`](docs/10-concept-courses/06-ml-infrastructure-and-serving/02-quantization.md) | Quantization |
+| `docs/10-概念课程/06-ML基础设施与Serving/03-知识蒸馏Distillation.md` | [`en/docs/10-concept-courses/06-ml-infrastructure-and-serving/03-knowledge-distillation.md`](docs/10-concept-courses/06-ml-infrastructure-and-serving/03-knowledge-distillation.md) | Knowledge distillation |
+| `docs/10-概念课程/06-ML基础设施与Serving/04-推理Serving-vLLM-TGI.md` | [`en/docs/10-concept-courses/06-ml-infrastructure-and-serving/04-inference-serving-vllm-tgi.md`](docs/10-concept-courses/06-ml-infrastructure-and-serving/04-inference-serving-vllm-tgi.md) | Inference serving: vLLM / TGI |
+| `docs/10-概念课程/06-ML基础设施与Serving/05-连续批处理Continuous-Batching.md` | [`en/docs/10-concept-courses/06-ml-infrastructure-and-serving/05-continuous-batching.md`](docs/10-concept-courses/06-ml-infrastructure-and-serving/05-continuous-batching.md) | Continuous batching |
+| `docs/10-概念课程/06-ML基础设施与Serving/06-PagedAttention.md` | [`en/docs/10-concept-courses/06-ml-infrastructure-and-serving/06-paged-attention.md`](docs/10-concept-courses/06-ml-infrastructure-and-serving/06-paged-attention.md) | PagedAttention |
 | `docs/10-概念课程/06-ML基础设施与Serving/07-推测解码Speculative-Decoding.md` | [`en/docs/10-concept-courses/06-ml-infrastructure-and-serving/07-speculative-decoding.md`](docs/10-concept-courses/06-ml-infrastructure-and-serving/07-speculative-decoding.md) | Speculative decoding |
 | `docs/10-概念课程/06-ML基础设施与Serving/08-分布式训练与并行FSDP.md` | [`en/docs/10-concept-courses/06-ml-infrastructure-and-serving/08-distributed-training-and-parallelism-fsdp.md`](docs/10-concept-courses/06-ml-infrastructure-and-serving/08-distributed-training-and-parallelism-fsdp.md) | Distributed training and parallelism: FSDP |
 | `docs/10-概念课程/06-ML基础设施与Serving/09-GPU架构与执行模型.md` | [`en/docs/10-concept-courses/06-ml-infrastructure-and-serving/09-gpu-architecture-and-execution-model.md`](docs/10-concept-courses/06-ml-infrastructure-and-serving/09-gpu-architecture-and-execution-model.md) | GPU architecture and execution model |
@@ -373,12 +373,12 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/10-概念课程/07-数据与SQL工程/04-ETL-vs-ELT.md` | `en/docs/10-concept-courses/07-data-and-sql-engineering/04-etl-vs-elt.md` | not translated yet |
 | `docs/10-概念课程/07-数据与SQL工程/05-查询优化与执行计划.md` | `en/docs/10-concept-courses/07-data-and-sql-engineering/05-query-optimization-and-execution-plans.md` | not translated yet |
 | `docs/10-概念课程/07-数据与SQL工程/06-CDC变更数据捕获.md` | `en/docs/10-concept-courses/07-data-and-sql-engineering/06-cdc-change-data-capture.md` | not translated yet |
-| `docs/10-概念课程/07-数据与SQL工程/07-湖仓Delta与勋章架构.md` | `en/docs/10-concept-courses/07-data-and-sql-engineering/07-lakehouse-delta-and-medallion-architecture.md` | not translated yet |
-| `docs/10-概念课程/07-数据与SQL工程/08-批处理vs流处理.md` | `en/docs/10-concept-courses/07-data-and-sql-engineering/08-batch-vs-stream-processing.md` | not translated yet |
-| `docs/10-概念课程/07-数据与SQL工程/09-维度建模与SCD.md` | `en/docs/10-concept-courses/07-data-and-sql-engineering/09-dimensional-modeling-and-scd.md` | not translated yet |
-| `docs/10-概念课程/07-数据与SQL工程/10-编排DAG重试回填.md` | `en/docs/10-concept-courses/07-data-and-sql-engineering/10-orchestration-dag-retry-backfill.md` | not translated yet |
-| `docs/10-概念课程/07-数据与SQL工程/11-Spark内部与性能.md` | `en/docs/10-concept-courses/07-data-and-sql-engineering/11-spark-internals-and-performance.md` | not translated yet |
-| `docs/10-概念课程/07-数据与SQL工程/12-SQL-vs-NoSQL选型.md` | `en/docs/10-concept-courses/07-data-and-sql-engineering/12-sql-vs-nosql-selection.md` | not translated yet |
+| `docs/10-概念课程/07-数据与SQL工程/07-湖仓Delta与勋章架构.md` | [`en/docs/10-concept-courses/07-data-and-sql-engineering/07-lakehouse-delta-and-medallion-architecture.md`](docs/10-concept-courses/07-data-and-sql-engineering/07-lakehouse-delta-and-medallion-architecture.md) | Lakehouse, Delta, and the medallion architecture |
+| `docs/10-概念课程/07-数据与SQL工程/08-批处理vs流处理.md` | [`en/docs/10-concept-courses/07-data-and-sql-engineering/08-batch-vs-stream-processing.md`](docs/10-concept-courses/07-data-and-sql-engineering/08-batch-vs-stream-processing.md) | Batch vs streaming |
+| `docs/10-概念课程/07-数据与SQL工程/09-维度建模与SCD.md` | [`en/docs/10-concept-courses/07-data-and-sql-engineering/09-dimensional-modeling-and-scd.md`](docs/10-concept-courses/07-data-and-sql-engineering/09-dimensional-modeling-and-scd.md) | Dimensional modeling and SCD |
+| `docs/10-概念课程/07-数据与SQL工程/10-编排DAG重试回填.md` | [`en/docs/10-concept-courses/07-data-and-sql-engineering/10-orchestration-dag-retry-backfill.md`](docs/10-concept-courses/07-data-and-sql-engineering/10-orchestration-dag-retry-backfill.md) | Orchestration: DAGs, retries, and backfills |
+| `docs/10-概念课程/07-数据与SQL工程/11-Spark内部与性能.md` | [`en/docs/10-concept-courses/07-data-and-sql-engineering/11-spark-internals-and-performance.md`](docs/10-concept-courses/07-data-and-sql-engineering/11-spark-internals-and-performance.md) | Spark internals and performance |
+| `docs/10-概念课程/07-数据与SQL工程/12-SQL-vs-NoSQL选型.md` | [`en/docs/10-concept-courses/07-data-and-sql-engineering/12-sql-vs-nosql-selection.md`](docs/10-concept-courses/07-data-and-sql-engineering/12-sql-vs-nosql-selection.md) | SQL vs NoSQL selection |
 | `docs/10-概念课程/07-数据与SQL工程/13-去重与LSH.md` | [`en/docs/10-concept-courses/07-data-and-sql-engineering/13-deduplication-and-lsh.md`](docs/10-concept-courses/07-data-and-sql-engineering/13-deduplication-and-lsh.md) | Deduplication and LSH |
 | `docs/10-概念课程/07-数据与SQL工程/14-Gaps-and-Islands.md` | [`en/docs/10-concept-courses/07-data-and-sql-engineering/14-gaps-and-islands.md`](docs/10-concept-courses/07-data-and-sql-engineering/14-gaps-and-islands.md) | Gaps and Islands |
 | `docs/10-概念课程/07-数据与SQL工程/README.md` | [`en/docs/10-concept-courses/07-data-and-sql-engineering/README.md`](docs/10-concept-courses/07-data-and-sql-engineering/README.md) | Data and SQL Engineering (concept course) |
