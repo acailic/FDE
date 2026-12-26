@@ -28,7 +28,7 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/10-概念课程/01-LLM与GenAI基础` | 33 | 33 |
 | `docs/10-概念课程/02-检索与Agent` | 33 | 33 |
 | `docs/10-概念课程/03-评测与ML基础` | 25 | 25 |
-| `docs/10-概念课程/04-生产系统设计` | 21 | 15 |
+| `docs/10-概念课程/04-生产系统设计` | 21 | 21 |
 | `docs/10-概念课程/05-MLOps与生命周期` | 8 | 0 |
 | `docs/10-概念课程/06-ML基础设施与Serving` | 11 | 0 |
 | `docs/10-概念课程/07-数据与SQL工程` | 15 | 0 |
@@ -38,7 +38,7 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/10-概念课程/11-后端开发第一性原理` | 32 | 0 |
 | `docs/10-概念课程/README.md` | 1 | 0 |
 | `docs/templates` | 9 | 9 |
-| **Total** | **417** | **307** |
+| **Total** | **417** | **313** |
 
 ## File map
 
@@ -339,12 +339,12 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/10-概念课程/04-生产系统设计/10-Ontology语义层.md` | [`en/docs/10-concept-courses/04-production-system-design/10-ontology-semantic-layer.md`](docs/10-concept-courses/04-production-system-design/10-ontology-semantic-layer.md) | Ontology (semantic layer / enterprise ontology) |
 | `docs/10-概念课程/04-生产系统设计/11-Walking-Skeleton瘦切片.md` | [`en/docs/10-concept-courses/04-production-system-design/11-walking-skeleton-thin-slice.md`](docs/10-concept-courses/04-production-system-design/11-walking-skeleton-thin-slice.md) | Walking Skeleton (thin slice) |
 | `docs/10-概念课程/04-生产系统设计/12-集成用REST-API设计.md` | [`en/docs/10-concept-courses/04-production-system-design/12-rest-api-design-for-integrations.md`](docs/10-concept-courses/04-production-system-design/12-rest-api-design-for-integrations.md) | REST API design for integrations |
-| `docs/10-概念课程/04-生产系统设计/13-客户部署的容器与K8s.md` | `en/docs/10-concept-courses/04-production-system-design/13-containers-and-k8s-for-customer-deployments.md` | not translated yet |
-| `docs/10-概念课程/04-生产系统设计/14-一致性CAP与工作流需求.md` | `en/docs/10-concept-courses/04-production-system-design/14-cap-consistency-and-workflow-requirements.md` | not translated yet |
-| `docs/10-概念课程/04-生产系统设计/15-消息队列与PubSub.md` | `en/docs/10-concept-courses/04-production-system-design/15-message-queues-and-pubsub.md` | not translated yet |
-| `docs/10-概念课程/04-生产系统设计/16-降级与供应商故障转移.md` | `en/docs/10-concept-courses/04-production-system-design/16-degradation-and-vendor-failover.md` | not translated yet |
-| `docs/10-概念课程/04-生产系统设计/17-Palantir平台Foundry-AIP-Gotham-Apollo.md` | `en/docs/10-concept-courses/04-production-system-design/17-palantir-platform-foundry-aip-gotham-apollo.md` | not translated yet |
-| `docs/10-概念课程/04-生产系统设计/18-部署模型SaaS-BYOC-OnPrem-气隙.md` | `en/docs/10-concept-courses/04-production-system-design/18-deployment-models-saas-byoc-onprem-air-gapped.md` | not translated yet |
+| `docs/10-概念课程/04-生产系统设计/13-客户部署的容器与K8s.md` | [`en/docs/10-concept-courses/04-production-system-design/13-containers-and-k8s-for-customer-deployments.md`](docs/10-concept-courses/04-production-system-design/13-containers-and-k8s-for-customer-deployments.md) | Customer deployments: containers and Kubernetes |
+| `docs/10-概念课程/04-生产系统设计/14-一致性CAP与工作流需求.md` | [`en/docs/10-concept-courses/04-production-system-design/14-cap-consistency-and-workflow-requirements.md`](docs/10-concept-courses/04-production-system-design/14-cap-consistency-and-workflow-requirements.md) | Consistency, CAP, and workflow requirements |
+| `docs/10-概念课程/04-生产系统设计/15-消息队列与PubSub.md` | [`en/docs/10-concept-courses/04-production-system-design/15-message-queues-and-pubsub.md`](docs/10-concept-courses/04-production-system-design/15-message-queues-and-pubsub.md) | Message queues and Pub/Sub |
+| `docs/10-概念课程/04-生产系统设计/16-降级与供应商故障转移.md` | [`en/docs/10-concept-courses/04-production-system-design/16-degradation-and-vendor-failover.md`](docs/10-concept-courses/04-production-system-design/16-degradation-and-vendor-failover.md) | Degradation and vendor failover |
+| `docs/10-概念课程/04-生产系统设计/17-Palantir平台Foundry-AIP-Gotham-Apollo.md` | [`en/docs/10-concept-courses/04-production-system-design/17-palantir-platform-foundry-aip-gotham-apollo.md`](docs/10-concept-courses/04-production-system-design/17-palantir-platform-foundry-aip-gotham-apollo.md) | Palantir platform: Foundry / AIP / Gotham / Apollo |
+| `docs/10-概念课程/04-生产系统设计/18-部署模型SaaS-BYOC-OnPrem-气隙.md` | [`en/docs/10-concept-courses/04-production-system-design/18-deployment-models-saas-byoc-onprem-air-gapped.md`](docs/10-concept-courses/04-production-system-design/18-deployment-models-saas-byoc-onprem-air-gapped.md) | Deployment models: SaaS / BYOC / On-Prem / air-gapped |
 | `docs/10-概念课程/04-生产系统设计/19-企业AI参考架构.md` | [`en/docs/10-concept-courses/04-production-system-design/19-enterprise-ai-reference-architecture.md`](docs/10-concept-courses/04-production-system-design/19-enterprise-ai-reference-architecture.md) | Enterprise AI reference architecture |
 | `docs/10-概念课程/04-生产系统设计/20-SLO-SLI与错误预算.md` | [`en/docs/10-concept-courses/04-production-system-design/20-slo-sli-and-error-budgets.md`](docs/10-concept-courses/04-production-system-design/20-slo-sli-and-error-budgets.md) | SLO / SLI and error budgets |
 | `docs/10-概念课程/04-生产系统设计/README.md` | [`en/docs/10-concept-courses/04-production-system-design/README.md`](docs/10-concept-courses/04-production-system-design/README.md) | 04 · Production system design |
