@@ -4,7 +4,7 @@
 > Original source: The Forward Deployed — "Anthropic FDE Interview Guide"
 > Translated and compiled: 2026-09-23
 > Note: this piece is a **full translation and compilation** of theforwarddeployed.io (source current as of July 2026; content comes from community reports and is unofficial — your recruiter is the authority).
-> How they complement each other: the library's [07 foreign-language digests 05 — what Anthropic Applied AI / FDE interviews emphasize](../../../docs/07-外文精读/05-Anthropic-Applied-AI面试侧重点.md) leans toward Reddit-community "summaries / close readings," while this piece leans toward theforwarddeployed.io's "complete interview guide" — the two complement each other without overlapping; for compensation and company comparisons see [Company differences and compensation](../../../docs/04-面试通关/公司差异与薪酬.md).
+> How they complement each other: the library's [07 foreign-language digests 05 — what Anthropic Applied AI / FDE interviews emphasize](../../../docs/07-外文精读/05-Anthropic-Applied-AI面试侧重点.md) leans toward Reddit-community "summaries / close readings," while this piece leans toward theforwarddeployed.io's "complete interview guide" — the two complement each other without overlapping; for compensation and company comparisons see [Company differences and compensation](./company-differences-and-compensation.md).
 
 Interview preparation for Anthropic Applied AI and FDE roles, covering customer embedding, production artifacts, MCP, safety, evaluations, and ambiguity.
 

@@ -2,7 +2,7 @@
 # The C.A.S.E. framework and the Delta case collection
 
 > Compiled from Awesome FDE's "Interview Blackbook & Case Studies."
-> Use alongside [Decomposition](./decomposition-interview.md), [LLM system design](../../../docs/04-面试通关/技术方案与LLM系统设计.md), and [the behavioral interview](../../../docs/04-面试通关/行为面STAR题库.md).
+> Use alongside [Decomposition](./decomposition-interview.md), [LLM system design](./tech-solution-and-llm-system-design.md), and [the behavioral interview](./behavioral-interview-star-question-bank.md).
 
 FDE interviews (Palantir, Google, Scale, and others) test more than coding — they test **Delta**: the ability to connect the product to the mission.
 

@@ -17,8 +17,8 @@ Pick the **4-week sprint** or the **6-week steady** version to match your target
 
 ### Week 1 — Stories and the map
 
-- Read [Interview landscape](../../../docs/04-面试通关/面试全景与公司对照.md) closely
-- Complete the [8 STAR card types](../../../docs/04-面试通关/行为面STAR题库.md)
+- Read [Interview landscape](./interview-overview-and-company-comparison.md) closely
+- Complete the [8 STAR card types](./behavioral-interview-star-question-bank.md)
 - Record your 90-second self-introduction ×3
 - Speak 5 Decomposition prompts out loud (establish a baseline)
 
@@ -34,7 +34,7 @@ Pick the **4-week sprint** or the **6-week steady** version to match your target
 
 ### Week 3 — System design + AI deep dive
 
-- 1 [LLM system design](../../../docs/04-面试通关/技术方案与LLM系统设计.md) prompt a day
+- 1 [LLM system design](./tech-solution-and-llm-system-design.md) prompt a day
 - Review RAG/Agent/Eval/decision trees (the 03 folder)
 - Work through the [10 concept courses](../../../docs/10-概念课程/README.md) by weak spot: at least the core notes of track 01 plus RAG/Agent/guardrails in 02
 - Practice out loud from [09 interview questions · LLM and AI basics](../09-interview-questions/README.md#_1-llm-and-ai-fundamentals) (20 questions): prioritize 01 the context window, 02 the generation loop, 11 Prompt/RAG/fine-tuning, 20 cutting latency
@@ -44,7 +44,7 @@ Pick the **4-week sprint** or the **6-week steady** version to match your target
 
 ### Week 4 — Coding / Learning
 
-- Follow [Coding and Learning](../../../docs/04-面试通关/编码与Learning轮.md)
+- Follow [Coding and Learning](./coding-and-learning-rounds.md)
 - Palantir track: graph algorithms + SQL; time-boxed daily
 - Applied AI track: you can cut this back and give the time to the project
 
@@ -52,7 +52,7 @@ Pick the **4-week sprint** or the **6-week steady** version to match your target
 
 ### Week 5 — Take-home and presentation
 
-- Following [Take-home](../../../docs/04-面试通关/Take-home与演示.md), finish a minimal complete artifact
+- Following [Take-home](./take-home-and-demo.md), finish a minimal complete artifact
 - Record the demo; fill in the eval and safety sections
 - Drill behavioral-interview follow-ups
 
@@ -114,7 +114,7 @@ Not for people learning to program from zero — take the [beginner path](../00-
 
 - [ ] Write Week 1's seven days of tasks on the calendar
 - [ ] Create a "mistake log" document
-- [ ] Return to the [toolbox](../../../docs/08-工具箱与清单/README.md) and apply the templates to a mock client project (a resume-boosting experience)
+- [ ] Return to the [toolbox](../08-toolbox-and-checklists/README.md) and apply the templates to a mock client project (a resume-boosting experience)
 
 ## References and sources
 
