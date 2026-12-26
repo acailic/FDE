@@ -114,7 +114,7 @@ In interviews, you can **map** past experience onto this 90-day language.
 | P2 | The data stack (per target company) | Snowflake/Databricks basics |
 | P2 | Pre-sales-grade demo skills | Explain the value in 5 minutes, no technical showing off |
 
-See [05 capability building](../../../docs/05-能力补强/README.md) for details.
+See [05 Skill building](../05-skill-building/README.md) for details.
 
 ---
 

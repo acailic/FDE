@@ -62,7 +62,7 @@ You don't need to master all of it, but you should know which piece is missing i
 2. **Good enough ships**; talk about the perfect platform after the demo  
 3. **Secrets and permissions follow production rules from day one**, to avoid pilot debt  
 
-Deeper courses: [data engineering foundations](../../../docs/05-能力补强/数据工程基石课程.md), [GCP architecture](../05-skill-building/gcp-cloud-architecture-and-infrastructure.md), [Snowflake/Databricks](../05-skill-building/snowflake-and-databricks-in-the-field.md).
+Deeper courses: [data engineering foundations](../05-skill-building/data-engineering-foundations-course.md), [GCP architecture](../05-skill-building/gcp-cloud-architecture-and-infrastructure.md), [Snowflake/Databricks](../05-skill-building/snowflake-and-databricks-in-the-field.md).
 
 ---
 

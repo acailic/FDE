@@ -130,7 +130,7 @@ Produce one table: company → fit 1–5 → gaps → the rounds to prioritize i
 | OpenAI-type | [OpenAI guide](../04-interviews/openai-fde-interview-guide.md), [Take-home](../04-interviews/take-home-and-demo.md) |
 | Anthropic-type | [Anthropic guide](../04-interviews/anthropic-fde-interview-guide.md), [Evals/guardrails](../03-ai-in-production/eval-and-guardrails.md) |
 | Startups | [AI startup guide](../04-interviews/ai-startup-interview-guide.md), [customer simulations](../04-interviews/customer-simulation-drills.md) |
-| Platform/data | [Snowflake/Databricks](../05-skill-building/snowflake-and-databricks-in-the-field.md), [data engineering](../../../docs/05-能力补强/数据工程基石课程.md) |
+| Platform/data | [Snowflake/Databricks](../05-skill-building/snowflake-and-databricks-in-the-field.md), [data engineering](../05-skill-building/data-engineering-foundations-course.md) |
 
 For a JD-language cross-reference: [Careers close reading](../../../docs/07-外文精读/06-各公司Careers岗位描述对照.md).
 
