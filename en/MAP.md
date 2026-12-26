@@ -30,15 +30,15 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/10-概念课程/03-评测与ML基础` | 25 | 25 |
 | `docs/10-概念课程/04-生产系统设计` | 21 | 21 |
 | `docs/10-概念课程/05-MLOps与生命周期` | 8 | 8 |
-| `docs/10-概念课程/06-ML基础设施与Serving` | 11 | 0 |
-| `docs/10-概念课程/07-数据与SQL工程` | 15 | 0 |
+| `docs/10-概念课程/06-ML基础设施与Serving` | 11 | 5 |
+| `docs/10-概念课程/07-数据与SQL工程` | 15 | 3 |
 | `docs/10-概念课程/08-AI安全隐私与治理` | 17 | 0 |
 | `docs/10-概念课程/09-编码与工程手艺` | 11 | 0 |
 | `docs/10-概念课程/10-客户面手艺` | 9 | 0 |
 | `docs/10-概念课程/11-后端开发第一性原理` | 32 | 0 |
 | `docs/10-概念课程/README.md` | 1 | 0 |
 | `docs/templates` | 9 | 9 |
-| **Total** | **417** | **321** |
+| **Total** | **417** | **329** |
 
 ## File map
 
@@ -362,11 +362,11 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/10-概念课程/06-ML基础设施与Serving/04-推理Serving-vLLM-TGI.md` | `en/docs/10-concept-courses/06-ml-infrastructure-and-serving/04-inference-serving-vllm-tgi.md` | not translated yet |
 | `docs/10-概念课程/06-ML基础设施与Serving/05-连续批处理Continuous-Batching.md` | `en/docs/10-concept-courses/06-ml-infrastructure-and-serving/05-continuous-batching.md` | not translated yet |
 | `docs/10-概念课程/06-ML基础设施与Serving/06-PagedAttention.md` | `en/docs/10-concept-courses/06-ml-infrastructure-and-serving/06-paged-attention.md` | not translated yet |
-| `docs/10-概念课程/06-ML基础设施与Serving/07-推测解码Speculative-Decoding.md` | `en/docs/10-concept-courses/06-ml-infrastructure-and-serving/07-speculative-decoding.md` | not translated yet |
-| `docs/10-概念课程/06-ML基础设施与Serving/08-分布式训练与并行FSDP.md` | `en/docs/10-concept-courses/06-ml-infrastructure-and-serving/08-distributed-training-and-parallelism-fsdp.md` | not translated yet |
-| `docs/10-概念课程/06-ML基础设施与Serving/09-GPU架构与执行模型.md` | `en/docs/10-concept-courses/06-ml-infrastructure-and-serving/09-gpu-architecture-and-execution-model.md` | not translated yet |
-| `docs/10-概念课程/06-ML基础设施与Serving/10-吵闹邻居与KV公平份额.md` | `en/docs/10-concept-courses/06-ml-infrastructure-and-serving/10-noisy-neighbor-and-kv-fair-share.md` | not translated yet |
-| `docs/10-概念课程/06-ML基础设施与Serving/README.md` | `en/docs/10-concept-courses/06-ml-infrastructure-and-serving/README.md` | not translated yet |
+| `docs/10-概念课程/06-ML基础设施与Serving/07-推测解码Speculative-Decoding.md` | [`en/docs/10-concept-courses/06-ml-infrastructure-and-serving/07-speculative-decoding.md`](docs/10-concept-courses/06-ml-infrastructure-and-serving/07-speculative-decoding.md) | Speculative decoding |
+| `docs/10-概念课程/06-ML基础设施与Serving/08-分布式训练与并行FSDP.md` | [`en/docs/10-concept-courses/06-ml-infrastructure-and-serving/08-distributed-training-and-parallelism-fsdp.md`](docs/10-concept-courses/06-ml-infrastructure-and-serving/08-distributed-training-and-parallelism-fsdp.md) | Distributed training and parallelism: FSDP |
+| `docs/10-概念课程/06-ML基础设施与Serving/09-GPU架构与执行模型.md` | [`en/docs/10-concept-courses/06-ml-infrastructure-and-serving/09-gpu-architecture-and-execution-model.md`](docs/10-concept-courses/06-ml-infrastructure-and-serving/09-gpu-architecture-and-execution-model.md) | GPU architecture and execution model |
+| `docs/10-概念课程/06-ML基础设施与Serving/10-吵闹邻居与KV公平份额.md` | [`en/docs/10-concept-courses/06-ml-infrastructure-and-serving/10-noisy-neighbor-and-kv-fair-share.md`](docs/10-concept-courses/06-ml-infrastructure-and-serving/10-noisy-neighbor-and-kv-fair-share.md) | Noisy neighbors and the KV fair share |
+| `docs/10-概念课程/06-ML基础设施与Serving/README.md` | [`en/docs/10-concept-courses/06-ml-infrastructure-and-serving/README.md`](docs/10-concept-courses/06-ml-infrastructure-and-serving/README.md) | 06 · ML infrastructure and Serving |
 | `docs/10-概念课程/07-数据与SQL工程/01-SQL窗口函数.md` | `en/docs/10-concept-courses/07-data-and-sql-engineering/01-sql-window-functions.md` | not translated yet |
 | `docs/10-概念课程/07-数据与SQL工程/02-数据质量与校验.md` | `en/docs/10-concept-courses/07-data-and-sql-engineering/02-data-quality-and-validation.md` | not translated yet |
 | `docs/10-概念课程/07-数据与SQL工程/03-幂等数据管道.md` | `en/docs/10-concept-courses/07-data-and-sql-engineering/03-idempotent-data-pipeline.md` | not translated yet |
@@ -379,9 +379,9 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/10-概念课程/07-数据与SQL工程/10-编排DAG重试回填.md` | `en/docs/10-concept-courses/07-data-and-sql-engineering/10-orchestration-dag-retry-backfill.md` | not translated yet |
 | `docs/10-概念课程/07-数据与SQL工程/11-Spark内部与性能.md` | `en/docs/10-concept-courses/07-data-and-sql-engineering/11-spark-internals-and-performance.md` | not translated yet |
 | `docs/10-概念课程/07-数据与SQL工程/12-SQL-vs-NoSQL选型.md` | `en/docs/10-concept-courses/07-data-and-sql-engineering/12-sql-vs-nosql-selection.md` | not translated yet |
-| `docs/10-概念课程/07-数据与SQL工程/13-去重与LSH.md` | `en/docs/10-concept-courses/07-data-and-sql-engineering/13-deduplication-and-lsh.md` | not translated yet |
-| `docs/10-概念课程/07-数据与SQL工程/14-Gaps-and-Islands.md` | `en/docs/10-concept-courses/07-data-and-sql-engineering/14-gaps-and-islands.md` | not translated yet |
-| `docs/10-概念课程/07-数据与SQL工程/README.md` | `en/docs/10-concept-courses/07-data-and-sql-engineering/README.md` | not translated yet |
+| `docs/10-概念课程/07-数据与SQL工程/13-去重与LSH.md` | [`en/docs/10-concept-courses/07-data-and-sql-engineering/13-deduplication-and-lsh.md`](docs/10-concept-courses/07-data-and-sql-engineering/13-deduplication-and-lsh.md) | Deduplication and LSH |
+| `docs/10-概念课程/07-数据与SQL工程/14-Gaps-and-Islands.md` | [`en/docs/10-concept-courses/07-data-and-sql-engineering/14-gaps-and-islands.md`](docs/10-concept-courses/07-data-and-sql-engineering/14-gaps-and-islands.md) | Gaps and Islands |
+| `docs/10-概念课程/07-数据与SQL工程/README.md` | [`en/docs/10-concept-courses/07-data-and-sql-engineering/README.md`](docs/10-concept-courses/07-data-and-sql-engineering/README.md) | Data and SQL Engineering (concept course) |
 | `docs/10-概念课程/08-AI安全隐私与治理/01-提示注入与防御.md` | `en/docs/10-concept-courses/08-ai-security-privacy-and-governance/01-prompt-injection-and-defense.md` | not translated yet |
 | `docs/10-概念课程/08-AI安全隐私与治理/02-PII处理与脱敏.md` | `en/docs/10-concept-courses/08-ai-security-privacy-and-governance/02-pii-handling-and-masking.md` | not translated yet |
 | `docs/10-概念课程/08-AI安全隐私与治理/03-差分隐私.md` | `en/docs/10-concept-courses/08-ai-security-privacy-and-governance/03-differential-privacy.md` | not translated yet |
