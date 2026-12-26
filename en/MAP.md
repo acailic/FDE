@@ -9,13 +9,13 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | Section | Files | Translated |
 | --- | ---: | ---: |
 | `README.md` | 1 | 1 |
-| `_coverpage.md` | 1 | 0 |
+| `_coverpage.md` | 1 | 1 |
 | `docs/00-导读` | 5 | 5 |
 | `docs/01-角色认知` | 7 | 7 |
 | `docs/02-交付方法论` | 7 | 7 |
 | `docs/03-AI落地` | 11 | 11 |
 | `docs/04-面试通关` | 19 | 19 |
-| `docs/05-能力补强` | 10 | 0 |
+| `docs/05-能力补强` | 10 | 10 |
 | `docs/06-行业案例` | 11 | 0 |
 | `docs/08-工具箱与清单` | 6 | 6 |
 | `docs/09-面试题/06-ML基础设施与Serving` | 20 | 0 |
@@ -38,14 +38,14 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/10-概念课程/11-后端开发第一性原理` | 32 | 0 |
 | `docs/10-概念课程/README.md` | 1 | 0 |
 | `docs/templates` | 9 | 1 |
-| **Total** | **417** | **60** |
+| **Total** | **417** | **71** |
 
 ## File map
 
 | Chinese source | English file | English title |
 | --- | --- | --- |
 | `README.md` | [`en/README.md`](README.md) | The FDE knowledge base: getting AI actually delivered to the business |
-| `_coverpage.md` | `en/_coverpage.md` | not translated yet |
+| `_coverpage.md` | [`en/_coverpage.md`](_coverpage.md) | FDE Knowledge Base |
 | `docs/00-导读/如何使用本仓库.md` | [`en/docs/00-getting-started/how-to-use-this-repo.md`](docs/00-getting-started/how-to-use-this-repo.md) | How to use this repository |
 | `docs/00-导读/学习路径-转岗者.md` | [`en/docs/00-getting-started/learning-path-career-changers.md`](docs/00-getting-started/learning-path-career-changers.md) | Learning path: career changers (main path) |
 | `docs/00-导读/学习路径-零基础.md` | [`en/docs/00-getting-started/learning-path-beginners.md`](docs/00-getting-started/learning-path-beginners.md) | Learning path: beginners / weak programming background |
@@ -95,16 +95,16 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/04-面试通关/行为面STAR题库.md` | [`en/docs/04-interviews/behavioral-interview-star-question-bank.md`](docs/04-interviews/behavioral-interview-star-question-bank.md) | Behavioral interview STAR question bank |
 | `docs/04-面试通关/面试全景与公司对照.md` | [`en/docs/04-interviews/interview-overview-and-company-comparison.md`](docs/04-interviews/interview-overview-and-company-comparison.md) | Interview overview and company comparison |
 | `docs/04-面试通关/面试练习操练系统.md` | [`en/docs/04-interviews/interview-practice-drill-system.md`](docs/04-interviews/interview-practice-drill-system.md) | Interview practice drill system |
-| `docs/05-能力补强/GCP云架构与基础设施.md` | `en/docs/05-skill-building/gcp-cloud-architecture-and-infrastructure.md` | not translated yet |
-| `docs/05-能力补强/README.md` | `en/docs/05-skill-building/README.md` | not translated yet |
-| `docs/05-能力补强/Snowflake与Databricks现场.md` | `en/docs/05-skill-building/snowflake-and-databricks-in-the-field.md` | not translated yet |
-| `docs/05-能力补强/企业SSO与权限模型.md` | `en/docs/05-skill-building/enterprise-sso-and-permission-model.md` | not translated yet |
-| `docs/05-能力补强/企业网络与私有连接白话.md` | `en/docs/05-skill-building/plain-language-enterprise-network-and-private-connectivity.md` | not translated yet |
-| `docs/05-能力补强/变更管理与培训设计.md` | `en/docs/05-skill-building/change-management-and-training-design.md` | not translated yet |
-| `docs/05-能力补强/数据工程基石课程.md` | `en/docs/05-skill-building/data-engineering-foundations-course.md` | not translated yet |
-| `docs/05-能力补强/气隙与战术边缘部署.md` | `en/docs/05-skill-building/air-gap-and-tactical-edge-deployment.md` | not translated yet |
-| `docs/05-能力补强/解决方案产品化.md` | `en/docs/05-skill-building/solution-productization.md` | not translated yet |
-| `docs/05-能力补强/零基础编程补课地图.md` | `en/docs/05-skill-building/beginner-programming-catch-up-map.md` | not translated yet |
+| `docs/05-能力补强/GCP云架构与基础设施.md` | [`en/docs/05-skill-building/gcp-cloud-architecture-and-infrastructure.md`](docs/05-skill-building/gcp-cloud-architecture-and-infrastructure.md) | GCP cloud architecture and infrastructure |
+| `docs/05-能力补强/README.md` | [`en/docs/05-skill-building/README.md`](docs/05-skill-building/README.md) | 05 Skill building |
+| `docs/05-能力补强/Snowflake与Databricks现场.md` | [`en/docs/05-skill-building/snowflake-and-databricks-in-the-field.md`](docs/05-skill-building/snowflake-and-databricks-in-the-field.md) | Snowflake and Databricks essentials for the field |
+| `docs/05-能力补强/企业SSO与权限模型.md` | [`en/docs/05-skill-building/enterprise-sso-and-permission-model.md`](docs/05-skill-building/enterprise-sso-and-permission-model.md) | Enterprise SSO and the permission model |
+| `docs/05-能力补强/企业网络与私有连接白话.md` | [`en/docs/05-skill-building/plain-language-enterprise-network-and-private-connectivity.md`](docs/05-skill-building/plain-language-enterprise-network-and-private-connectivity.md) | Enterprise networking and private connectivity in plain language |
+| `docs/05-能力补强/变更管理与培训设计.md` | [`en/docs/05-skill-building/change-management-and-training-design.md`](docs/05-skill-building/change-management-and-training-design.md) | Advanced change management and training design |
+| `docs/05-能力补强/数据工程基石课程.md` | [`en/docs/05-skill-building/data-engineering-foundations-course.md`](docs/05-skill-building/data-engineering-foundations-course.md) | Data engineering foundations course |
+| `docs/05-能力补强/气隙与战术边缘部署.md` | [`en/docs/05-skill-building/air-gap-and-tactical-edge-deployment.md`](docs/05-skill-building/air-gap-and-tactical-edge-deployment.md) | Air-gapped and tactical edge deployment |
+| `docs/05-能力补强/解决方案产品化.md` | [`en/docs/05-skill-building/solution-productization.md`](docs/05-skill-building/solution-productization.md) | Solution productization (Packaging) |
+| `docs/05-能力补强/零基础编程补课地图.md` | [`en/docs/05-skill-building/beginner-programming-catch-up-map.md`](docs/05-skill-building/beginner-programming-catch-up-map.md) | Programming catch-up map for total beginners |
 | `docs/06-行业案例/01-客服坐席助手.md` | `en/docs/06-industry-cases/01-customer-service-agent-seat-assistant.md` | not translated yet |
 | `docs/06-行业案例/02-企业知识库问答.md` | `en/docs/06-industry-cases/02-enterprise-knowledge-base-q-and-a.md` | not translated yet |
 | `docs/06-行业案例/03-内部研发Copilot.md` | `en/docs/06-industry-cases/03-internal-development-copilot.md` | not translated yet |

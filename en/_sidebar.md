@@ -73,16 +73,16 @@
 
 **05 Skill building**
 
-* [索引 (pending)](/docs/05-能力补强/README.md)
-* [零基础补课地图 (pending)](/docs/05-能力补强/零基础编程补课地图.md)
-* [数据工程基石 (pending)](/docs/05-能力补强/数据工程基石课程.md)
-* [GCP 云架构 (pending)](/docs/05-能力补强/GCP云架构与基础设施.md)
-* [气隙与战术边缘 (pending)](/docs/05-能力补强/气隙与战术边缘部署.md)
-* [Snowflake 与 Databricks (pending)](/docs/05-能力补强/Snowflake与Databricks现场.md)
-* [企业 SSO 与权限 (pending)](/docs/05-能力补强/企业SSO与权限模型.md)
-* [网络与私有连接 (pending)](/docs/05-能力补强/企业网络与私有连接白话.md)
-* [变更管理与培训 (pending)](/docs/05-能力补强/变更管理与培训设计.md)
-* [解决方案产品化 (pending)](/docs/05-能力补强/解决方案产品化.md)
+* [05 Skill building](/en/docs/05-skill-building/README.md)
+* [Programming catch-up map for total beginners](/en/docs/05-skill-building/beginner-programming-catch-up-map.md)
+* [Data engineering foundations course](/en/docs/05-skill-building/data-engineering-foundations-course.md)
+* [GCP cloud architecture and infrastructure](/en/docs/05-skill-building/gcp-cloud-architecture-and-infrastructure.md)
+* [Air-gapped and tactical edge deployment](/en/docs/05-skill-building/air-gap-and-tactical-edge-deployment.md)
+* [Snowflake and Databricks essentials for the field](/en/docs/05-skill-building/snowflake-and-databricks-in-the-field.md)
+* [Enterprise SSO and the permission model](/en/docs/05-skill-building/enterprise-sso-and-permission-model.md)
+* [Enterprise networking and private connectivity in plain language](/en/docs/05-skill-building/plain-language-enterprise-network-and-private-connectivity.md)
+* [Advanced change management and training design](/en/docs/05-skill-building/change-management-and-training-design.md)
+* [Solution productization (Packaging)](/en/docs/05-skill-building/solution-productization.md)
 
 **06 Industry cases**
 
