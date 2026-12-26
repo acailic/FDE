@@ -32,13 +32,13 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/10-概念课程/05-MLOps与生命周期` | 8 | 8 |
 | `docs/10-概念课程/06-ML基础设施与Serving` | 11 | 11 |
 | `docs/10-概念课程/07-数据与SQL工程` | 15 | 9 |
-| `docs/10-概念课程/08-AI安全隐私与治理` | 17 | 0 |
+| `docs/10-概念课程/08-AI安全隐私与治理` | 17 | 6 |
 | `docs/10-概念课程/09-编码与工程手艺` | 11 | 0 |
 | `docs/10-概念课程/10-客户面手艺` | 9 | 0 |
 | `docs/10-概念课程/11-后端开发第一性原理` | 32 | 0 |
 | `docs/10-概念课程/README.md` | 1 | 0 |
 | `docs/templates` | 9 | 9 |
-| **Total** | **417** | **341** |
+| **Total** | **417** | **347** |
 
 ## File map
 
@@ -388,12 +388,12 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/10-概念课程/08-AI安全隐私与治理/04-审计轨迹与可追溯.md` | `en/docs/10-concept-courses/08-ai-security-privacy-and-governance/04-audit-trails-and-traceability.md` | not translated yet |
 | `docs/10-概念课程/08-AI安全隐私与治理/05-联邦学习.md` | `en/docs/10-concept-courses/08-ai-security-privacy-and-governance/05-federated-learning.md` | not translated yet |
 | `docs/10-概念课程/08-AI安全隐私与治理/06-多租户与数据隔离.md` | `en/docs/10-concept-courses/08-ai-security-privacy-and-governance/06-multi-tenancy-and-data-isolation.md` | not translated yet |
-| `docs/10-概念课程/08-AI安全隐私与治理/07-机制可解释性.md` | `en/docs/10-concept-courses/08-ai-security-privacy-and-governance/07-mechanistic-interpretability.md` | not translated yet |
-| `docs/10-概念课程/08-AI安全隐私与治理/08-AI治理SOC2-EU-AI-Act.md` | `en/docs/10-concept-courses/08-ai-security-privacy-and-governance/08-ai-governance-soc2-eu-ai-act.md` | not translated yet |
-| `docs/10-概念课程/08-AI安全隐私与治理/09-企业SSO-SAML-OIDC.md` | `en/docs/10-concept-courses/08-ai-security-privacy-and-governance/09-enterprise-sso-saml-oidc.md` | not translated yet |
-| `docs/10-概念课程/08-AI安全隐私与治理/10-RBAC-ABAC与Agent运行时身份.md` | `en/docs/10-concept-courses/08-ai-security-privacy-and-governance/10-rbac-abac-and-agent-runtime-identity.md` | not translated yet |
-| `docs/10-概念课程/08-AI安全隐私与治理/11-数据驻留与主权.md` | `en/docs/10-concept-courses/08-ai-security-privacy-and-governance/11-data-residency-and-sovereignty.md` | not translated yet |
-| `docs/10-概念课程/08-AI安全隐私与治理/12-IAM与最小权限.md` | `en/docs/10-concept-courses/08-ai-security-privacy-and-governance/12-iam-and-least-privilege.md` | not translated yet |
+| `docs/10-概念课程/08-AI安全隐私与治理/07-机制可解释性.md` | [`en/docs/10-concept-courses/08-ai-security-privacy-and-governance/07-mechanistic-interpretability.md`](docs/10-concept-courses/08-ai-security-privacy-and-governance/07-mechanistic-interpretability.md) | Mechanistic interpretability |
+| `docs/10-概念课程/08-AI安全隐私与治理/08-AI治理SOC2-EU-AI-Act.md` | [`en/docs/10-concept-courses/08-ai-security-privacy-and-governance/08-ai-governance-soc2-eu-ai-act.md`](docs/10-concept-courses/08-ai-security-privacy-and-governance/08-ai-governance-soc2-eu-ai-act.md) | AI governance: SOC2 and EU AI Act |
+| `docs/10-概念课程/08-AI安全隐私与治理/09-企业SSO-SAML-OIDC.md` | [`en/docs/10-concept-courses/08-ai-security-privacy-and-governance/09-enterprise-sso-saml-oidc.md`](docs/10-concept-courses/08-ai-security-privacy-and-governance/09-enterprise-sso-saml-oidc.md) | Enterprise SSO: SAML and OIDC |
+| `docs/10-概念课程/08-AI安全隐私与治理/10-RBAC-ABAC与Agent运行时身份.md` | [`en/docs/10-concept-courses/08-ai-security-privacy-and-governance/10-rbac-abac-and-agent-runtime-identity.md`](docs/10-concept-courses/08-ai-security-privacy-and-governance/10-rbac-abac-and-agent-runtime-identity.md) | RBAC, ABAC and agent runtime identity |
+| `docs/10-概念课程/08-AI安全隐私与治理/11-数据驻留与主权.md` | [`en/docs/10-concept-courses/08-ai-security-privacy-and-governance/11-data-residency-and-sovereignty.md`](docs/10-concept-courses/08-ai-security-privacy-and-governance/11-data-residency-and-sovereignty.md) | Data residency and sovereignty |
+| `docs/10-概念课程/08-AI安全隐私与治理/12-IAM与最小权限.md` | [`en/docs/10-concept-courses/08-ai-security-privacy-and-governance/12-iam-and-least-privilege.md`](docs/10-concept-courses/08-ai-security-privacy-and-governance/12-iam-and-least-privilege.md) | IAM and least privilege |
 | `docs/10-概念课程/08-AI安全隐私与治理/13-OAuth2-JWT与服务凭证.md` | `en/docs/10-concept-courses/08-ai-security-privacy-and-governance/13-oauth2-jwt-and-service-credentials.md` | not translated yet |
 | `docs/10-概念课程/08-AI安全隐私与治理/14-AI事件响应.md` | `en/docs/10-concept-courses/08-ai-security-privacy-and-governance/14-ai-incident-response.md` | not translated yet |
 | `docs/10-概念课程/08-AI安全隐私与治理/15-Secrets管理.md` | `en/docs/10-concept-courses/08-ai-security-privacy-and-governance/15-secrets-management.md` | not translated yet |
