@@ -84,7 +84,7 @@ The sidebar and the titles in the tables below all come from each question's own
 | 06 | [Designing an ad click-through rate (CTR) and conversion rate (CVR) prediction system](./4-production-system-design/6-ctr-and-cvr-prediction-system.md) |
 | 07 | [Designing an ETA (estimated time of arrival) prediction system for a maps/navigation app](./4-production-system-design/7-eta-design-for-navigation.md) |
 | 08 | [Designing a large-scale landmark/image recognition system](./4-production-system-design/8-image-recognition-system-design.md) |
-| 09 | [Build a payment fraud detection model](../../../docs/09-面试题/4.生产系统设计/9.搭建支付欺诈模型.md) |
+| 09 | [Building a payment fraud detection model](./4-production-system-design/9-payment-fraud-model.md) |
 | 10 | [Design a recommendation engine for an online course (or e-commerce) catalog](./4-production-system-design/10-online-course-search-engine.md) |
 | 11 | [Design a ranking system for a short-video “For You” feed](./4-production-system-design/11-short-video-feed-ranking-system.md) |
 | 12 | [Design learning-to-rank (LTR) for product/marketplace search](./4-production-system-design/12-learning-to-rank-marketplace-search.md) |
