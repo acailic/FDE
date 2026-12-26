@@ -1,0 +1,176 @@
+<!-- en-source: docs/09-面试题/README.md sha256:69dce721fa127cb03785ad9a1459a860f93d68f22dc624910bd47e99df0ce826 -->
+# 09 Interview questions
+
+Spoken-answer questions stored in per-topic directories: question stems and reference answers are kept as written, so you can practice speaking against them.
+
+For a comparison with the public question bank, see [the FDEInterviews public site map](../../../docs/07-外文精读/10-FDEInterviews公开站点地图.md).
+
+**Learn the concepts before you open your mouth**: systematic coverage of ten tracks and 171 concepts is in [10 Concept courses](../../../docs/10-概念课程/README.md). This directory drills "how to say it in 60 seconds"; the concept courses drill "why / when to choose which".
+
+## Track directory
+
+| Track | Description | Questions | Corresponding concept course |
+|------|------|------|------------|
+| [1. LLM and AI fundamentals](../../../docs/09-面试题/1.LLM和AI基础/) | Tokens, the context window, the generation loop, RAG vs fine-tuning choices, hallucination, tool calling, latency and cost, and more | 20 | [01-LLM and GenAI fundamentals](../../../docs/10-概念课程/01-LLM与GenAI基础/README.md) |
+| [2. RAG and Agent systems](../../../docs/09-面试题/2.RAG和Agent系统/) | RAG pipelines, chunking, hybrid retrieval, agents / guardrails, streaming, multi-source ingestion, permissioned RAG, and more | 20 | [02-Retrieval and agents](../../../docs/10-概念课程/02-检索与Agent/README.md) |
+| [4. Production system design](../../../docs/09-面试题/4.生产系统设计/) | Feeds / recommendations / ads / fraud / search ranking: recall, cold start, label bias, guardrail metrics, online evaluation, and more | 12 | [04-Production system design](../../../docs/10-概念课程/04-生产系统设计/README.md) · [AI system design: fundamentals](../../../docs/03-AI落地/AI系统设计课程-基础篇.md) |
+| [6. ML infrastructure and serving](../../../docs/09-面试题/06-ML基础设施与Serving/) | CUDA / GPU hierarchy, parallelism strategies, NCCL, MoE, training stability, KV cache, PagedAttention, and more | 20 | [06-ML infrastructure and serving](../../../docs/10-概念课程/06-ML基础设施与Serving/README.md) |
+| [8. AI security, privacy and governance](../../../docs/09-面试题/08-AI安全隐私与治理/) | Prompt injection, jailbreaks, OWASP / ATLAS, poisoning, red teaming, guardrails, PII, GDPR / HIPAA, on-prem deployment, and more | 20 | [08-AI security, privacy and governance](../../../docs/10-概念课程/08-AI安全隐私与治理/README.md) |
+| [10. Client-facing craft](../../../docs/09-面试题/10.客户面手艺/) | Behavioral interviews and customer scenarios: ambiguous projects, requirements discovery, hallucination pushback, accuracy negotiations, out-of-scope requests, and more | 21 | [10-Client-facing craft](../../../docs/10-概念课程/10-客户面手艺/README.md) |
+
+The sidebar and the titles in the tables below all come from each question's own stem (not the file names). A question number with an empty file means the body is still to be written.
+
+---
+
+## 1. LLM and AI fundamentals
+
+| # | Question |
+|---|------|
+| 01 | [What is a context window? What are its practical limitations in production?](./1-llm-and-ai-fundamentals/1-what-is-a-context-window.md) |
+| 02 | [Walk me through exactly what happens when a large language model generates a response.](../../../docs/09-面试题/1.LLM和AI基础/2.大语言模型生成回复时发生什么.md) |
+| 03 | [Walk through the Transformer architecture end to end, without heavy math](../../../docs/09-面试题/1.LLM和AI基础/3.从头到尾梳理transformer.md) |
+| 04 | [What is a token? Why does a Forward Deployed Engineer (FDE) need to care about tokenization?](../../../docs/09-面试题/1.LLM和AI基础/4.token是什么FDE为何关注分词.md) |
+| 05 | [Explain temperature and top-p. In enterprise workflows, when would you set temperature to 0?](../../../docs/09-面试题/1.LLM和AI基础/5.解释temperature和top-p.md) |
+| 06 | [What are embeddings? How do they enable semantic search?](../../../docs/09-面试题/1.LLM和AI基础/6.什么是embedding语义搜索.md) |
+| 07 | [Why is the dot product the similarity score in attention mechanisms and embedding vectors? When do you need normalization to compute cosine similarity?](../../../docs/09-面试题/1.LLM和AI基础/7.点积是注意力机制与嵌入向量中的相似度得分.md) |
+| 08 | [What is the difference between a base model and an instruct model? Why should a customer care?](../../../docs/09-面试题/1.LLM和AI基础/8.基础指令模型区别.md) |
+| 09 | [Why do large models hallucinate?](../../../docs/09-面试题/1.LLM和AI基础/9.什么是LLM幻觉.md) |
+| 10 | [You are building a classifier to flag risky contract clauses. Should you optimize precision or recall?](../../../docs/09-面试题/1.LLM和AI基础/10.分类器精确率和召回率选择.md) |
+| 11 | [The customer wants the model to “know our documents”: prompt engineering, RAG, or fine-tuning — how do you choose?](../../../docs/09-面试题/1.LLM和AI基础/11.prompt-rag微调选择.md) |
+| 12 | [Your prompt plus the retrieved documents exceeds the context window. What options do you have, and what are the trade-offs of each?](../../../docs/09-面试题/1.LLM和AI基础/12.超出上下文窗口.md) |
+| 13 | [Why does vector search return “relevant but wrong” results? How do you fix it?](../../../docs/09-面试题/1.LLM和AI基础/13.rag搜索准确性.md) |
+| 14 | [Give me three concrete hallucination mitigation approaches, and the cost of each](../../../docs/09-面试题/1.LLM和AI基础/14.幻觉缓解方案.md) |
+| 15 | [When does fine-tuning beat few-shot prompting? How much data do you need? How do you prevent the model from regressing?](../../../docs/09-面试题/1.LLM和AI基础/15.微调何时优于少样本提示.md) |
+| 16 | [What is the “lost in the middle” phenomenon? How does it change how a RAG system assembles context?](../../../docs/09-面试题/1.LLM和AI基础/16.rag系统上下文组装.md) |
+| 17 | [What are the failure modes of tool / function calling? How do you handle them in production?](../../../docs/09-面试题/1.LLM和AI基础/17.工具调用失败.md) |
+| 18 | [You need the LLM to output guaranteed-usable JSON, but it keeps breaking the schema. What do you do?](../../../docs/09-面试题/1.LLM和AI基础/18.JSON破坏模式问题.md) |
+| 19 | [When should you not use an agent? Argue the case against agents](../../../docs/09-面试题/1.LLM和AI基础/19.反对使用智能体理由.md) |
+| 20 | [A customer says your LLM application is too slow. Give five ways to cut latency, and the trade-offs of each](../../../docs/09-面试题/1.LLM和AI基础/20.降低延迟和成本方法.md) |
+
+## 2. RAG and Agent systems
+
+| # | Question |
+|---|------|
+| 01 | [Walk me through the full RAG pipeline, and where it usually goes wrong](../../../docs/09-面试题/2.RAG和Agent系统/1.RAG流水线.md) |
+| 02 | [Document chunking for retrieval: how do you chunk documents, and how do you judge whether the chunks are good?](../../../docs/09-面试题/2.RAG和Agent系统/2.分块.md) |
+| 03 | [Keyword search vs vector search: what does each actually buy you in a RAG system?](../../../docs/09-面试题/2.RAG和Agent系统/3.向量搜索vs关键词搜索.md) |
+| 04 | [When should you not build an agent? Argue the case against building one](../../../docs/09-面试题/2.RAG和Agent系统/4.什么时候不需要构建agent.md) |
+| 05 | [Before a customer goes live with a RAG system, how would you evaluate it?](../../../docs/09-面试题/2.RAG和Agent系统/5.rag系统评估.md) |
+| 06 | [How would you chunk contracts, Slack threads, and table-heavy PDFs: one pipeline, or several different ones?](../../../docs/09-面试题/2.RAG和Agent系统/6.复杂pdf分块.md) |
+| 07 | [Design a hybrid retrieval stack: BM25, vector search, and a reranker. What problem does each stage fix or solve?](../../../docs/09-面试题/2.RAG和Agent系统/7.设计混合检索.md) |
+| 08 | [A customer's RAG pilot answers only 60% of questions correctly. Debug the root cause](../../../docs/09-面试题/2.RAG和Agent系统/8.诊断准确率只有60的rag.md) |
+| 09 | [The customer's internal industry jargon is breaking retrieval. Fine-tune the embedding model, add a reranker, or rewrite queries?](../../../docs/09-面试题/2.RAG和Agent系统/9.行业术语导致检索失败.md) |
+| 10 | [Design a customer-service agent with order-status lookup and returns tools: how do you keep it safe and useful?](../../../docs/09-面试题/2.RAG和Agent系统/10.设计订单查询和退货工具代理设计.md) |
+| 11 | [A brand wants an agent that never gives financial advice, keeps the brand voice, and never mentions competitors. Design the guardrails.](../../../docs/09-面试题/2.RAG和Agent系统/11.设计防护护栏.md) |
+| 13 | [Your agent workflow takes 30 seconds. Design a streaming user experience, including handling for failures partway through.](../../../docs/09-面试题/2.RAG和Agent系统/13.流式交互设计.md) |
+| 14 | [Build a healthcare document QA system: a wrong answer is worse than no answer. How do you make the system reliably say “I don't know”?](../../../docs/09-面试题/2.RAG和Agent系统/14.构建医疗领域问答系统.md) |
+| 15 | [(body to be written)](../../../docs/09-面试题/2.RAG和Agent系统/15.设计关联引用系统.md) |
+| 16 | [(body to be written)](../../../docs/09-面试题/2.RAG和Agent系统/16.设计文本转sql系统.md) |
+| 17 | [(body to be written)](../../../docs/09-面试题/2.RAG和Agent系统/17.MCP暴露给模型.md) |
+| 18 | [(body to be written)](../../../docs/09-面试题/2.RAG和Agent系统/18.批处理流水线处理1000条记录.md) |
+| 19 | [Ingest 40 enterprise data sources (SharePoint, Confluence, Jira, Drive), with incremental sync and deletion handling](../../../docs/09-面试题/2.RAG和Agent系统/19.摄取多个数据源支持批量增删.md) |
+| 20 | [(body to be written)](../../../docs/09-面试题/2.RAG和Agent系统/20.设计评估框架.md) |
+| 21 | [Design RAG for ten million documents with per-user access control: a user must never see data they are not authorized to access](../../../docs/09-面试题/2.RAG和Agent系统/21.千万级带用户权限rag.md) |
+
+## 4. Production system design
+
+| # | Question |
+|---|------|
+| 01 | [Design a ranking model for a personalized feed (Instagram style)](../../../docs/09-面试题/4.生产系统设计/1.为个性化信息流设计排序模型.md) |
+| 02 | [Design a music recommendation system (Spotify style)](../../../docs/09-面试题/4.生产系统设计/2.设计音乐推荐流.md) |
+| 03 | [Design an evaluation framework for an ads ranking system](../../../docs/09-面试题/4.生产系统设计/3.为广告排序系统设计评估框架.md) |
+| 04 | [Predict watch time for a video library (Netflix style) — how would you build this system?](../../../docs/09-面试题/4.生产系统设计/4.视频库预测观看时长.md) |
+| 05 | [Design a system that detects bot accounts and fake accounts in real time](../../../docs/09-面试题/4.生产系统设计/5.实时检测和虚假账号.md) |
+| 06 | [Design a system for predicting ad CTR and CVR](../../../docs/09-面试题/4.生产系统设计/6.CTR与CVR预估系统设计.md) |
+| 07 | [Design an ETA prediction system for a maps / navigation app](../../../docs/09-面试题/4.生产系统设计/7.为导航设计ETA.md) |
+| 08 | [Design a large-scale landmark / image recognition system](../../../docs/09-面试题/4.生产系统设计/8.图像识别系统设计.md) |
+| 09 | [Build a payment fraud detection model](../../../docs/09-面试题/4.生产系统设计/9.搭建支付欺诈模型.md) |
+| 10 | [Design a recommendation engine for an online course (or e-commerce) catalog](../../../docs/09-面试题/4.生产系统设计/10.为在线课程设计搜索引擎.md) |
+| 11 | [Design a ranking system for a short-video “For You” feed](../../../docs/09-面试题/4.生产系统设计/11.为短视频信息流设计排序系统.md) |
+| 12 | [Design learning-to-rank (LTR) for marketplace / commerce search](../../../docs/09-面试题/4.生产系统设计/12.为商品交易市场搜索设计排序学习.md) |
+
+## 6. ML infrastructure and serving
+
+| # | Question |
+|---|------|
+| 01 | [Explain how the CUDA execution model maps to the hardware: grids, thread blocks, warps, and streaming multiprocessors (SMs)](../../../docs/09-面试题/06-ML基础设施与Serving/1.cuda执行模型如何映射硬件.md) |
+| 02 | [Walk me through the GPU memory hierarchy: registers, shared memory, L2 cache, HBM. Where does each kind of data live, and why?](../../../docs/09-面试题/06-ML基础设施与Serving/2.梳理gpu的存储层次.md) |
+| 03 | [What is warp divergence? Why does it hurt performance?](../../../docs/09-面试题/06-ML基础设施与Serving/3.线程束分化.md) |
+| 04 | [Explain memory coalescing and shared-memory bank conflicts. If a CUDA kernel has both problems, how do you fix them?](../../../docs/09-面试题/06-ML基础设施与Serving/4.内存合并访问和共享内存体冲突.md) |
+| 05 | [What is occupancy? When choosing a block size, how do you trade it off against register and shared memory usage?](../../../docs/09-面试题/06-ML基础设施与Serving/5.占用率权衡寄存器和共享内存.md) |
+| 06 | [How do you tell whether a kernel is memory-bound or compute-bound?](../../../docs/09-面试题/06-ML基础设施与Serving/6.内存受限和计算受限.md) |
+| 07 | [Have you worked on machine learning GPU workloads?](../../../docs/09-面试题/06-ML基础设施与Serving/7.GPU-payload.md) |
+| 08 | [Compare data parallelism, tensor parallelism, and pipeline parallelism: when do you use each, and how do they combine into 3D parallelism?](../../../docs/09-面试题/06-ML基础设施与Serving/8.TP-DP-PP.md) |
+| 09 | [Explain how Ring All-Reduce works and derive its communication cost](../../../docs/09-面试题/06-ML基础设施与Serving/9.Ring-All-Reduce.md) |
+| 10 | [What exactly do ZeRO and FSDP shard? How much GPU memory does each stage save? Where does gradient checkpointing fit in?](../../../docs/09-面试题/06-ML基础设施与Serving/10.ZeRo和FSDP.md) |
+| 11 | [We need to train a 100-billion-parameter model that cannot fit in a single GPU's memory. Design the data and model parallelism plan.](../../../docs/09-面试题/06-ML基础设施与Serving/11.训练千亿参数模型方案.md) |
+| 12 | [Does pipeline parallelism run over a scale-out network across nodes, or only within a single node? Map tensor parallelism (TP), pipeline parallelism (PP), and data parallelism (DP) onto the cluster's network topology.](../../../docs/09-面试题/06-ML基础设施与Serving/12.流水线并行.md) |
+| 13 | [What does NCCL actually do? Why can GPU utilization read 100% when the job is communication-bound?](../../../docs/09-面试题/06-ML基础设施与Serving/13.NCCL.md) |
+| 14 | [For a GPU training cluster, how do you choose between InfiniBand and RoCE?](../../../docs/09-面试题/06-ML基础设施与Serving/14.gpu训练集群选择.md) |
+| 15 | [How do you handle expert load balancing in MoE models? What happens if 90% of tokens route to 10% of the experts?](../../../docs/09-面试题/06-ML基础设施与Serving/15.moe.md) |
+| 16 | [Your training code compiles and runs, but the loss stays flat. Walk me through your debugging process.](../../../docs/09-面试题/06-ML基础设施与Serving/16.调试流程.md) |
+| 17 | [How do you keep a multi-week training job running reliably through hardware failures and stragglers?](../../../docs/09-面试题/06-ML基础设施与Serving/17.保障持续数周的训练任务稳定运行.md) |
+| 18 | [What is your experience with ML infrastructure, including distributed GPU clusters?](../../../docs/09-面试题/06-ML基础设施与Serving/18.ML基础设施经验.md) |
+| 19 | [What is the KV cache? Why does it take up most of the GPU memory in inference serving? How do you estimate its size? Work it out for a 70B model.](../../../docs/09-面试题/06-ML基础设施与Serving/19.kvcache.md) |
+| 20 | [How does vLLM's PagedAttention work? What problem does it actually solve?](../../../docs/09-面试题/06-ML基础设施与Serving/20.pagedAttention.md) |
+
+## 8. AI security, privacy and governance
+
+| # | Question |
+|---|------|
+| 01 | [Explain direct and indirect prompt injection, and how each breaks LLM applications.](../../../docs/09-面试题/08-AI安全隐私与治理/1.直接提示注入和间接提示注入.md) |
+| 02 | [(body to be written)](../../../docs/09-面试题/08-AI安全隐私与治理/2.模型越狱和提示词注入.md) |
+| 03 | [(body to be written)](../../../docs/09-面试题/08-AI安全隐私与治理/3.系统提示词泄漏和预防.md) |
+| 04 | [Walk me through the OWASP Top 10 for LLMs. If you are deploying enterprise agents, which two risks would you prioritize?](../../../docs/09-面试题/08-AI安全隐私与治理/4.OWASP大模型风险.md) |
+| 05 | [(body to be written)](../../../docs/09-面试题/08-AI安全隐私与治理/5.过度自主权限.md) |
+| 06 | [What is data / model poisoning? How would you detect a backdoor planted through fine-tuning or embedding data?](../../../docs/09-面试题/08-AI安全隐私与治理/6.模型投毒.md) |
+| 07 | [(body to be written)](../../../docs/09-面试题/08-AI安全隐私与治理/7.MITRE_ATLAS.md) |
+| 08 | [(body to be written)](../../../docs/09-面试题/08-AI安全隐私与治理/8.防御提示词泄漏.md) |
+| 09 | [(body to be written)](../../../docs/09-面试题/08-AI安全隐私与治理/9.rag投毒攻击.md) |
+| 10 | [(body to be written)](../../../docs/09-面试题/08-AI安全隐私与治理/10.工具投毒和提示注入.md) |
+| 11 | [Walk me step by step through how you would red-team a client-facing generative AI chatbot.](../../../docs/09-面试题/08-AI安全隐私与治理/11.对chatbot做红队测试.md) |
+| 12 | [Design an ongoing AI red teaming program: team, harm taxonomy, cadence, and what to automate first with PyRIT](../../../docs/09-面试题/08-AI安全隐私与治理/12.持续化AI红队项目设计.md) |
+| 13 | [(body to be written)](../../../docs/09-面试题/08-AI安全隐私与治理/13.安全护栏设计.md) |
+| 14 | [Compare PII detection approaches: regex, entropy, named entity recognition, external APIs. Why can regex alone not catch person names?](../../../docs/09-面试题/08-AI安全隐私与治理/14.PII.md) |
+| 15 | [Should PII redaction live at the AI gateway layer or the application layer? Argue the trade-offs of the two.](../../../docs/09-面试题/08-AI安全隐私与治理/15.PII网管层应用层.md) |
+| 16 | [Design a PII redaction system for an LLM pipeline](../../../docs/09-面试题/08-AI安全隐私与治理/16.PII脱敏系统设计.md) |
+| 17 | [Prompts and outputs contain personal data. Under GDPR, what does every call to an external LLM API mean?](../../../docs/09-面试题/08-AI安全隐私与治理/17.提示词和输出包含个人数据.md) |
+| 18 | [A customer asks: “Will you train models on our data?” Give a precise answer, and explain zero data retention (ZDR)](../../../docs/09-面试题/08-AI安全隐私与治理/18.数据安全问题.md) |
+| 19 | [A customer says: “Our data cannot leave our environment.” Lay out the deployment options for me, and what each one actually achieves.](../../../docs/09-面试题/08-AI安全隐私与治理/19.数据私有化部署方案.md) |
+| 20 | [A hospital wants to build LLM features on top of patient records. What does HIPAA actually require of your design?](../../../docs/09-面试题/08-AI安全隐私与治理/20.医院搭建LLM.md) |
+
+## 10. Client-facing craft
+
+| # | Question |
+|---|------|
+| 01 | [Tell me about the most ambiguous project you have owned end to end. What did you do in the first week?](../../../docs/09-面试题/10.客户面手艺/1.第一周做了什么.md) |
+| 02 | [(body to be written)](../../../docs/09-面试题/10.客户面手艺/2.为啥选择FDE.md) |
+| 03 | [(body to be written)](../../../docs/09-面试题/10.客户面手艺/3.长期出差.md) |
+| 04 | [Tell me about a time you delivered in days what should have taken months. What trade-offs did you make, and how did you decide?](../../../docs/09-面试题/10.客户面手艺/4.几天交付.md) |
+| 05 | [How do you learn an unfamiliar domain quickly? How fast do you learn, and how do you verify you actually understand it?](../../../docs/09-面试题/10.客户面手艺/5.快速学习.md) |
+| 06 | [Describe the worst production incident you have hit on-site at a customer. What did you tell them, and when?](../../../docs/09-面试题/10.客户面手艺/6.最严重的事故.md) |
+| 07 | [(body to be written)](../../../docs/09-面试题/10.客户面手艺/7.对客户说不.md) |
+| 08 | [(body to be written)](../../../docs/09-面试题/10.客户面手艺/8.失败的项目.md) |
+| 09 | [(body to be written)](../../../docs/09-面试题/10.客户面手艺/9.token计算.md) |
+| 10 | [(body to be written)](../../../docs/09-面试题/10.客户面手艺/10.客户信任.md) |
+| 11 | [Role-play: I am a VP at a regional bank and I want a “chatbot” — you run the requirements discovery meeting.](../../../docs/09-面试题/10.客户面手艺/11.聊天机器人需求调研.md) |
+| 12 | [Explain RAG to our chief legal officer in two minutes. She is sharp, busy, and non-technical.](../../../docs/09-面试题/10.客户面手艺/12.解释rag.md) |
+| 13 | [Role-play: a CTO tells you, “We tried GPT last year — it hallucinated all over our data. AI is unusable.” Respond.](../../../docs/09-面试题/10.客户面手艺/13.解决幻觉.md) |
+| 14 | [(body to be written)](../../../docs/09-面试题/10.客户面手艺/14.校准式诚信.md) |
+| 15 | [An executive asks point blank: “Can it be 100% accurate?” You must answer without lying and without losing the deal.](../../../docs/09-面试题/10.客户面手艺/15.准确率.md) |
+| 16 | [Your customer says the pilot just needs to be "good enough". Define the success metrics with them on the spot.](../../../docs/09-面试题/10.客户面手艺/16.差不多就行.md) |
+| 17 | [A customer brings 30 AI use cases. Design a workshop to pick the first one to implement.](../../../docs/09-面试题/10.客户面手艺/17.三十个应用场景挑落地项目.md) |
+| 18 | [Here is a jargon-heavy engineer status update. Rewrite it as an email to the steering committee.](../../../docs/09-面试题/10.客户面手艺/18.专业术语进度同步.md) |
+| 19 | [Your product demo crashes halfway through, in front of the customer. What do you do on the spot?](../../../docs/09-面试题/10.客户面手艺/19.演示崩溃解释.md) |
+| 20 | [The customer insists on fine-tuning, but RAG is clearly the better fit, and they will not budge. As a trusted advisor or vendor, what do you do?](../../../docs/09-面试题/10.客户面手艺/20.rag和微调选择.md) |
+| 21 | [You are alone on-site. The customer asks for something out of scope, and your team is asleep in another time zone. You have to decide now.](../../../docs/09-面试题/10.客户面手艺/21.范围外需求.md) |
+## How to use this
+
+1. Answer each question aloud by number first, then compare against the "strong reference answers" sections in the file
+2. Diagrams and Mermaid flowcharts live in the corresponding sections; the site's Docsify already renders mermaid code blocks
+3. Use the follow-up tables and common misconceptions for a second, harder round; do not just memorize definitions
+4. Skip questions marked "(body to be written)", or drill your spoken structure with the corresponding concept course
+
+## References and sources
+
+The question bodies are edited notes compiled for this knowledge base; this directory page is original navigation.
