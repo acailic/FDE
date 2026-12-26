@@ -26,7 +26,7 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/09-面试题/4.生产系统设计` | 12 | 12 |
 | `docs/09-面试题/README.md` | 1 | 1 |
 | `docs/10-概念课程/01-LLM与GenAI基础` | 33 | 33 |
-| `docs/10-概念课程/02-检索与Agent` | 33 | 21 |
+| `docs/10-概念课程/02-检索与Agent` | 33 | 33 |
 | `docs/10-概念课程/03-评测与ML基础` | 25 | 6 |
 | `docs/10-概念课程/04-生产系统设计` | 21 | 0 |
 | `docs/10-概念课程/05-MLOps与生命周期` | 8 | 0 |
@@ -38,7 +38,7 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/10-概念课程/11-后端开发第一性原理` | 32 | 0 |
 | `docs/10-概念课程/README.md` | 1 | 0 |
 | `docs/templates` | 9 | 9 |
-| **Total** | **417** | **261** |
+| **Total** | **417** | **273** |
 
 ## File map
 
@@ -281,18 +281,18 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/10-概念课程/02-检索与Agent/10-Guardrails护栏.md` | [`en/docs/10-concept-courses/02-retrieval-and-agents/10-guardrails.md`](docs/10-concept-courses/02-retrieval-and-agents/10-guardrails.md) | 10 · Guardrails |
 | `docs/10-概念课程/02-检索与Agent/11-Agent记忆.md` | [`en/docs/10-concept-courses/02-retrieval-and-agents/11-agent-memory.md`](docs/10-concept-courses/02-retrieval-and-agents/11-agent-memory.md) | 11 · Agent memory |
 | `docs/10-概念课程/02-检索与Agent/12-TF-IDF与BM25.md` | [`en/docs/10-concept-courses/02-retrieval-and-agents/12-tf-idf-and-bm25.md`](docs/10-concept-courses/02-retrieval-and-agents/12-tf-idf-and-bm25.md) | 12 · TF-IDF and BM25 |
-| `docs/10-概念课程/02-检索与Agent/13-FDE-Agent上下文窗口管理.md` | `en/docs/10-concept-courses/02-retrieval-and-agents/13-fde-agent-context-window-management.md` | not translated yet |
-| `docs/10-概念课程/02-检索与Agent/14-MCP模型上下文协议.md` | `en/docs/10-concept-courses/02-retrieval-and-agents/14-mcp-model-context-protocol.md` | not translated yet |
-| `docs/10-概念课程/02-检索与Agent/15-Agent-vs-工作流-vs-单次调用.md` | `en/docs/10-concept-courses/02-retrieval-and-agents/15-agent-vs-workflow-vs-single-call.md` | not translated yet |
-| `docs/10-概念课程/02-检索与Agent/16-ReAct循环.md` | `en/docs/10-concept-courses/02-retrieval-and-agents/16-react-loop.md` | not translated yet |
-| `docs/10-概念课程/02-检索与Agent/17-Agent轨迹评测.md` | `en/docs/10-concept-courses/02-retrieval-and-agents/17-agent-trajectory-eval.md` | not translated yet |
-| `docs/10-概念课程/02-检索与Agent/18-权限感知RAG.md` | `en/docs/10-concept-courses/02-retrieval-and-agents/18-permission-aware-rag.md` | not translated yet |
-| `docs/10-概念课程/02-检索与Agent/19-上下文失效模式.md` | `en/docs/10-concept-courses/02-retrieval-and-agents/19-context-failure-modes.md` | not translated yet |
-| `docs/10-概念课程/02-检索与Agent/20-有界自主与人在回路.md` | `en/docs/10-concept-courses/02-retrieval-and-agents/20-bounded-autonomy-and-hitl.md` | not translated yet |
-| `docs/10-概念课程/02-检索与Agent/21-GraphRAG与Contextual-Retrieval.md` | `en/docs/10-concept-courses/02-retrieval-and-agents/21-graphrag-and-contextual-retrieval.md` | not translated yet |
-| `docs/10-概念课程/02-检索与Agent/22-查询改写扩展与HyDE.md` | `en/docs/10-concept-courses/02-retrieval-and-agents/22-query-rewriting-expansion-and-hyde.md` | not translated yet |
-| `docs/10-概念课程/02-检索与Agent/23-Agent框架与失败模式.md` | `en/docs/10-concept-courses/02-retrieval-and-agents/23-agent-frameworks-and-failure-modes.md` | not translated yet |
-| `docs/10-概念课程/02-检索与Agent/24-Embedding版本与漂移.md` | `en/docs/10-concept-courses/02-retrieval-and-agents/24-embedding-versions-and-drift.md` | not translated yet |
+| `docs/10-概念课程/02-检索与Agent/13-FDE-Agent上下文窗口管理.md` | [`en/docs/10-concept-courses/02-retrieval-and-agents/13-fde-agent-context-window-management.md`](docs/10-concept-courses/02-retrieval-and-agents/13-fde-agent-context-window-management.md) | 13 · FDE / agent context window management |
+| `docs/10-概念课程/02-检索与Agent/14-MCP模型上下文协议.md` | [`en/docs/10-concept-courses/02-retrieval-and-agents/14-mcp-model-context-protocol.md`](docs/10-concept-courses/02-retrieval-and-agents/14-mcp-model-context-protocol.md) | 14 · The Model Context Protocol (MCP) |
+| `docs/10-概念课程/02-检索与Agent/15-Agent-vs-工作流-vs-单次调用.md` | [`en/docs/10-concept-courses/02-retrieval-and-agents/15-agent-vs-workflow-vs-single-call.md`](docs/10-concept-courses/02-retrieval-and-agents/15-agent-vs-workflow-vs-single-call.md) | 15 · Agent vs workflow vs single call |
+| `docs/10-概念课程/02-检索与Agent/16-ReAct循环.md` | [`en/docs/10-concept-courses/02-retrieval-and-agents/16-react-loop.md`](docs/10-concept-courses/02-retrieval-and-agents/16-react-loop.md) | 16 · The ReAct loop (Reason + Act) |
+| `docs/10-概念课程/02-检索与Agent/17-Agent轨迹评测.md` | [`en/docs/10-concept-courses/02-retrieval-and-agents/17-agent-trajectory-eval.md`](docs/10-concept-courses/02-retrieval-and-agents/17-agent-trajectory-eval.md) | 17 · Agent trajectory evaluation |
+| `docs/10-概念课程/02-检索与Agent/18-权限感知RAG.md` | [`en/docs/10-concept-courses/02-retrieval-and-agents/18-permission-aware-rag.md`](docs/10-concept-courses/02-retrieval-and-agents/18-permission-aware-rag.md) | 18 · Permission-aware RAG |
+| `docs/10-概念课程/02-检索与Agent/19-上下文失效模式.md` | [`en/docs/10-concept-courses/02-retrieval-and-agents/19-context-failure-modes.md`](docs/10-concept-courses/02-retrieval-and-agents/19-context-failure-modes.md) | 19 · Context failure modes |
+| `docs/10-概念课程/02-检索与Agent/20-有界自主与人在回路.md` | [`en/docs/10-concept-courses/02-retrieval-and-agents/20-bounded-autonomy-and-hitl.md`](docs/10-concept-courses/02-retrieval-and-agents/20-bounded-autonomy-and-hitl.md) | 20 · Bounded autonomy / HITL |
+| `docs/10-概念课程/02-检索与Agent/21-GraphRAG与Contextual-Retrieval.md` | [`en/docs/10-concept-courses/02-retrieval-and-agents/21-graphrag-and-contextual-retrieval.md`](docs/10-concept-courses/02-retrieval-and-agents/21-graphrag-and-contextual-retrieval.md) | 21 · GraphRAG and Contextual Retrieval |
+| `docs/10-概念课程/02-检索与Agent/22-查询改写扩展与HyDE.md` | [`en/docs/10-concept-courses/02-retrieval-and-agents/22-query-rewriting-expansion-and-hyde.md`](docs/10-concept-courses/02-retrieval-and-agents/22-query-rewriting-expansion-and-hyde.md) | 22 · Query rewriting, expansion, and HyDE |
+| `docs/10-概念课程/02-检索与Agent/23-Agent框架与失败模式.md` | [`en/docs/10-concept-courses/02-retrieval-and-agents/23-agent-frameworks-and-failure-modes.md`](docs/10-concept-courses/02-retrieval-and-agents/23-agent-frameworks-and-failure-modes.md) | 23 · Agent frameworks and failure modes |
+| `docs/10-概念课程/02-检索与Agent/24-Embedding版本与漂移.md` | [`en/docs/10-concept-courses/02-retrieval-and-agents/24-embedding-versions-and-drift.md`](docs/10-concept-courses/02-retrieval-and-agents/24-embedding-versions-and-drift.md) | 24 · Embedding versions and drift |
 | `docs/10-概念课程/02-检索与Agent/25-索引新鲜度与陈旧窗口.md` | [`en/docs/10-concept-courses/02-retrieval-and-agents/25-index-freshness-and-staleness-window.md`](docs/10-concept-courses/02-retrieval-and-agents/25-index-freshness-and-staleness-window.md) | 25 · Index freshness and the staleness window |
 | `docs/10-概念课程/02-检索与Agent/26-A2A智能体互操作.md` | [`en/docs/10-concept-courses/02-retrieval-and-agents/26-a2a-agent-interoperability.md`](docs/10-concept-courses/02-retrieval-and-agents/26-a2a-agent-interoperability.md) | 26 · A2A agent interoperability (Agent-to-Agent) |
 | `docs/10-概念课程/02-检索与Agent/27-ColBERT晚交互检索.md` | [`en/docs/10-concept-courses/02-retrieval-and-agents/27-colbert-late-interaction-retrieval.md`](docs/10-concept-courses/02-retrieval-and-agents/27-colbert-late-interaction-retrieval.md) | 27 · ColBERT and late-interaction retrieval (Late Interaction) |
