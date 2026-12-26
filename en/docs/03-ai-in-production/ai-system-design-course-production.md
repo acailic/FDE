@@ -353,10 +353,10 @@ A method needs real numbers to get its teeth into, so here are the list prices f
 
 | Model | Input (per million tokens) | Output (per million tokens) | Source (as of July 2026) |
 |------|------|------|------|
-| Claude Opus 4.8 | $5 | $25 | Anthropic pricing |
-| Claude Haiku 4.5 | $1 | $5 | Anthropic pricing |
-| gpt-5.5 | $5.00 | $30.00 | OpenAI pricing |
-| gpt-5.4-mini | $0.75 | $4.50 | OpenAI pricing |
+| Claude Opus 4.8 | \$5 | \$25 | Anthropic pricing |
+| Claude Haiku 4.5 | \$1 | \$5 | Anthropic pricing |
+| gpt-5.5 | \$5.00 | \$30.00 | OpenAI pricing |
+| gpt-5.4-mini | \$0.75 | \$4.50 | OpenAI pricing |
 
 The table says two things beyond the absolute numbers. In every row, output tokens cost a multiple of input tokens, which makes a verbose answer itself a cost lever. And each provider's small model sells at a small fraction of its flagship price, which is what turns routing from tidying into real money: every easy question routed down saves most of that request's cost.
 
