@@ -87,12 +87,12 @@
 **06 Industry cases**
 
 * [06 Industry cases](/en/docs/06-industry-cases/README.md)
-* [客服坐席助手 (pending)](/docs/06-行业案例/01-客服坐席助手.md)
-* [企业知识库问答 (pending)](/docs/06-行业案例/02-企业知识库问答.md)
-* [内部研发 Copilot (pending)](/docs/06-行业案例/03-内部研发Copilot.md)
-* [合同审核 HITL (pending)](/docs/06-行业案例/04-合同单据审核HITL.md)
-* [流程工单 Agent (pending)](/docs/06-行业案例/05-流程型工单Agent.md)
-* [限域分析助手 (pending)](/docs/06-行业案例/06-限域数据分析助手.md)
+* [Case: customer-service agent-seat assistant (not fully automate…](/en/docs/06-industry-cases/01-customer-service-agent-seat-assistant.md)
+* [Case: enterprise policies / knowledge base Q&A](/en/docs/06-industry-cases/02-enterprise-knowledge-base-q-and-a.md)
+* [Case: internal development Copilot](/en/docs/06-industry-cases/03-internal-development-copilot.md)
+* [Case: contract / document review (HITL)](/en/docs/06-industry-cases/04-contract-document-review-hitl.md)
+* [Case: process-driven agent (ticket handling)](/en/docs/06-industry-cases/05-process-ticket-agent.md)
+* [Case: scoped data analysis assistant (Text-to-SQL)](/en/docs/06-industry-cases/06-scoped-data-analysis-assistant.md)
 * [Morgan Stanley × OpenAI: internal knowledge access for financia…](/en/docs/06-industry-cases/07-morgan-stanley-openai.md)
 * [John Deere & Blue River: See & Spray — computer vision and prec…](/en/docs/06-industry-cases/08-john-deere-blue-river.md)
 * [Airbus × Palantir: operational data integration at industrial s…](/en/docs/06-industry-cases/09-airbus-palantir.md)

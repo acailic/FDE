@@ -16,7 +16,7 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/03-AI落地` | 11 | 11 |
 | `docs/04-面试通关` | 19 | 19 |
 | `docs/05-能力补强` | 10 | 10 |
-| `docs/06-行业案例` | 11 | 5 |
+| `docs/06-行业案例` | 11 | 11 |
 | `docs/08-工具箱与清单` | 6 | 6 |
 | `docs/09-面试题/06-ML基础设施与Serving` | 20 | 0 |
 | `docs/09-面试题/08-AI安全隐私与治理` | 20 | 0 |
@@ -38,7 +38,7 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/10-概念课程/11-后端开发第一性原理` | 32 | 0 |
 | `docs/10-概念课程/README.md` | 1 | 0 |
 | `docs/templates` | 9 | 4 |
-| **Total** | **417** | **79** |
+| **Total** | **417** | **85** |
 
 ## File map
 
@@ -105,12 +105,12 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/05-能力补强/气隙与战术边缘部署.md` | [`en/docs/05-skill-building/air-gap-and-tactical-edge-deployment.md`](docs/05-skill-building/air-gap-and-tactical-edge-deployment.md) | Air-gapped and tactical edge deployment |
 | `docs/05-能力补强/解决方案产品化.md` | [`en/docs/05-skill-building/solution-productization.md`](docs/05-skill-building/solution-productization.md) | Solution productization (Packaging) |
 | `docs/05-能力补强/零基础编程补课地图.md` | [`en/docs/05-skill-building/beginner-programming-catch-up-map.md`](docs/05-skill-building/beginner-programming-catch-up-map.md) | Programming catch-up map for total beginners |
-| `docs/06-行业案例/01-客服坐席助手.md` | `en/docs/06-industry-cases/01-customer-service-agent-seat-assistant.md` | not translated yet |
-| `docs/06-行业案例/02-企业知识库问答.md` | `en/docs/06-industry-cases/02-enterprise-knowledge-base-q-and-a.md` | not translated yet |
-| `docs/06-行业案例/03-内部研发Copilot.md` | `en/docs/06-industry-cases/03-internal-development-copilot.md` | not translated yet |
-| `docs/06-行业案例/04-合同单据审核HITL.md` | `en/docs/06-industry-cases/04-contract-document-review-hitl.md` | not translated yet |
-| `docs/06-行业案例/05-流程型工单Agent.md` | `en/docs/06-industry-cases/05-process-ticket-agent.md` | not translated yet |
-| `docs/06-行业案例/06-限域数据分析助手.md` | `en/docs/06-industry-cases/06-scoped-data-analysis-assistant.md` | not translated yet |
+| `docs/06-行业案例/01-客服坐席助手.md` | [`en/docs/06-industry-cases/01-customer-service-agent-seat-assistant.md`](docs/06-industry-cases/01-customer-service-agent-seat-assistant.md) | Case: customer-service agent-seat assistant (not fully automated) |
+| `docs/06-行业案例/02-企业知识库问答.md` | [`en/docs/06-industry-cases/02-enterprise-knowledge-base-q-and-a.md`](docs/06-industry-cases/02-enterprise-knowledge-base-q-and-a.md) | Case: enterprise policies / knowledge base Q&A |
+| `docs/06-行业案例/03-内部研发Copilot.md` | [`en/docs/06-industry-cases/03-internal-development-copilot.md`](docs/06-industry-cases/03-internal-development-copilot.md) | Case: internal development Copilot |
+| `docs/06-行业案例/04-合同单据审核HITL.md` | [`en/docs/06-industry-cases/04-contract-document-review-hitl.md`](docs/06-industry-cases/04-contract-document-review-hitl.md) | Case: contract / document review (HITL) |
+| `docs/06-行业案例/05-流程型工单Agent.md` | [`en/docs/06-industry-cases/05-process-ticket-agent.md`](docs/06-industry-cases/05-process-ticket-agent.md) | Case: process-driven agent (ticket handling) |
+| `docs/06-行业案例/06-限域数据分析助手.md` | [`en/docs/06-industry-cases/06-scoped-data-analysis-assistant.md`](docs/06-industry-cases/06-scoped-data-analysis-assistant.md) | Case: scoped data analysis assistant (Text-to-SQL) |
 | `docs/06-行业案例/07-Morgan-Stanley-OpenAI.md` | [`en/docs/06-industry-cases/07-morgan-stanley-openai.md`](docs/06-industry-cases/07-morgan-stanley-openai.md) | Morgan Stanley × OpenAI: internal knowledge access for financial advisors |
 | `docs/06-行业案例/08-John-Deere-Blue-River.md` | [`en/docs/06-industry-cases/08-john-deere-blue-river.md`](docs/06-industry-cases/08-john-deere-blue-river.md) | John Deere & Blue River: See & Spray — computer vision and precision agriculture in the f… |
 | `docs/06-行业案例/09-Airbus-Palantir.md` | [`en/docs/06-industry-cases/09-airbus-palantir.md`](docs/06-industry-cases/09-airbus-palantir.md) | Airbus × Palantir: operational data integration at industrial scale |
