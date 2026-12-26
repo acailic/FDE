@@ -18,8 +18,8 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/05-能力补强` | 10 | 10 |
 | `docs/06-行业案例` | 11 | 11 |
 | `docs/08-工具箱与清单` | 6 | 6 |
-| `docs/09-面试题/06-ML基础设施与Serving` | 20 | 14 |
-| `docs/09-面试题/08-AI安全隐私与治理` | 20 | 0 |
+| `docs/09-面试题/06-ML基础设施与Serving` | 20 | 20 |
+| `docs/09-面试题/08-AI安全隐私与治理` | 20 | 6 |
 | `docs/09-面试题/1.LLM和AI基础` | 20 | 6 |
 | `docs/09-面试题/10.客户面手艺` | 21 | 0 |
 | `docs/09-面试题/2.RAG和Agent系统` | 20 | 0 |
@@ -38,7 +38,7 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/10-概念课程/11-后端开发第一性原理` | 32 | 0 |
 | `docs/10-概念课程/README.md` | 1 | 0 |
 | `docs/templates` | 9 | 9 |
-| **Total** | **417** | **109** |
+| **Total** | **417** | **121** |
 
 ## File map
 
@@ -128,12 +128,12 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/09-面试题/06-ML基础设施与Serving/12.流水线并行.md` | [`en/docs/09-interview-questions/6-ml-infrastructure-and-serving/12-pipeline-parallelism.md`](docs/09-interview-questions/6-ml-infrastructure-and-serving/12-pipeline-parallelism.md) | 12 Pipeline parallelism: does it run over the cross-node scale-out network, or only insid… |
 | `docs/09-面试题/06-ML基础设施与Serving/13.NCCL.md` | [`en/docs/09-interview-questions/6-ml-infrastructure-and-serving/13-nccl.md`](docs/09-interview-questions/6-ml-infrastructure-and-serving/13-nccl.md) | What does NCCL actually do? And why does GPU utilization still read 100% when a job is co… |
 | `docs/09-面试题/06-ML基础设施与Serving/14.gpu训练集群选择.md` | [`en/docs/09-interview-questions/6-ml-infrastructure-and-serving/14-choosing-gpu-training-clusters.md`](docs/09-interview-questions/6-ml-infrastructure-and-serving/14-choosing-gpu-training-clusters.md) | 14 For a GPU training cluster, how do you choose between InfiniBand and RoCE? |
-| `docs/09-面试题/06-ML基础设施与Serving/15.moe.md` | `en/docs/09-interview-questions/6-ml-infrastructure-and-serving/15-moe.md` | not translated yet |
-| `docs/09-面试题/06-ML基础设施与Serving/16.调试流程.md` | `en/docs/09-interview-questions/6-ml-infrastructure-and-serving/16-debugging-workflow.md` | not translated yet |
-| `docs/09-面试题/06-ML基础设施与Serving/17.保障持续数周的训练任务稳定运行.md` | `en/docs/09-interview-questions/6-ml-infrastructure-and-serving/17-keeping-multi-week-training-stable.md` | not translated yet |
-| `docs/09-面试题/06-ML基础设施与Serving/18.ML基础设施经验.md` | `en/docs/09-interview-questions/6-ml-infrastructure-and-serving/18-ml-infrastructure-experience.md` | not translated yet |
-| `docs/09-面试题/06-ML基础设施与Serving/19.kvcache.md` | `en/docs/09-interview-questions/6-ml-infrastructure-and-serving/19-kv-cache.md` | not translated yet |
-| `docs/09-面试题/06-ML基础设施与Serving/2.梳理gpu的存储层次.md` | `en/docs/09-interview-questions/6-ml-infrastructure-and-serving/2-gpu-memory-hierarchy.md` | not translated yet |
+| `docs/09-面试题/06-ML基础设施与Serving/15.moe.md` | [`en/docs/09-interview-questions/6-ml-infrastructure-and-serving/15-moe.md`](docs/09-interview-questions/6-ml-infrastructure-and-serving/15-moe.md) | How do you handle expert load balancing in MoE models? What happens if 90% of tokens get… |
+| `docs/09-面试题/06-ML基础设施与Serving/16.调试流程.md` | [`en/docs/09-interview-questions/6-ml-infrastructure-and-serving/16-debugging-workflow.md`](docs/09-interview-questions/6-ml-infrastructure-and-serving/16-debugging-workflow.md) | Your training code compiles and runs, but the loss stays flat. Walk me through your debug… |
+| `docs/09-面试题/06-ML基础设施与Serving/17.保障持续数周的训练任务稳定运行.md` | [`en/docs/09-interview-questions/6-ml-infrastructure-and-serving/17-keeping-multi-week-training-stable.md`](docs/09-interview-questions/6-ml-infrastructure-and-serving/17-keeping-multi-week-training-stable.md) | How do you keep a multi-week training job running stably through hardware failures and st… |
+| `docs/09-面试题/06-ML基础设施与Serving/18.ML基础设施经验.md` | [`en/docs/09-interview-questions/6-ml-infrastructure-and-serving/18-ml-infrastructure-experience.md`](docs/09-interview-questions/6-ml-infrastructure-and-serving/18-ml-infrastructure-experience.md) | 18 What experience do you have with machine learning infrastructure (including distribute… |
+| `docs/09-面试题/06-ML基础设施与Serving/19.kvcache.md` | [`en/docs/09-interview-questions/6-ml-infrastructure-and-serving/19-kv-cache.md`](docs/09-interview-questions/6-ml-infrastructure-and-serving/19-kv-cache.md) | What is the KV cache? Why does it eat most of the GPU memory in inference serving? How do… |
+| `docs/09-面试题/06-ML基础设施与Serving/2.梳理gpu的存储层次.md` | [`en/docs/09-interview-questions/6-ml-infrastructure-and-serving/2-gpu-memory-hierarchy.md`](docs/09-interview-questions/6-ml-infrastructure-and-serving/2-gpu-memory-hierarchy.md) | Walk me through the GPU memory hierarchy: registers, shared memory, L2 cache, HBM. Where… |
 | `docs/09-面试题/06-ML基础设施与Serving/20.pagedAttention.md` | [`en/docs/09-interview-questions/6-ml-infrastructure-and-serving/20-paged-attention.md`](docs/09-interview-questions/6-ml-infrastructure-and-serving/20-paged-attention.md) | How does PagedAttention in vLLM work, and what problem does it actually solve? |
 | `docs/09-面试题/06-ML基础设施与Serving/3.线程束分化.md` | [`en/docs/09-interview-questions/6-ml-infrastructure-and-serving/3-warp-divergence.md`](docs/09-interview-questions/6-ml-infrastructure-and-serving/3-warp-divergence.md) | What is warp divergence, and why does it hurt performance? |
 | `docs/09-面试题/06-ML基础设施与Serving/4.内存合并访问和共享内存体冲突.md` | [`en/docs/09-interview-questions/6-ml-infrastructure-and-serving/4-coalesced-access-and-bank-conflicts.md`](docs/09-interview-questions/6-ml-infrastructure-and-serving/4-coalesced-access-and-bank-conflicts.md) | Explain memory coalescing and shared-memory bank conflicts. If a CUDA kernel has both pro… |
@@ -148,12 +148,12 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/09-面试题/08-AI安全隐私与治理/12.持续化AI红队项目设计.md` | `en/docs/09-interview-questions/8-ai-security-privacy-and-governance/12-continuous-ai-red-team-program.md` | not translated yet |
 | `docs/09-面试题/08-AI安全隐私与治理/13.安全护栏设计.md` | `en/docs/09-interview-questions/8-ai-security-privacy-and-governance/13-safety-guardrails-design.md` | not translated yet |
 | `docs/09-面试题/08-AI安全隐私与治理/14.PII.md` | `en/docs/09-interview-questions/8-ai-security-privacy-and-governance/14-pii.md` | not translated yet |
-| `docs/09-面试题/08-AI安全隐私与治理/15.PII网管层应用层.md` | `en/docs/09-interview-questions/8-ai-security-privacy-and-governance/15-pii-gateway-and-application-layers.md` | not translated yet |
-| `docs/09-面试题/08-AI安全隐私与治理/16.PII脱敏系统设计.md` | `en/docs/09-interview-questions/8-ai-security-privacy-and-governance/16-pii-redaction-system-design.md` | not translated yet |
-| `docs/09-面试题/08-AI安全隐私与治理/17.提示词和输出包含个人数据.md` | `en/docs/09-interview-questions/8-ai-security-privacy-and-governance/17-personal-data-in-prompts-and-outputs.md` | not translated yet |
-| `docs/09-面试题/08-AI安全隐私与治理/18.数据安全问题.md` | `en/docs/09-interview-questions/8-ai-security-privacy-and-governance/18-data-security-issues.md` | not translated yet |
-| `docs/09-面试题/08-AI安全隐私与治理/19.数据私有化部署方案.md` | `en/docs/09-interview-questions/8-ai-security-privacy-and-governance/19-private-data-deployment-plan.md` | not translated yet |
-| `docs/09-面试题/08-AI安全隐私与治理/2.模型越狱和提示词注入.md` | `en/docs/09-interview-questions/8-ai-security-privacy-and-governance/2-jailbreaks-and-prompt-injection.md` | not translated yet |
+| `docs/09-面试题/08-AI安全隐私与治理/15.PII网管层应用层.md` | [`en/docs/09-interview-questions/8-ai-security-privacy-and-governance/15-pii-gateway-and-application-layers.md`](docs/09-interview-questions/8-ai-security-privacy-and-governance/15-pii-gateway-and-application-layers.md) | Should personally identifiable information (PII) redaction happen at the AI gateway layer… |
+| `docs/09-面试题/08-AI安全隐私与治理/16.PII脱敏系统设计.md` | [`en/docs/09-interview-questions/8-ai-security-privacy-and-governance/16-pii-redaction-system-design.md`](docs/09-interview-questions/8-ai-security-privacy-and-governance/16-pii-redaction-system-design.md) | Design a PII redaction system for an LLM pipeline |
+| `docs/09-面试题/08-AI安全隐私与治理/17.提示词和输出包含个人数据.md` | [`en/docs/09-interview-questions/8-ai-security-privacy-and-governance/17-personal-data-in-prompts-and-outputs.md`](docs/09-interview-questions/8-ai-security-privacy-and-governance/17-personal-data-in-prompts-and-outputs.md) | Your prompts and outputs contain personal data. Under the GDPR, what does every call to a… |
+| `docs/09-面试题/08-AI安全隐私与治理/18.数据安全问题.md` | [`en/docs/09-interview-questions/8-ai-security-privacy-and-governance/18-data-security-issues.md`](docs/09-interview-questions/8-ai-security-privacy-and-governance/18-data-security-issues.md) | The customer asks: “Will you train your models on our data?” |
+| `docs/09-面试题/08-AI安全隐私与治理/19.数据私有化部署方案.md` | [`en/docs/09-interview-questions/8-ai-security-privacy-and-governance/19-private-data-deployment-plan.md`](docs/09-interview-questions/8-ai-security-privacy-and-governance/19-private-data-deployment-plan.md) | Complete translation of the original (nothing omitted, nothing left out) |
+| `docs/09-面试题/08-AI安全隐私与治理/2.模型越狱和提示词注入.md` | [`en/docs/09-interview-questions/8-ai-security-privacy-and-governance/2-jailbreaks-and-prompt-injection.md`](docs/09-interview-questions/8-ai-security-privacy-and-governance/2-jailbreaks-and-prompt-injection.md) | — |
 | `docs/09-面试题/08-AI安全隐私与治理/20.医院搭建LLM.md` | `en/docs/09-interview-questions/8-ai-security-privacy-and-governance/20-building-llm-in-a-hospital.md` | not translated yet |
 | `docs/09-面试题/08-AI安全隐私与治理/3.系统提示词泄漏和预防.md` | `en/docs/09-interview-questions/8-ai-security-privacy-and-governance/3-system-prompt-leaks-and-prevention.md` | not translated yet |
 | `docs/09-面试题/08-AI安全隐私与治理/4.OWASP大模型风险.md` | `en/docs/09-interview-questions/8-ai-security-privacy-and-governance/4-owasp-llm-risks.md` | not translated yet |
