@@ -14,10 +14,10 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/01-角色认知` | 7 | 7 |
 | `docs/02-交付方法论` | 7 | 7 |
 | `docs/03-AI落地` | 11 | 11 |
-| `docs/04-面试通关` | 19 | 13 |
+| `docs/04-面试通关` | 19 | 19 |
 | `docs/05-能力补强` | 10 | 0 |
 | `docs/06-行业案例` | 11 | 0 |
-| `docs/08-工具箱与清单` | 6 | 0 |
+| `docs/08-工具箱与清单` | 6 | 6 |
 | `docs/09-面试题/06-ML基础设施与Serving` | 20 | 0 |
 | `docs/09-面试题/08-AI安全隐私与治理` | 20 | 0 |
 | `docs/09-面试题/1.LLM和AI基础` | 20 | 1 |
@@ -38,7 +38,7 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/10-概念课程/11-后端开发第一性原理` | 32 | 0 |
 | `docs/10-概念课程/README.md` | 1 | 0 |
 | `docs/templates` | 9 | 1 |
-| **Total** | **417** | **48** |
+| **Total** | **417** | **60** |
 
 ## File map
 
@@ -82,12 +82,12 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/04-面试通关/Anthropic-FDE面试指南.md` | [`en/docs/04-interviews/anthropic-fde-interview-guide.md`](docs/04-interviews/anthropic-fde-interview-guide.md) | Anthropic FDE interview guide |
 | `docs/04-面试通关/CASE框架与Delta案例.md` | [`en/docs/04-interviews/case-framework-and-delta-case-study.md`](docs/04-interviews/case-framework-and-delta-case-study.md) | The C.A.S.E. framework and the Delta case collection |
 | `docs/04-面试通关/Decomposition拆解面.md` | [`en/docs/04-interviews/decomposition-interview.md`](docs/04-interviews/decomposition-interview.md) | The Decomposition interview |
-| `docs/04-面试通关/Google-FDE面试指南.md` | `en/docs/04-interviews/google-fde-interview-guide.md` | not translated yet |
-| `docs/04-面试通关/OpenAI-FDE面试指南.md` | `en/docs/04-interviews/openai-fde-interview-guide.md` | not translated yet |
-| `docs/04-面试通关/Palantir-FDSE面试指南.md` | `en/docs/04-interviews/palantir-fdse-interview-guide.md` | not translated yet |
-| `docs/04-面试通关/Take-home与演示.md` | `en/docs/04-interviews/take-home-and-demo.md` | not translated yet |
-| `docs/04-面试通关/代码库Learning操练.md` | `en/docs/04-interviews/codebase-learning-drill.md` | not translated yet |
-| `docs/04-面试通关/价值观与招聘经理操练.md` | `en/docs/04-interviews/values-and-hiring-manager-drills.md` | not translated yet |
+| `docs/04-面试通关/Google-FDE面试指南.md` | [`en/docs/04-interviews/google-fde-interview-guide.md`](docs/04-interviews/google-fde-interview-guide.md) | Google FDE interview guide |
+| `docs/04-面试通关/OpenAI-FDE面试指南.md` | [`en/docs/04-interviews/openai-fde-interview-guide.md`](docs/04-interviews/openai-fde-interview-guide.md) | OpenAI FDE interview guide |
+| `docs/04-面试通关/Palantir-FDSE面试指南.md` | [`en/docs/04-interviews/palantir-fdse-interview-guide.md`](docs/04-interviews/palantir-fdse-interview-guide.md) | Palantir FDSE interview guide |
+| `docs/04-面试通关/Take-home与演示.md` | [`en/docs/04-interviews/take-home-and-demo.md`](docs/04-interviews/take-home-and-demo.md) | Take-home and demo |
+| `docs/04-面试通关/代码库Learning操练.md` | [`en/docs/04-interviews/codebase-learning-drill.md`](docs/04-interviews/codebase-learning-drill.md) | Codebase / Learning Drills |
+| `docs/04-面试通关/价值观与招聘经理操练.md` | [`en/docs/04-interviews/values-and-hiring-manager-drills.md`](docs/04-interviews/values-and-hiring-manager-drills.md) | Values & Hiring-Manager Drills |
 | `docs/04-面试通关/公司差异与薪酬.md` | [`en/docs/04-interviews/company-differences-and-compensation.md`](docs/04-interviews/company-differences-and-compensation.md) | Company differences and compensation |
 | `docs/04-面试通关/客户模拟操练.md` | [`en/docs/04-interviews/customer-simulation-drills.md`](docs/04-interviews/customer-simulation-drills.md) | Client-Simulation Drills |
 | `docs/04-面试通关/技术方案与LLM系统设计.md` | [`en/docs/04-interviews/tech-solution-and-llm-system-design.md`](docs/04-interviews/tech-solution-and-llm-system-design.md) | Technical solutions and LLM system design |
@@ -116,12 +116,12 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/06-行业案例/09-Airbus-Palantir.md` | `en/docs/06-industry-cases/09-airbus-palantir.md` | not translated yet |
 | `docs/06-行业案例/README.md` | `en/docs/06-industry-cases/README.md` | not translated yet |
 | `docs/06-行业案例/_案例模板.md` | `en/docs/06-industry-cases/_case-template.md` | not translated yet |
-| `docs/08-工具箱与清单/POC验收表.md` | `en/docs/08-toolbox-and-checklists/poc-acceptance-checklist.md` | not translated yet |
-| `docs/08-工具箱与清单/README.md` | `en/docs/08-toolbox-and-checklists/README.md` | not translated yet |
-| `docs/08-工具箱与清单/发现访谈提纲.md` | `en/docs/08-toolbox-and-checklists/discovery-interview-outline.md` | not translated yet |
-| `docs/08-工具箱与清单/周报模板.md` | `en/docs/08-toolbox-and-checklists/weekly-report-template.md` | not translated yet |
-| `docs/08-工具箱与清单/现场勘察与范围文档.md` | `en/docs/08-toolbox-and-checklists/site-survey-and-scope-document.md` | not translated yet |
-| `docs/08-工具箱与清单/生产Go-Live清单.md` | `en/docs/08-toolbox-and-checklists/production-go-live-checklist.md` | not translated yet |
+| `docs/08-工具箱与清单/POC验收表.md` | [`en/docs/08-toolbox-and-checklists/poc-acceptance-checklist.md`](docs/08-toolbox-and-checklists/poc-acceptance-checklist.md) | POC acceptance checklist |
+| `docs/08-工具箱与清单/README.md` | [`en/docs/08-toolbox-and-checklists/README.md`](docs/08-toolbox-and-checklists/README.md) | 08 Toolbox and checklists |
+| `docs/08-工具箱与清单/发现访谈提纲.md` | [`en/docs/08-toolbox-and-checklists/discovery-interview-outline.md`](docs/08-toolbox-and-checklists/discovery-interview-outline.md) | Discovery interview outline |
+| `docs/08-工具箱与清单/周报模板.md` | [`en/docs/08-toolbox-and-checklists/weekly-report-template.md`](docs/08-toolbox-and-checklists/weekly-report-template.md) | Weekly report template |
+| `docs/08-工具箱与清单/现场勘察与范围文档.md` | [`en/docs/08-toolbox-and-checklists/site-survey-and-scope-document.md`](docs/08-toolbox-and-checklists/site-survey-and-scope-document.md) | Site survey and scope documents |
+| `docs/08-工具箱与清单/生产Go-Live清单.md` | [`en/docs/08-toolbox-and-checklists/production-go-live-checklist.md`](docs/08-toolbox-and-checklists/production-go-live-checklist.md) | Production go-live checklist |
 | `docs/09-面试题/06-ML基础设施与Serving/1.cuda执行模型如何映射硬件.md` | `en/docs/09-interview-questions/6-ml-infrastructure-and-serving/1-cuda-execution-model-hardware-mapping.md` | not translated yet |
 | `docs/09-面试题/06-ML基础设施与Serving/10.ZeRo和FSDP.md` | `en/docs/09-interview-questions/6-ml-infrastructure-and-serving/10-zero-and-fsdp.md` | not translated yet |
 | `docs/09-面试题/06-ML基础设施与Serving/11.训练千亿参数模型方案.md` | `en/docs/09-interview-questions/6-ml-infrastructure-and-serving/11-training-100b-parameter-models.md` | not translated yet |

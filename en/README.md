@@ -43,7 +43,7 @@ Week 3  AI systems in production    →  RAG / agents / evals / permissions / pr
 Week 4  Interviews and field drills →  system design / decomposition / customer simulation / templates
 ```
 
-For the advanced stage, keep going with [industry cases](../docs/06-行业案例/README.md), [close readings of English sources](../docs/07-外文精读/README.md), [skill reinforcement](../docs/05-能力补强/README.md), and [course recording notes](../docs/11-从AIFDE到AgenticAI架构师/README.md).
+For the advanced stage, keep going with [industry cases](../docs/06-行业案例/README.md), [close readings of English sources](../docs/07-外文精读/README.md), [skill reinforcement](./docs/05-skill-building/README.md), and [course recording notes](../docs/11-从AIFDE到AgenticAI架构师/README.md).
 
 ## Content map
 
@@ -57,7 +57,7 @@ For the advanced stage, keep going with [industry cases](../docs/06-行业案例
 
 ### Technology and engineering
 
-- [Skill reinforcement](../docs/05-能力补强/README.md): data engineering, cloud architecture, networking, permissions, and solution productization
+- [Skill reinforcement](./docs/05-skill-building/README.md): data engineering, cloud architecture, networking, permissions, and solution productization
 - [Industry cases](../docs/06-行业案例/README.md): customer support, knowledge bases, developer copilots, contract review, and process agents
 - [Close readings of English sources](../docs/07-外文精读/README.md): FDE, Applied AI, LLM security, and industry practice
 - [Toolbox and templates](./docs/08-toolbox-and-checklists/README.md): turning methodology into executable checklists

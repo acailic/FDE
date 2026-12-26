@@ -53,22 +53,22 @@
 
 * [Interview overview and company comparison](/en/docs/04-interviews/interview-overview-and-company-comparison.md)
 * [Company differences and compensation](/en/docs/04-interviews/company-differences-and-compensation.md)
-* [Palantir FDSE 面试指南 (pending)](/docs/04-面试通关/Palantir-FDSE面试指南.md)
-* [OpenAI FDE 面试指南 (pending)](/docs/04-面试通关/OpenAI-FDE面试指南.md)
+* [Palantir FDSE interview guide](/en/docs/04-interviews/palantir-fdse-interview-guide.md)
+* [OpenAI FDE interview guide](/en/docs/04-interviews/openai-fde-interview-guide.md)
 * [Anthropic FDE interview guide](/en/docs/04-interviews/anthropic-fde-interview-guide.md)
-* [Google FDE 面试指南 (pending)](/docs/04-面试通关/Google-FDE面试指南.md)
+* [Google FDE interview guide](/en/docs/04-interviews/google-fde-interview-guide.md)
 * [AI startup interview guide](/en/docs/04-interviews/ai-startup-interview-guide.md)
 * [Interview practice drill system](/en/docs/04-interviews/interview-practice-drill-system.md)
 * [Client-Simulation Drills](/en/docs/04-interviews/customer-simulation-drills.md)
-* [代码库 / Learning 操练 (pending)](/docs/04-面试通关/代码库Learning操练.md)
+* [Codebase / Learning Drills](/en/docs/04-interviews/codebase-learning-drill.md)
 * [AI System Design Cases](/en/docs/04-interviews/ai-system-design-case-drills.md)
-* [价值观与招聘经理操练 (pending)](/docs/04-面试通关/价值观与招聘经理操练.md)
+* [Values & Hiring-Manager Drills](/en/docs/04-interviews/values-and-hiring-manager-drills.md)
 * [The Decomposition interview](/en/docs/04-interviews/decomposition-interview.md)
 * [The C.A.S.E. framework and the Delta case collection](/en/docs/04-interviews/case-framework-and-delta-case-study.md)
 * [Technical solutions and LLM system design](/en/docs/04-interviews/tech-solution-and-llm-system-design.md)
 * [Coding and Learning rounds](/en/docs/04-interviews/coding-and-learning-rounds.md)
 * [Behavioral interview STAR question bank](/en/docs/04-interviews/behavioral-interview-star-question-bank.md)
-* [Take-home 与演示 (pending)](/docs/04-面试通关/Take-home与演示.md)
+* [Take-home and demo](/en/docs/04-interviews/take-home-and-demo.md)
 * [4–6 week interview prep plan](/en/docs/04-interviews/4-6-week-interview-prep-plan.md)
 
 **05 Skill building**
@@ -114,12 +114,12 @@
 
 **08 Toolbox**
 
-* [工具箱索引 (pending)](/docs/08-工具箱与清单/README.md)
-* [发现访谈提纲 (pending)](/docs/08-工具箱与清单/发现访谈提纲.md)
-* [POC 验收表 (pending)](/docs/08-工具箱与清单/POC验收表.md)
-* [Go-Live 清单 (pending)](/docs/08-工具箱与清单/生产Go-Live清单.md)
-* [周报模板 (pending)](/docs/08-工具箱与清单/周报模板.md)
-* [现场勘察与范围文档 (pending)](/docs/08-工具箱与清单/现场勘察与范围文档.md)
+* [08 Toolbox and checklists](/en/docs/08-toolbox-and-checklists/README.md)
+* [Discovery interview outline](/en/docs/08-toolbox-and-checklists/discovery-interview-outline.md)
+* [POC acceptance checklist](/en/docs/08-toolbox-and-checklists/poc-acceptance-checklist.md)
+* [Production go-live checklist](/en/docs/08-toolbox-and-checklists/production-go-live-checklist.md)
+* [Weekly report template](/en/docs/08-toolbox-and-checklists/weekly-report-template.md)
+* [Site survey and scope documents](/en/docs/08-toolbox-and-checklists/site-survey-and-scope-document.md)
 
 **09 Interview questions**
 
