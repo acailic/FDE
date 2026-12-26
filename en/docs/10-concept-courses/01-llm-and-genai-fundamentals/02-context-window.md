@@ -82,7 +82,7 @@ Stuffing a 200-page PDF whole into a 128k window: TTFT goes from the 1-second ra
 
 ## Related notes in this knowledge base
 
-- Concepts: [01-Tokenization and tokens](./01-tokenization-and-tokens.md), [16-KV-Cache](../../../../docs/10-概念课程/01-LLM与GenAI基础/16-KV-Cache.md), [22-inference-time compute](../../../../docs/10-概念课程/01-LLM与GenAI基础/22-推理时计算Inference-Time-Compute.md)  
+- Concepts: [01-Tokenization and tokens](./01-tokenization-and-tokens.md), [16-KV-Cache](./16-kv-cache.md), [22-inference-time compute](./22-inference-time-compute.md)  
 - Interview questions: [1. What is a context window](../../09-interview-questions/1-llm-and-ai-fundamentals/1-what-is-a-context-window.md), [12. Exceeding the context window](../../09-interview-questions/1-llm-and-ai-fundamentals/12-exceeding-the-context-window.md), [16. Context assembly in a RAG system](../../09-interview-questions/1-llm-and-ai-fundamentals/16-rag-context-assembly.md)
 
 
