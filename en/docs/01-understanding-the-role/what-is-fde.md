@@ -23,7 +23,7 @@ The value of an FDE lies in helping customers articulate their own problems; in 
 
 ## 2. A typical day (composite portrait)
 
-The following is a composite schedule for an "on-site / semi-embedded" engagement, to build intuition (for how companies differ, see [the company landscape](../../../docs/01-角色认知/公司图谱与岗位差异.md)):
+The following is a composite schedule for an "on-site / semi-embedded" engagement, to build intuition (for how companies differ, see [the company landscape](./company-map-and-role-differences.md)):
 
 | Time | What you might be doing |
 |------|----------------|
@@ -82,7 +82,7 @@ Compared with a classic "platform / data FDE," an AI-FDE additionally needs to:
 4. **Watch cost and latency**: token and retrieval costs can kill the ROI outright
 5. **Design the human-in-the-loop flow**: which steps must be HITL
 
-For details, see [AI in production](../../../docs/03-AI落地/企业AI落地全景.md).
+For details, see [AI in production](../03-ai-in-production/enterprise-ai-in-production-overview.md).
 
 ---
 
@@ -149,7 +149,7 @@ Stronger models do not automatically convert into enterprise value. The mechanis
 
 Sierra speaker Natalie Mirror puts it sharply: **"the FDE does not exist"** — the title is used to describe so many things that it has almost lost a unified definition; but **the one continuity is: owning customer outcomes**. Her closing line: "Forward deployed engineering is dead. Long live forward deployed engineering." — the term can die; the responsibility model lives on.
 
-Another interesting question to ask yourself: **"which vintage of FDE are you?"** (like a wine vintage) — DevOps, data integration, ontology modeling, decision write-back, customer enablement... the main work differs by era, and the total workload tends to **grow** as platforms mature, not disappear. For the historical context, see [the company landscape, §11](../../../docs/01-角色认知/公司图谱与岗位差异.md).
+Another interesting question to ask yourself: **"which vintage of FDE are you?"** (like a wine vintage) — DevOps, data integration, ontology modeling, decision write-back, customer enablement... the main work differs by era, and the total workload tends to **grow** as platforms mature, not disappear. For the historical context, see [the company landscape, §11](./company-map-and-role-differences.md).
 
 ---
 
@@ -159,7 +159,7 @@ Another interesting question to ask yourself: **"which vintage of FDE are you?"*
 - [ ] List the episode from your past projects that was "most like FDE work"
 - [ ] Use the §8 matrix to judge whether your target employer is really in the "non-technical buyer × technical product" quadrant
 - [ ] Explain in one sentence: now that models are stronger, where the "unlock" still is for the customers you serve
-- [ ] Keep reading [The company landscape and role differences](../../../docs/01-角色认知/公司图谱与岗位差异.md)
+- [ ] Keep reading [Company map and role differences](./company-map-and-role-differences.md)
 
 ## References and sources
 
