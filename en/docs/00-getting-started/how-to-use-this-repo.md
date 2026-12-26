@@ -9,8 +9,8 @@ This repository is a Chinese-language knowledge base for the **FDE (Forward Depl
 |------|------|----------|
 | Backend/full-stack experience, preparing to move into FDE or interview | [Learning path: career changers](./learning-path-career-changers.md) | 4–8 weeks (1–2 hours a day) |
 | Weak at programming, want to build the big picture first | [Learning path: beginners](./learning-path-beginners.md) | 2–4 weeks of catch-up first, then merge into the career-changer path |
-| Interview in two weeks | [Interview mastery](../../../docs/04-面试通关/面试全景与公司对照.md) + [interview prep plan](../04-interviews/4-6-week-interview-prep-plan.md) + [09 Interview questions](../09-interview-questions/README.md) | An intensive 2–4 weeks |
-| Already on the job | [Delivery methodology](../02-delivery-methodology/discover-design-deploy-review.md) + [Toolbox](../../../docs/08-工具箱与清单/README.md) | Consult as your project pace requires |
+| Interview in two weeks | [Interview mastery](../04-interviews/interview-overview-and-company-comparison.md) + [interview prep plan](../04-interviews/4-6-week-interview-prep-plan.md) + [09 Interview questions](../09-interview-questions/README.md) | An intensive 2–4 weeks |
+| Already on the job | [Delivery methodology](../02-delivery-methodology/discover-design-deploy-review.md) + [Toolbox](../08-toolbox-and-checklists/README.md) | Consult as your project pace requires |
 
 Not sure whether FDE is for you? Start with the [who it suits and who it doesn't](../01-understanding-the-role/who-fits-and-who-doesnt.md) self-assessment.
 

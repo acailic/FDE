@@ -15,7 +15,7 @@ For readers who are **interested in FDE but have a weak programming or engineeri
 | Web/backend intuition | Know what APIs, auth, databases, and logs are; able to sketch a simple request path | 1–2 weeks |
 | LLM intuition | Comfortable with mainstream chat/API tools; understand the concepts of token, context, hallucination, and tool calling | 1 week |
 
-For the detailed checklist see the [programming catch-up map for beginners](../../../docs/05-能力补强/零基础编程补课地图.md).
+For the detailed checklist see the [Programming catch-up map for total beginners](../05-skill-building/beginner-programming-catch-up-map.md).
 
 ---
 
@@ -34,7 +34,7 @@ These chapters **build the career picture first**, so you don't drown in framewo
 
 ## Stage 1 — catch-up (2–4 weeks)
 
-Follow the [programming catch-up map for beginners](../../../docs/05-能力补强/零基础编程补课地图.md). Weekly acceptance checks:
+Follow the [Programming catch-up map for total beginners](../05-skill-building/beginner-programming-catch-up-map.md). Weekly acceptance checks:
 
 | Week | Acceptance task |
 |----|--------|

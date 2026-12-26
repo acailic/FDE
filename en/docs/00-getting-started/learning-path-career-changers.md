@@ -39,7 +39,7 @@ Output: one page with "target role + target company type + my top three gaps."
 | POC → production | [POC to production](../02-delivery-methodology/poc-to-production.md) | A one-page pilot scope |
 | Communication | [Customer communication and resistance handling](../02-delivery-methodology/customer-communication-and-resistance-handling.md) | Practice a "polite pushback" script once |
 | Pitfalls | [Anti-patterns and pitfalls](../02-delivery-methodology/anti-patterns-and-pitfalls.md) | Flag the 3 pitfalls you are most likely to hit |
-| Template | [Discovery interview outline](../../../docs/08-工具箱与清单/发现访谈提纲.md) | Walk through the template once |
+| Template | [Discovery interview outline](../08-toolbox-and-checklists/discovery-interview-outline.md) | Walk through the template once |
 
 **Acceptance**: given "we want to build an AI customer-service bot," you ask the right questions first instead of drawing the architecture first.
 
@@ -54,7 +54,7 @@ Output: one page with "target role + target company type + my top three gaps."
 | RAG | [RAG practice essentials](../03-ai-in-production/rag-practice-essentials.md) | Chunking strategy + failure-mode notes |
 | Agent | [Agents and tool calling](../03-ai-in-production/agents-and-tool-calling.md) | A sketch of the permission and human-in-the-loop design |
 | Eval | [Evals and guardrails](../03-ai-in-production/eval-and-guardrails.md) | Drafts of 10 golden questions |
-| Production | [Productionization checklist](../03-ai-in-production/productionization-checklist.md) | Cross-check against the [go-live checklist](../../../docs/08-工具箱与清单/生产Go-Live清单.md) |
+| Production | [Productionization checklist](../03-ai-in-production/productionization-checklist.md) | Cross-check against the [go-live checklist](../08-toolbox-and-checklists/production-go-live-checklist.md) |
 | Deepen concepts (by weak spot) | [10 concept course](../../../docs/10-概念课程/README.md): prioritize 01 LLM fundamentals + 02 retrieval and agents | Pick 3–5 notes per track and turn them into note cards |
 
 **Acceptance**: you can explain where "a demo that looks good" and "something that can go live" differ (evals, permissions, observability, cost).
@@ -67,12 +67,12 @@ Optional exercise (strongly recommended): build a minimal RAG or a tool-using Ag
 
 | Task | Document | Output |
 |------|------|------|
-| Round map | [Interview panorama and company comparison](../../../docs/04-面试通关/面试全景与公司对照.md) | Mark the key rounds for your target companies |
+| Round map | [Interview overview and company comparison](../04-interviews/interview-overview-and-company-comparison.md) | Mark the key rounds for your target companies |
 | Decomposition | [The Decomposition interview](../04-interviews/decomposition-interview.md) | Recorded practice for ≥ 3 questions |
-| System design | [Technical solutions and LLM system design](../../../docs/04-面试通关/技术方案与LLM系统设计.md) | Whiteboard answer notes for 2 questions |
-| Coding | [Coding and the Learning round](../../../docs/04-面试通关/编码与Learning轮.md) | A 1-hour extension exercise on an unfamiliar repository |
-| Behavioral | [Behavioral interview STAR question bank](../../../docs/04-面试通关/行为面STAR题库.md) | Final drafts of 5 STAR stories |
-| Take-home | [Take-home and demos](../../../docs/04-面试通关/Take-home与演示.md) | A one-page demo outline |
+| System design | [Technical solutions and LLM system design](../04-interviews/tech-solution-and-llm-system-design.md) | Whiteboard answer notes for 2 questions |
+| Coding | [Coding and Learning rounds](../04-interviews/coding-and-learning-rounds.md) | A 1-hour extension exercise on an unfamiliar repository |
+| Behavioral | [Behavioral interview STAR question bank](../04-interviews/behavioral-interview-star-question-bank.md) | Final drafts of 5 STAR stories |
+| Take-home | [Take-home and demo](../04-interviews/take-home-and-demo.md) | A one-page demo outline |
 | Plan | [4–6 week interview prep plan](../04-interviews/4-6-week-interview-prep-plan.md) | Schedule backwards from your interview date |
 | Spoken questions | [09 Interview questions](../09-interview-questions/README.md) | Track 1 LLM (prioritize 01/02/11/20) → Track 2 RAG/Agent → Track 10 client-facing |
 | Concept re-drill | The matching notes in [10 concept course](../../../docs/10-概念课程/README.md) | For questions where you get stuck speaking, go back to the concept note to rebuild intuition, then practice again |
@@ -86,7 +86,7 @@ Optional exercise (strongly recommended): build a minimal RAG or a tool-using Ag
 If time allows, don't rush into mass applications:
 
 1. **Build a demonstrable project**: with evals, a permissions explanation, cost/latency notes, and a rollout plan (aligned with the scoring dimensions of OpenAI-style take-homes)
-2. **Fill skill gaps**: start with [SSO and permissions](../../../docs/05-能力补强/企业SSO与权限模型.md); read [Snowflake/Databricks](../../../docs/05-能力补强/Snowflake与Databricks现场.md) and [change management](../../../docs/05-能力补强/变更管理与培训设计.md) as needed
+2. **Fill skill gaps**: start with [SSO and permissions](../05-skill-building/enterprise-sso-and-permission-model.md); read [Snowflake/Databricks](../05-skill-building/snowflake-and-databricks-in-the-field.md) and [change management](../../../docs/05-能力补强/变更管理与培训设计.md) as needed
 3. **Read the close readings**: start with [Decomposition](../../../docs/07-外文精读/02-Decomposition面试框架与操练.md) plus the pieces on your target companies ([Palantir](../../../docs/07-外文精读/03-Palantir-FDSE面试指南.md) / [OpenAI](../../../docs/07-外文精读/04-OpenAI-FDE面试指南.md) / [Anthropic](../../../docs/07-外文精读/05-Anthropic-Applied-AI面试侧重点.md)); use [Exponent](../../../docs/07-外文精读/01-Exponent-FDE面试2026指南.md) as the map
 4. **Close-read 2 industry cases and speak a Decomposition**: pick the ones closest to your target role from the [06 case directory](../../../docs/06-行业案例/README.md); you can use [_case template](../../../docs/06-行业案例/_案例模板.md) to write your own review
 
