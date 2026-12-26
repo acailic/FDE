@@ -27,9 +27,9 @@ The sidebar and the titles in the tables below all come from each question's own
 | # | Question |
 |---|------|
 | 01 | [What is a context window? What are its practical limitations in production?](./1-llm-and-ai-fundamentals/1-what-is-a-context-window.md) |
-| 02 | [Walk me through exactly what happens when a large language model generates a response.](../../../docs/09-面试题/1.LLM和AI基础/2.大语言模型生成回复时发生什么.md) |
-| 03 | [Walk through the Transformer architecture end to end, without heavy math](../../../docs/09-面试题/1.LLM和AI基础/3.从头到尾梳理transformer.md) |
-| 04 | [What is a token? Why does a Forward Deployed Engineer (FDE) need to care about tokenization?](../../../docs/09-面试题/1.LLM和AI基础/4.token是什么FDE为何关注分词.md) |
+| 02 | [Walk me through exactly what happens when a large language model generates a response.](./1-llm-and-ai-fundamentals/2-what-happens-when-an-llm-responds.md) |
+| 03 | [Walk through the Transformer architecture end to end, without heavy math](./1-llm-and-ai-fundamentals/3-transformer-end-to-end.md) |
+| 04 | [What are tokens? Why does an FDE need to care about tokenization?](./1-llm-and-ai-fundamentals/4-what-are-tokens-why-fde-cares.md) |
 | 05 | [Explain temperature and top-p. In enterprise workflows, when would you set temperature to 0?](../../../docs/09-面试题/1.LLM和AI基础/5.解释temperature和top-p.md) |
 | 06 | [What are embeddings? How do they enable semantic search?](../../../docs/09-面试题/1.LLM和AI基础/6.什么是embedding语义搜索.md) |
 | 07 | [Why is the dot product the similarity score in attention mechanisms and embedding vectors? When do you need normalization to compute cosine similarity?](../../../docs/09-面试题/1.LLM和AI基础/7.点积是注意力机制与嵌入向量中的相似度得分.md) |
@@ -43,9 +43,9 @@ The sidebar and the titles in the tables below all come from each question's own
 | 15 | [When does fine-tuning beat few-shot prompting? How much data do you need? How do you prevent model performance regression?](./1-llm-and-ai-fundamentals/15-when-fine-tuning-beats-few-shot.md) |
 | 16 | [What is the “lost in the middle” phenomenon, and how does it change how a RAG system assembles context?](./1-llm-and-ai-fundamentals/16-rag-context-assembly.md) |
 | 17 | [What are the failure modes of tool/function calling, and how do you handle them in production?](./1-llm-and-ai-fundamentals/17-tool-calling-failures.md) |
-| 18 | [You need the LLM to output guaranteed-usable JSON, but it keeps breaking the schema. What do you do?](../../../docs/09-面试题/1.LLM和AI基础/18.JSON破坏模式问题.md) |
-| 19 | [When should you not use an agent? Argue the case against agents](../../../docs/09-面试题/1.LLM和AI基础/19.反对使用智能体理由.md) |
-| 20 | [A customer says your LLM application is too slow. Give five ways to cut latency, and the trade-offs of each](../../../docs/09-面试题/1.LLM和AI基础/20.降低延迟和成本方法.md) |
+| 18 | [You need guaranteed-usable JSON from an LLM, but it keeps breaking the schema constraints. What do you do?](./1-llm-and-ai-fundamentals/18-json-breakage-issues.md) |
+| 19 | [When should you not use agents? Argue the case against agents](./1-llm-and-ai-fundamentals/19-arguments-against-agents.md) |
+| 20 | [A customer says your LLM application is too slow. Give 5 ways to reduce latency and the trade-offs of each](./1-llm-and-ai-fundamentals/20-reducing-latency-and-cost.md) |
 
 ## 2. RAG and Agent systems
 
@@ -101,7 +101,7 @@ The sidebar and the titles in the tables below all come from each question's own
 | 06 | [How do you tell whether a kernel is memory-bound or compute-bound?](./6-ml-infrastructure-and-serving/6-memory-bound-vs-compute-bound.md) |
 | 07 | [Have you worked on ML GPU workloads?](./6-ml-infrastructure-and-serving/7-gpu-payload.md) |
 | 08 | [Compare data parallelism, tensor parallelism, and pipeline parallelism: when do you use each, and how do they combine into 3D parallelism?](./6-ml-infrastructure-and-serving/8-tp-dp-pp.md) |
-| 09 | [Explain how Ring All-Reduce works and derive its communication cost](../../../docs/09-面试题/06-ML基础设施与Serving/9.Ring-All-Reduce.md) |
+| 09 | [Ring All-Reduce: how it works, plus a derivation of its communication cost](./6-ml-infrastructure-and-serving/9-ring-all-reduce.md) |
 | 10 | [What exactly do ZeRO and FSDP shard? How much GPU memory does each stage save? Where does gradient checkpointing fit in?](./6-ml-infrastructure-and-serving/10-zero-and-fsdp.md) |
 | 11 | [We need to train a 100-billion-parameter model that cannot fit in a single GPU's memory. Design the data and model parallelism plan.](./6-ml-infrastructure-and-serving/11-training-100b-parameter-models.md) |
 | 12 | [Does pipeline parallelism run over a scale-out network across nodes, or only within a single node? Map tensor parallelism (TP), pipeline parallelism (PP), and data parallelism (DP) onto the cluster's network topology.](./6-ml-infrastructure-and-serving/12-pipeline-parallelism.md) |
@@ -120,18 +120,18 @@ The sidebar and the titles in the tables below all come from each question's own
 |---|------|
 | 01 | [Explain direct and indirect prompt injection, and how each breaks LLM applications.](./8-ai-security-privacy-and-governance/1-direct-and-indirect-prompt-injection.md) |
 | 02 | [(body to be written)](./8-ai-security-privacy-and-governance/2-jailbreaks-and-prompt-injection.md) |
-| 03 | [(body to be written)](../../../docs/09-面试题/08-AI安全隐私与治理/3.系统提示词泄漏和预防.md) |
-| 04 | [Walk me through the OWASP Top 10 for LLMs. If you are deploying enterprise agents, which two risks would you prioritize?](../../../docs/09-面试题/08-AI安全隐私与治理/4.OWASP大模型风险.md) |
-| 05 | [(body to be written)](../../../docs/09-面试题/08-AI安全隐私与治理/5.过度自主权限.md) |
-| 06 | [What is data / model poisoning? How would you detect a backdoor planted through fine-tuning or embedding data?](../../../docs/09-面试题/08-AI安全隐私与治理/6.模型投毒.md) |
-| 07 | [(body to be written)](../../../docs/09-面试题/08-AI安全隐私与治理/7.MITRE_ATLAS.md) |
-| 08 | [(body to be written)](../../../docs/09-面试题/08-AI安全隐私与治理/8.防御提示词泄漏.md) |
-| 09 | [(body to be written)](../../../docs/09-面试题/08-AI安全隐私与治理/9.rag投毒攻击.md) |
+| 03 | [(body to be written)](./8-ai-security-privacy-and-governance/3-system-prompt-leaks-and-prevention.md) |
+| 04 | [Walk me through the OWASP Top 10 for LLMs — if the deployment is enterprise agents, which two risks would you prioritize?](./8-ai-security-privacy-and-governance/4-owasp-llm-risks.md) |
+| 05 | [(body to be written)](./8-ai-security-privacy-and-governance/5-excessive-autonomous-permissions.md) |
+| 06 | [What is data / model poisoning? How would you detect a backdoor planted through fine-tuning or embedding data?](./8-ai-security-privacy-and-governance/6-model-poisoning.md) |
+| 07 | [(body to be written)](./8-ai-security-privacy-and-governance/7-mitre-atlas.md) |
+| 08 | [(body to be written)](./8-ai-security-privacy-and-governance/8-defending-against-prompt-leaks.md) |
+| 09 | [(body to be written)](./8-ai-security-privacy-and-governance/9-rag-poisoning-attacks.md) |
 | 10 | [(body to be written)](./8-ai-security-privacy-and-governance/10-tool-poisoning-and-prompt-injection.md) |
 | 11 | [Walk me step by step through how you would red-team a client-facing generative AI chatbot.](./8-ai-security-privacy-and-governance/11-red-teaming-a-chatbot.md) |
 | 12 | [Designing a continuous AI red team program: team, harm taxonomy, cadence, and what to automate with PyRIT first](./8-ai-security-privacy-and-governance/12-continuous-ai-red-team-program.md) |
 | 13 | [(body to be written)](./8-ai-security-privacy-and-governance/13-safety-guardrails-design.md) |
-| 14 | [Compare PII detection approaches: regex, entropy, named entity recognition, external APIs. Why can regex alone not catch person names?](../../../docs/09-面试题/08-AI安全隐私与治理/14.PII.md) |
+| 14 | [Comparing PII detection approaches: regular expressions, information entropy, named entity recognition, external APIs. Why can regex alone not catch person names?](./8-ai-security-privacy-and-governance/14-pii.md) |
 | 15 | [Should personally identifiable information (PII) redaction happen at the AI gateway layer or the application layer? Discuss the trade-offs between the two.](./8-ai-security-privacy-and-governance/15-pii-gateway-and-application-layers.md) |
 | 16 | [Design a PII redaction system for an LLM pipeline](./8-ai-security-privacy-and-governance/16-pii-redaction-system-design.md) |
 | 17 | [Prompts and outputs contain personal data. Under GDPR, what does every call to an external LLM API mean?](./8-ai-security-privacy-and-governance/17-personal-data-in-prompts-and-outputs.md) |
@@ -143,7 +143,7 @@ The sidebar and the titles in the tables below all come from each question's own
 
 | # | Question |
 |---|------|
-| 01 | [Tell me about the most ambiguous project you have owned end to end. What did you do in the first week?](../../../docs/09-面试题/10.客户面手艺/1.第一周做了什么.md) |
+| 01 | [Tell me about the most ambiguous, ill-defined project you ever owned end to end. What did you do in your first week?](./10-client-facing-craft/1-first-week-on-the-job.md) |
 | 02 | [(body to be written)](../../../docs/09-面试题/10.客户面手艺/2.为啥选择FDE.md) |
 | 03 | [(body to be written)](../../../docs/09-面试题/10.客户面手艺/3.长期出差.md) |
 | 04 | [Tell me about a time you delivered in days what should have taken months. What trade-offs did you make, and how did you decide?](../../../docs/09-面试题/10.客户面手艺/4.几天交付.md) |
@@ -152,10 +152,10 @@ The sidebar and the titles in the tables below all come from each question's own
 | 07 | [(body to be written)](../../../docs/09-面试题/10.客户面手艺/7.对客户说不.md) |
 | 08 | [(body to be written)](../../../docs/09-面试题/10.客户面手艺/8.失败的项目.md) |
 | 09 | [(body to be written)](../../../docs/09-面试题/10.客户面手艺/9.token计算.md) |
-| 10 | [(body to be written)](../../../docs/09-面试题/10.客户面手艺/10.客户信任.md) |
-| 11 | [Role-play: I am a VP at a regional bank and I want a “chatbot” — you run the requirements discovery meeting.](../../../docs/09-面试题/10.客户面手艺/11.聊天机器人需求调研.md) |
-| 12 | [Explain RAG to our chief legal officer in two minutes. She is sharp, busy, and non-technical.](../../../docs/09-面试题/10.客户面手艺/12.解释rag.md) |
-| 13 | [Role-play: a CTO tells you, “We tried GPT last year — it hallucinated all over our data. AI is unusable.” Respond.](../../../docs/09-面试题/10.客户面手艺/13.解决幻觉.md) |
+| 10 | [(body to be written)](./10-client-facing-craft/10-customer-trust.md) |
+| 11 | [Role-play: I am a VP at a regional bank and I want a “chatbot”. You run the requirements discovery meeting.](./10-client-facing-craft/11-chatbot-requirements-discovery.md) |
+| 12 | [Explain RAG to our Chief Legal Officer in two minutes. She is sharp, extremely busy, and non-technical.](./10-client-facing-craft/12-explaining-rag.md) |
+| 13 | [Role-play scenario: a CTO tells you, “We tried GPT last year and it hallucinated all over our data — AI is simply unusable.” Respond.](./10-client-facing-craft/13-fixing-hallucinations.md) |
 | 14 | [(body to be written)](../../../docs/09-面试题/10.客户面手艺/14.校准式诚信.md) |
 | 15 | [An executive asks point blank: “Can it be 100% accurate?” You must answer without lying and without losing the deal.](../../../docs/09-面试题/10.客户面手艺/15.准确率.md) |
 | 16 | [Your customer says the pilot just needs to be "good enough". Define the success metrics with them on the spot.](../../../docs/09-面试题/10.客户面手艺/16.差不多就行.md) |
