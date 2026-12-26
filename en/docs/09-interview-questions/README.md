@@ -65,8 +65,8 @@ The sidebar and the titles in the tables below all come from each question's own
 | 13 | [Your agent workflow takes 30 seconds. Design the streaming user interaction, including handling for failures mid-run.](./2-rag-and-agent-systems/13-streaming-interaction-design.md) |
 | 14 | [Build a document QA system for healthcare: a wrong answer is worse than no answer. How do you make the system reliably say “I don't know”?](./2-rag-and-agent-systems/14-medical-qa-system.md) |
 | 15 | [(body to be written)](./2-rag-and-agent-systems/15-designing-citation-system.md) |
-| 16 | [(body to be written)](../../../docs/09-面试题/2.RAG和Agent系统/16.设计文本转sql系统.md) |
-| 17 | [(body to be written)](../../../docs/09-面试题/2.RAG和Agent系统/17.MCP暴露给模型.md) |
+| 16 | [(body to be written)](./2-rag-and-agent-systems/16-designing-text-to-sql.md) |
+| 17 | [(body to be written)](./2-rag-and-agent-systems/17-exposing-mcp-to-the-model.md) |
 | 18 | [(body to be written)](../../../docs/09-面试题/2.RAG和Agent系统/18.批处理流水线处理1000条记录.md) |
 | 19 | [Ingest 40 enterprise data sources (SharePoint, Confluence, Jira, Drive), with incremental sync and deletion handling](../../../docs/09-面试题/2.RAG和Agent系统/19.摄取多个数据源支持批量增删.md) |
 | 20 | [(body to be written)](../../../docs/09-面试题/2.RAG和Agent系统/20.设计评估框架.md) |
