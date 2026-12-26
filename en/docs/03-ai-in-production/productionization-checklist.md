@@ -139,8 +139,8 @@ The checklist leans toward "gates"; for mechanism details see [10 Concept course
 
 | Checklist concern | Concept course |
 |------------|--------|
-| POC→production gap | [01 From POC to production](../../../docs/10-概念课程/04-生产系统设计/01-从POC到生产.md) |
-| Cost | [02 AI cost and unit economics](../../../docs/10-概念课程/04-生产系统设计/02-AI成本与单位经济.md) |
+| POC→production gap | [01 From POC to production](../10-concept-courses/04-production-system-design/01-from-poc-to-production.md) |
+| Cost | [02 AI cost and unit economics](../10-concept-courses/04-production-system-design/02-ai-cost-and-unit-economics.md) |
 | Observability / latency | [06](../../../docs/10-概念课程/04-生产系统设计/06-AI系统可观测性.md) · [07](../../../docs/10-概念课程/04-生产系统设计/07-延迟优化.md) |
 | Self-hosting / air-gapped | [08 VPC and air-gapped deployment](../../../docs/10-概念课程/04-生产系统设计/08-VPC与气隙部署.md) |
 | Drift / monitoring / CI gates | [05 The MLOps track](../../../docs/10-概念课程/05-MLOps与生命周期/README.md) |
