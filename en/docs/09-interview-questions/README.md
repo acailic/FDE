@@ -11,7 +11,7 @@ For a comparison with the public question bank, see [the FDEInterviews public si
 
 | Track | Description | Questions | Corresponding concept course |
 |------|------|------|------------|
-| [1. LLM and AI fundamentals](../../../docs/09-面试题/1.LLM和AI基础/) | Tokens, the context window, the generation loop, RAG vs fine-tuning choices, hallucination, tool calling, latency and cost, and more | 20 | [01-LLM and GenAI fundamentals](../../../docs/10-概念课程/01-LLM与GenAI基础/README.md) |
+| [1. LLM and AI fundamentals](../../../docs/09-面试题/1.LLM和AI基础/) | Tokens, the context window, the generation loop, RAG vs fine-tuning choices, hallucination, tool calling, latency and cost, and more | 20 | [01-LLM and GenAI fundamentals](../10-concept-courses/01-llm-and-genai-fundamentals/README.md) |
 | [2. RAG and Agent systems](../../../docs/09-面试题/2.RAG和Agent系统/) | RAG pipelines, chunking, hybrid retrieval, agents / guardrails, streaming, multi-source ingestion, permissioned RAG, and more | 20 | [02-Retrieval and agents](../../../docs/10-概念课程/02-检索与Agent/README.md) |
 | [4. Production system design](../../../docs/09-面试题/4.生产系统设计/) | Feeds / recommendations / ads / fraud / search ranking: recall, cold start, label bias, guardrail metrics, online evaluation, and more | 12 | [04-Production system design](../../../docs/10-概念课程/04-生产系统设计/README.md) · [AI system design: fundamentals](../03-ai-in-production/ai-system-design-course-fundamentals.md) |
 | [6. ML infrastructure and serving](../../../docs/09-面试题/06-ML基础设施与Serving/) | CUDA / GPU hierarchy, parallelism strategies, NCCL, MoE, training stability, KV cache, PagedAttention, and more | 20 | [06-ML infrastructure and serving](../../../docs/10-概念课程/06-ML基础设施与Serving/README.md) |
@@ -69,7 +69,7 @@ The sidebar and the titles in the tables below all come from each question's own
 | 17 | [(body to be written)](./2-rag-and-agent-systems/17-exposing-mcp-to-the-model.md) |
 | 18 | [(body to be written)](./2-rag-and-agent-systems/18-batch-pipeline-1000-records.md) |
 | 19 | [Ingest 40 enterprise data sources (SharePoint, Confluence, Jira, Drive) with incremental sync and deletion handling](./2-rag-and-agent-systems/19-multi-source-ingestion-batch-updates.md) |
-| 20 | [(body to be written)](../../../docs/09-面试题/2.RAG和Agent系统/20.设计评估框架.md) |
+| 20 | [(body to be written)](./2-rag-and-agent-systems/20-designing-eval-framework.md) |
 | 21 | [Design a RAG system that serves tens of millions of documents with per-user access control: users must never see data they are not authorized to access](./2-rag-and-agent-systems/21-rag-with-user-permissions-at-scale.md) |
 
 ## 4. Production system design
