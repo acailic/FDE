@@ -58,8 +58,8 @@ The sidebar and the titles in the tables below all come from each question's own
 | 05 | [Before letting a customer launch a RAG system, how would you evaluate it?](./2-rag-and-agent-systems/5-evaluating-rag-systems.md) |
 | 06 | [How would you chunk text from contracts, Slack threads, and table-heavy PDFs: one pipeline or several different ones?](./2-rag-and-agent-systems/6-chunking-complex-pdfs.md) |
 | 07 | [Design a hybrid retrieval stack: BM25, vector retrieval, and a reranker. What does each stage fix or solve?](./2-rag-and-agent-systems/7-designing-hybrid-retrieval.md) |
-| 08 | [A customer's RAG pilot answers only 60% of questions correctly. Debug the root cause](../../../docs/09-面试题/2.RAG和Agent系统/8.诊断准确率只有60的rag.md) |
-| 09 | [The customer's internal industry jargon is breaking retrieval. Fine-tune the embedding model, add a reranker, or rewrite queries?](../../../docs/09-面试题/2.RAG和Agent系统/9.行业术语导致检索失败.md) |
+| 08 | [A customer's RAG pilot answers only 60% of questions correctly. Diagnose the root cause](./2-rag-and-agent-systems/8-diagnosing-rag-at-60-accuracy.md) |
+| 09 | [The customer's internal jargon is breaking retrieval. Fine-tune the embedding model, add a reranker, or rewrite the query?](./2-rag-and-agent-systems/9-jargon-breaking-retrieval.md) |
 | 10 | [Design a customer-service agent with order-status lookup and returns tools: how do you keep it safe and useful?](./2-rag-and-agent-systems/10-order-lookup-and-returns-agent-tools.md) |
 | 11 | [A brand wants an agent that never gives financial advice, keeps the brand voice, and never mentions competitors. Design the guardrails.](./2-rag-and-agent-systems/11-designing-guardrails.md) |
 | 13 | [Your agent workflow takes 30 seconds. Design the streaming user interaction, including handling for failures mid-run.](./2-rag-and-agent-systems/13-streaming-interaction-design.md) |
@@ -77,13 +77,13 @@ The sidebar and the titles in the tables below all come from each question's own
 | # | Question |
 |---|------|
 | 01 | [Design a ranking model for a personalized feed (Instagram-style)](./4-production-system-design/1-personalized-feed-ranking-model.md) |
-| 02 | [Design a music recommendation system (Spotify style)](../../../docs/09-面试题/4.生产系统设计/2.设计音乐推荐流.md) |
-| 03 | [Design an evaluation framework for an ads ranking system](../../../docs/09-面试题/4.生产系统设计/3.为广告排序系统设计评估框架.md) |
+| 02 | [Design a music recommendation system (Spotify-style)](./4-production-system-design/2-music-recommendation-feed.md) |
+| 03 | [Design an evaluation framework for an ads ranking system](./4-production-system-design/3-ad-ranking-eval-framework.md) |
 | 04 | [How would you build a system to predict watch time over a video library (Netflix-style)?](./4-production-system-design/4-predicting-video-watch-time.md) |
 | 05 | [Design a system that detects bot accounts and fake accounts in real time](./4-production-system-design/5-real-time-fake-account-detection.md) |
 | 06 | [Designing an ad click-through rate (CTR) and conversion rate (CVR) prediction system](./4-production-system-design/6-ctr-and-cvr-prediction-system.md) |
-| 07 | [Design an ETA prediction system for a maps / navigation app](../../../docs/09-面试题/4.生产系统设计/7.为导航设计ETA.md) |
-| 08 | [Design a large-scale landmark / image recognition system](../../../docs/09-面试题/4.生产系统设计/8.图像识别系统设计.md) |
+| 07 | [Designing an ETA (estimated time of arrival) prediction system for a maps/navigation app](./4-production-system-design/7-eta-design-for-navigation.md) |
+| 08 | [Designing a large-scale landmark/image recognition system](./4-production-system-design/8-image-recognition-system-design.md) |
 | 09 | [Build a payment fraud detection model](../../../docs/09-面试题/4.生产系统设计/9.搭建支付欺诈模型.md) |
 | 10 | [Design a recommendation engine for an online course (or e-commerce) catalog](./4-production-system-design/10-online-course-search-engine.md) |
 | 11 | [Design a ranking system for a short-video “For You” feed](./4-production-system-design/11-short-video-feed-ranking-system.md) |
