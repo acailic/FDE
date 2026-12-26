@@ -154,7 +154,7 @@ This essentials note leans toward "ready for go-live"; when you need to dig into
 |------|--------|
 | RAG overview | [01-RAG](../10-concept-courses/02-retrieval-and-agents/01-rag-retrieval-augmented-generation.md) |
 | Chunking | [04 Chunking strategies](../10-concept-courses/02-retrieval-and-agents/04-chunking-strategies.md) |
-| Hybrid retrieval / BM25 | [03](../10-concept-courses/02-retrieval-and-agents/03-hybrid-search.md) · [12](../../../docs/10-概念课程/02-检索与Agent/12-TF-IDF与BM25.md) |
+| Hybrid retrieval / BM25 | [03](../10-concept-courses/02-retrieval-and-agents/03-hybrid-search.md) · [12](../10-concept-courses/02-retrieval-and-agents/12-tf-idf-and-bm25.md) |
 | Reranking / ANN | [05](../10-concept-courses/02-retrieval-and-agents/05-rerank-and-two-stage-retrieval.md) · [06](../10-concept-courses/02-retrieval-and-agents/06-ann-approximate-nearest-neighbor.md) |
 | Permission-aware RAG | [18](../../../docs/10-概念课程/02-检索与Agent/18-权限感知RAG.md) |
 | GraphRAG / HyDE | [21](../../../docs/10-概念课程/02-检索与Agent/21-GraphRAG与Contextual-Retrieval.md) · [22](../../../docs/10-概念课程/02-检索与Agent/22-查询改写扩展与HyDE.md) |
