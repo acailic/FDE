@@ -52,7 +52,7 @@ The sidebar and the titles in the tables below all come from each question's own
 | # | Question |
 |---|------|
 | 01 | [A complete walkthrough of the RAG pipeline and the places where it usually breaks](./2-rag-and-agent-systems/1-rag-pipeline.md) |
-| 02 | [Document chunking for retrieval: how do you chunk documents, and how do you judge whether the chunks are good?](../../../docs/09-面试题/2.RAG和Agent系统/2.分块.md) |
+| 02 | [Chunking documents for retrieval: how do you chunk documents for retrieval, and how do you judge whether the chunking is good?](./2-rag-and-agent-systems/2-chunking.md) |
 | 03 | [Keyword search vs vector search: what do the two actually deliver in a RAG system?](./2-rag-and-agent-systems/3-vector-vs-keyword-search.md) |
 | 04 | [When should you not use an agent? Making the case against building one](./2-rag-and-agent-systems/4-when-you-dont-need-an-agent.md) |
 | 05 | [Before letting a customer launch a RAG system, how would you evaluate it?](./2-rag-and-agent-systems/5-evaluating-rag-systems.md) |
