@@ -1,0 +1,150 @@
+<!-- en-source: docs/03-AI落地/生产化清单.md sha256:39e101a3d085253259fbb8eccdc2d20d12616e45f57989acab795711581ed34f -->
+# Productionization checklist
+
+When turning a pilot into an operable system, use this checklist for engineering readiness and the Go/No-Go.  
+Compare: [production go-live checklist](../../../docs/08-工具箱与清单/生产Go-Live清单.md) (ticked in the meeting), [change management](../../../docs/05-能力补强/变更管理与培训设计.md), [evals](./eval-and-guardrails.md).
+
+---
+
+## 0. How to use this checklist
+
+1. Engineering ticks every item off in advance, with links to evidence  
+2. The meeting only covers red items and decisions  
+3. "Conditionally approved" must have an owner and a due date  
+
+---
+
+## 1. Reliability
+
+- [ ] Timeouts, retries, and degradation paths defined (retrieval only / hand off to a human / read-only)  
+- [ ] Idempotency and deduplication (webhooks, tool write operations)  
+- [ ] Dependency health checks (model APIs, vector stores, internal APIs)  
+- [ ] Rate limits and quotas (per tenant/user)  
+- [ ] Rollback plan (config, prompts, and index versions can be reverted)  
+- [ ] A rollback or degradation drilled at least once (record the time)  
+- [ ] Single points of dependency documented (if there is no HA, say so honestly)  
+
+**Evidence**: architecture diagrams, drill notes, config repo tags.
+
+---
+
+## 2. Observability and operations
+
+- [ ] Structured logs (request_id, user, summary of the tool trace)  
+- [ ] Tracing (for key cross-service calls)  
+- [ ] Dashboards: latency, cost, errors, adoption rate/task completion rate  
+- [ ] Alerts routed to a real on-call person (not a dead mailbox)  
+- [ ] Runbook: at least 5 common failures  
+- [ ] Feedback entry points (thumbs-down/reports) feed the backlog and evals  
+- [ ] The customer side knows the on-call and escalation path  
+
+---
+
+## 3. Security and compliance
+
+- [ ] SSO/identity integration complete  
+- [ ] Document/row-level permissions enforced at the retrieval and tool layers  
+- [ ] Secrets: KMS/secret manager, no hardcoding, never in Git history  
+- [ ] PII: masking, retention periods, access control  
+- [ ] Residency and outbound paths comply with the contract  
+- [ ] Audit: who asked what, which tools were called, who approved  
+- [ ] Prompt injection and privilege escalation red-team cases pass  
+- [ ] Model vendor/subprocessor terms reviewed  
+- [ ] Caching never crosses users/tenants  
+
+See [SSO](../../../docs/05-能力补强/企业SSO与权限模型.md) and [networking in plain language](../../../docs/05-能力补强/企业网络与私有连接白话.md) for details.
+
+---
+
+## 4. Cost and latency
+
+- [ ] Per-request cost estimate and budget alerts  
+- [ ] Model tiering (simple queries go to a small model/cache)  
+- [ ] Caps on retrieval top-k and context length  
+- [ ] A caching strategy that puts safety first  
+- [ ] SLA: P95 latency measured in the target environment (not a laptop)  
+- [ ] Peak traffic assumptions and rate-limit behavior visible to users  
+
+---
+
+## 5. Quality and evaluation
+
+- [ ] Golden set and pass bar frozen  
+- [ ] Regression on every release; failures can block  
+- [ ] Known weaknesses written down (e.g. poor at tables)  
+- [ ] High-risk paths have HITL  
+
+See [evals](./eval-and-guardrails.md) and [the dual eval loop](../../../docs/03-AI落地/LLM评测双环.md).
+
+---
+
+## 6. Change management (engineering side)
+
+- [ ] Prompts/orchestration versioned  
+- [ ] Index rebuild process documented  
+- [ ] High-risk tool switches require review  
+- [ ] Eval regression is a merge gate  
+- [ ] Change window and communication plan ready  
+
+---
+
+## 7. Users and handoff
+
+- [ ] Training done; recordings/quick references available  
+- [ ] Customer-side product/technical owners named  
+- [ ] Support channels and escalation path  
+- [ ] Known limitations visible to users (honest UX)  
+- [ ] Day 2: who is on call, who changes prompts, who approves tools  
+
+See [change management and training](../../../docs/05-能力补强/变更管理与培训设计.md).
+
+---
+
+## 8. Go/No-Go meeting agenda (45 minutes)
+
+| Minutes | Content |
+|------|------|
+| 10 | Metrics vs baseline |
+| 10 | Open risks and security conclusions |
+| 10 | Operational readiness (observability/on-call/runbook) |
+| 10 | Decision: go-live / conditional / delay |
+| 5 | External communication plan |
+
+The output must be a **written decision**, not "everyone feels good about it".
+
+---
+
+## 9. The 14 days after go-live
+
+| Action | Frequency |
+|------|------|
+| Failure case review | Daily (first week) |
+| Cost and latency curves | Reviewed daily, summarized weekly |
+| User interviews | At least 5 users |
+| Decide expand/stop/adjust | Day 14 review |
+
+Then move into [Review](../02-delivery-methodology/discover-design-deploy-review.md).
+
+---
+
+## 10. Do this right after reading
+
+- [ ] Copy this checklist to the project wiki and paste evidence links on every item  
+- [ ] Flag the top 5 red items and their owners  
+- [ ] Book the Go/No-Go meeting and send out the materials in advance  
+
+## 11. Going deeper with the concept courses (optional)
+
+The checklist leans toward "gates"; for mechanism details see [10 Concept courses · Production system design](../../../docs/10-概念课程/04-生产系统设计/README.md) and [MLOps](../../../docs/10-概念课程/05-MLOps与生命周期/README.md):
+
+| Checklist concern | Concept course |
+|------------|--------|
+| POC→production gap | [01 From POC to production](../../../docs/10-概念课程/04-生产系统设计/01-从POC到生产.md) |
+| Cost | [02 AI cost and unit economics](../../../docs/10-概念课程/04-生产系统设计/02-AI成本与单位经济.md) |
+| Observability / latency | [06](../../../docs/10-概念课程/04-生产系统设计/06-AI系统可观测性.md) · [07](../../../docs/10-概念课程/04-生产系统设计/07-延迟优化.md) |
+| Self-hosting / air-gapped | [08 VPC and air-gapped deployment](../../../docs/10-概念课程/04-生产系统设计/08-VPC与气隙部署.md) |
+| Drift / monitoring / CI gates | [05 The MLOps track](../../../docs/10-概念课程/05-MLOps与生命周期/README.md) |
+
+## References and sources
+
+This note is an original extension; the security items align with OWASP LLM (S23) and public FDE "production-shaped" requirements (S03).
