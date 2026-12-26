@@ -27,7 +27,7 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/09-面试题/README.md` | 1 | 1 |
 | `docs/10-概念课程/01-LLM与GenAI基础` | 33 | 33 |
 | `docs/10-概念课程/02-检索与Agent` | 33 | 33 |
-| `docs/10-概念课程/03-评测与ML基础` | 25 | 12 |
+| `docs/10-概念课程/03-评测与ML基础` | 25 | 19 |
 | `docs/10-概念课程/04-生产系统设计` | 21 | 12 |
 | `docs/10-概念课程/05-MLOps与生命周期` | 8 | 0 |
 | `docs/10-概念课程/06-ML基础设施与Serving` | 11 | 0 |
@@ -38,7 +38,7 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/10-概念课程/11-后端开发第一性原理` | 32 | 0 |
 | `docs/10-概念课程/README.md` | 1 | 0 |
 | `docs/templates` | 9 | 9 |
-| **Total** | **417** | **291** |
+| **Total** | **417** | **298** |
 
 ## File map
 
@@ -320,13 +320,13 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/10-概念课程/03-评测与ML基础/16-损失函数.md` | [`en/docs/10-concept-courses/03-evaluation-and-ml-fundamentals/16-loss-functions.md`](docs/10-concept-courses/03-evaluation-and-ml-fundamentals/16-loss-functions.md) | Loss functions |
 | `docs/10-概念课程/03-评测与ML基础/17-激活函数.md` | [`en/docs/10-concept-courses/03-evaluation-and-ml-fundamentals/17-activation-functions.md`](docs/10-concept-courses/03-evaluation-and-ml-fundamentals/17-activation-functions.md) | Activation functions |
 | `docs/10-概念课程/03-评测与ML基础/18-Batch-vs-Layer归一化.md` | [`en/docs/10-concept-courses/03-evaluation-and-ml-fundamentals/18-batch-vs-layer-normalization.md`](docs/10-concept-courses/03-evaluation-and-ml-fundamentals/18-batch-vs-layer-normalization.md) | Batch Normalization vs Layer Normalization |
-| `docs/10-概念课程/03-评测与ML基础/19-不平衡数据.md` | `en/docs/10-concept-courses/03-evaluation-and-ml-fundamentals/19-imbalanced-data.md` | not translated yet |
-| `docs/10-概念课程/03-评测与ML基础/20-神经网络基础感知机到MLP.md` | `en/docs/10-concept-courses/03-evaluation-and-ml-fundamentals/20-neural-network-basics-perceptron-to-mlp.md` | not translated yet |
-| `docs/10-概念课程/03-评测与ML基础/21-半监督与自训练.md` | `en/docs/10-concept-courses/03-evaluation-and-ml-fundamentals/21-semi-supervised-and-self-training.md` | not translated yet |
-| `docs/10-概念课程/03-评测与ML基础/22-凸与非凸优化.md` | `en/docs/10-concept-courses/03-evaluation-and-ml-fundamentals/22-convex-and-non-convex-optimization.md` | not translated yet |
-| `docs/10-概念课程/03-评测与ML基础/23-计算机视觉分类检测分割.md` | `en/docs/10-concept-courses/03-evaluation-and-ml-fundamentals/23-computer-vision-classification-detection-segmentation.md` | not translated yet |
-| `docs/10-概念课程/03-评测与ML基础/24-忠实度vs答案相关性.md` | `en/docs/10-concept-courses/03-evaluation-and-ml-fundamentals/24-faithfulness-vs-answer-relevance.md` | not translated yet |
-| `docs/10-概念课程/03-评测与ML基础/README.md` | `en/docs/10-concept-courses/03-evaluation-and-ml-fundamentals/README.md` | not translated yet |
+| `docs/10-概念课程/03-评测与ML基础/19-不平衡数据.md` | [`en/docs/10-concept-courses/03-evaluation-and-ml-fundamentals/19-imbalanced-data.md`](docs/10-concept-courses/03-evaluation-and-ml-fundamentals/19-imbalanced-data.md) | Imbalanced data |
+| `docs/10-概念课程/03-评测与ML基础/20-神经网络基础感知机到MLP.md` | [`en/docs/10-concept-courses/03-evaluation-and-ml-fundamentals/20-neural-network-basics-perceptron-to-mlp.md`](docs/10-concept-courses/03-evaluation-and-ml-fundamentals/20-neural-network-basics-perceptron-to-mlp.md) | Neural network basics: from the perceptron to MLP |
+| `docs/10-概念课程/03-评测与ML基础/21-半监督与自训练.md` | [`en/docs/10-concept-courses/03-evaluation-and-ml-fundamentals/21-semi-supervised-and-self-training.md`](docs/10-concept-courses/03-evaluation-and-ml-fundamentals/21-semi-supervised-and-self-training.md) | Semi-supervised learning and self-training |
+| `docs/10-概念课程/03-评测与ML基础/22-凸与非凸优化.md` | [`en/docs/10-concept-courses/03-evaluation-and-ml-fundamentals/22-convex-and-non-convex-optimization.md`](docs/10-concept-courses/03-evaluation-and-ml-fundamentals/22-convex-and-non-convex-optimization.md) | Convex and non-convex optimization |
+| `docs/10-概念课程/03-评测与ML基础/23-计算机视觉分类检测分割.md` | [`en/docs/10-concept-courses/03-evaluation-and-ml-fundamentals/23-computer-vision-classification-detection-segmentation.md`](docs/10-concept-courses/03-evaluation-and-ml-fundamentals/23-computer-vision-classification-detection-segmentation.md) | Computer vision: classification, detection, segmentation |
+| `docs/10-概念课程/03-评测与ML基础/24-忠实度vs答案相关性.md` | [`en/docs/10-concept-courses/03-evaluation-and-ml-fundamentals/24-faithfulness-vs-answer-relevance.md`](docs/10-concept-courses/03-evaluation-and-ml-fundamentals/24-faithfulness-vs-answer-relevance.md) | Faithfulness vs answer relevancy |
+| `docs/10-概念课程/03-评测与ML基础/README.md` | [`en/docs/10-concept-courses/03-evaluation-and-ml-fundamentals/README.md`](docs/10-concept-courses/03-evaluation-and-ml-fundamentals/README.md) | 03 · Evaluation and ML fundamentals |
 | `docs/10-概念课程/04-生产系统设计/01-从POC到生产.md` | [`en/docs/10-concept-courses/04-production-system-design/01-from-poc-to-production.md`](docs/10-concept-courses/04-production-system-design/01-from-poc-to-production.md) | From POC to production |
 | `docs/10-概念课程/04-生产系统设计/02-AI成本与单位经济.md` | [`en/docs/10-concept-courses/04-production-system-design/02-ai-cost-and-unit-economics.md`](docs/10-concept-courses/04-production-system-design/02-ai-cost-and-unit-economics.md) | AI cost and unit economics |
 | `docs/10-概念课程/04-生产系统设计/03-重试指数退避与抖动.md` | [`en/docs/10-concept-courses/04-production-system-design/03-retry-exponential-backoff-and-jitter.md`](docs/10-concept-courses/04-production-system-design/03-retry-exponential-backoff-and-jitter.md) | Retries, exponential backoff, and jitter |

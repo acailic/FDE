@@ -250,7 +250,7 @@
 * [总索引 (pending)](/docs/10-概念课程/README.md)
 * [LLM and GenAI fundamentals (concept course)](/en/docs/10-concept-courses/01-llm-and-genai-fundamentals/README.md)
 * [02 · Retrieval and Agent concept course](/en/docs/10-concept-courses/02-retrieval-and-agents/README.md)
-* [03 评测与 ML 基础 (pending)](/docs/10-概念课程/03-评测与ML基础/README.md)
+* [03 · Evaluation and ML fundamentals](/en/docs/10-concept-courses/03-evaluation-and-ml-fundamentals/README.md)
 * [04 生产系统设计 (pending)](/docs/10-概念课程/04-生产系统设计/README.md)
 * [05 MLOps 与生命周期 (pending)](/docs/10-概念课程/05-MLOps与生命周期/README.md)
 * [06 ML 基础设施与 Serving (pending)](/docs/10-概念课程/06-ML基础设施与Serving/README.md)
