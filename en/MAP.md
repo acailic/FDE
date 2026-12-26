@@ -26,7 +26,7 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/09-面试题/4.生产系统设计` | 12 | 12 |
 | `docs/09-面试题/README.md` | 1 | 1 |
 | `docs/10-概念课程/01-LLM与GenAI基础` | 33 | 27 |
-| `docs/10-概念课程/02-检索与Agent` | 33 | 0 |
+| `docs/10-概念课程/02-检索与Agent` | 33 | 6 |
 | `docs/10-概念课程/03-评测与ML基础` | 25 | 0 |
 | `docs/10-概念课程/04-生产系统设计` | 21 | 0 |
 | `docs/10-概念课程/05-MLOps与生命周期` | 8 | 0 |
@@ -38,7 +38,7 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/10-概念课程/11-后端开发第一性原理` | 32 | 0 |
 | `docs/10-概念课程/README.md` | 1 | 0 |
 | `docs/templates` | 9 | 9 |
-| **Total** | **417** | **228** |
+| **Total** | **417** | **234** |
 
 ## File map
 
@@ -269,12 +269,12 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/10-概念课程/01-LLM与GenAI基础/31-System-One决策模型Jev.md` | [`en/docs/10-concept-courses/01-llm-and-genai-fundamentals/31-system-one-decision-model-jev.md`](docs/10-concept-courses/01-llm-and-genai-fundamentals/31-system-one-decision-model-jev.md) | The System One decision model (Jev) |
 | `docs/10-概念课程/01-LLM与GenAI基础/README.md` | [`en/docs/10-concept-courses/01-llm-and-genai-fundamentals/README.md`](docs/10-concept-courses/01-llm-and-genai-fundamentals/README.md) | LLM and GenAI fundamentals (concept course) |
 | `docs/10-概念课程/01-LLM与GenAI基础/agent-harness图册.md` | [`en/docs/10-concept-courses/01-llm-and-genai-fundamentals/agent-harness-diagrams.md`](docs/10-concept-courses/01-llm-and-genai-fundamentals/agent-harness-diagrams.md) | 33 · Agent Harness diagram catalog (complete) |
-| `docs/10-概念课程/02-检索与Agent/01-RAG检索增强生成.md` | `en/docs/10-concept-courses/02-retrieval-and-agents/01-rag-retrieval-augmented-generation.md` | not translated yet |
-| `docs/10-概念课程/02-检索与Agent/02-向量数据库.md` | `en/docs/10-concept-courses/02-retrieval-and-agents/02-vector-databases.md` | not translated yet |
-| `docs/10-概念课程/02-检索与Agent/03-混合检索Hybrid-Search.md` | `en/docs/10-concept-courses/02-retrieval-and-agents/03-hybrid-search.md` | not translated yet |
-| `docs/10-概念课程/02-检索与Agent/04-切块策略Chunking.md` | `en/docs/10-concept-courses/02-retrieval-and-agents/04-chunking-strategies.md` | not translated yet |
-| `docs/10-概念课程/02-检索与Agent/05-重排与两阶段检索.md` | `en/docs/10-concept-courses/02-retrieval-and-agents/05-rerank-and-two-stage-retrieval.md` | not translated yet |
-| `docs/10-概念课程/02-检索与Agent/06-ANN近似最近邻.md` | `en/docs/10-concept-courses/02-retrieval-and-agents/06-ann-approximate-nearest-neighbor.md` | not translated yet |
+| `docs/10-概念课程/02-检索与Agent/01-RAG检索增强生成.md` | [`en/docs/10-concept-courses/02-retrieval-and-agents/01-rag-retrieval-augmented-generation.md`](docs/10-concept-courses/02-retrieval-and-agents/01-rag-retrieval-augmented-generation.md) | 01 · RAG (Retrieval-Augmented Generation) |
+| `docs/10-概念课程/02-检索与Agent/02-向量数据库.md` | [`en/docs/10-concept-courses/02-retrieval-and-agents/02-vector-databases.md`](docs/10-concept-courses/02-retrieval-and-agents/02-vector-databases.md) | 02 · Vector database |
+| `docs/10-概念课程/02-检索与Agent/03-混合检索Hybrid-Search.md` | [`en/docs/10-concept-courses/02-retrieval-and-agents/03-hybrid-search.md`](docs/10-concept-courses/02-retrieval-and-agents/03-hybrid-search.md) | 03 · Hybrid search |
+| `docs/10-概念课程/02-检索与Agent/04-切块策略Chunking.md` | [`en/docs/10-concept-courses/02-retrieval-and-agents/04-chunking-strategies.md`](docs/10-concept-courses/02-retrieval-and-agents/04-chunking-strategies.md) | 04 · Chunking strategies |
+| `docs/10-概念课程/02-检索与Agent/05-重排与两阶段检索.md` | [`en/docs/10-concept-courses/02-retrieval-and-agents/05-rerank-and-two-stage-retrieval.md`](docs/10-concept-courses/02-retrieval-and-agents/05-rerank-and-two-stage-retrieval.md) | 05 · Rerank and two-stage retrieval |
+| `docs/10-概念课程/02-检索与Agent/06-ANN近似最近邻.md` | [`en/docs/10-concept-courses/02-retrieval-and-agents/06-ann-approximate-nearest-neighbor.md`](docs/10-concept-courses/02-retrieval-and-agents/06-ann-approximate-nearest-neighbor.md) | 06 · ANN (Approximate Nearest Neighbor) |
 | `docs/10-概念课程/02-检索与Agent/07-AI-Agent与工具使用.md` | `en/docs/10-concept-courses/02-retrieval-and-agents/07-ai-agents-and-tool-use.md` | not translated yet |
 | `docs/10-概念课程/02-检索与Agent/08-工具与函数调用.md` | `en/docs/10-concept-courses/02-retrieval-and-agents/08-tools-and-function-calling.md` | not translated yet |
 | `docs/10-概念课程/02-检索与Agent/09-多Agent编排.md` | `en/docs/10-concept-courses/02-retrieval-and-agents/09-multi-agent-orchestration.md` | not translated yet |
