@@ -26,7 +26,7 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/09-面试题/4.生产系统设计` | 12 | 12 |
 | `docs/09-面试题/README.md` | 1 | 1 |
 | `docs/10-概念课程/01-LLM与GenAI基础` | 33 | 33 |
-| `docs/10-概念课程/02-检索与Agent` | 33 | 6 |
+| `docs/10-概念课程/02-检索与Agent` | 33 | 12 |
 | `docs/10-概念课程/03-评测与ML基础` | 25 | 0 |
 | `docs/10-概念课程/04-生产系统设计` | 21 | 0 |
 | `docs/10-概念课程/05-MLOps与生命周期` | 8 | 0 |
@@ -38,7 +38,7 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/10-概念课程/11-后端开发第一性原理` | 32 | 0 |
 | `docs/10-概念课程/README.md` | 1 | 0 |
 | `docs/templates` | 9 | 9 |
-| **Total** | **417** | **240** |
+| **Total** | **417** | **246** |
 
 ## File map
 
@@ -275,12 +275,12 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/10-概念课程/02-检索与Agent/04-切块策略Chunking.md` | [`en/docs/10-concept-courses/02-retrieval-and-agents/04-chunking-strategies.md`](docs/10-concept-courses/02-retrieval-and-agents/04-chunking-strategies.md) | 04 · Chunking strategies |
 | `docs/10-概念课程/02-检索与Agent/05-重排与两阶段检索.md` | [`en/docs/10-concept-courses/02-retrieval-and-agents/05-rerank-and-two-stage-retrieval.md`](docs/10-concept-courses/02-retrieval-and-agents/05-rerank-and-two-stage-retrieval.md) | 05 · Rerank and two-stage retrieval |
 | `docs/10-概念课程/02-检索与Agent/06-ANN近似最近邻.md` | [`en/docs/10-concept-courses/02-retrieval-and-agents/06-ann-approximate-nearest-neighbor.md`](docs/10-concept-courses/02-retrieval-and-agents/06-ann-approximate-nearest-neighbor.md) | 06 · ANN (Approximate Nearest Neighbor) |
-| `docs/10-概念课程/02-检索与Agent/07-AI-Agent与工具使用.md` | `en/docs/10-concept-courses/02-retrieval-and-agents/07-ai-agents-and-tool-use.md` | not translated yet |
-| `docs/10-概念课程/02-检索与Agent/08-工具与函数调用.md` | `en/docs/10-concept-courses/02-retrieval-and-agents/08-tools-and-function-calling.md` | not translated yet |
-| `docs/10-概念课程/02-检索与Agent/09-多Agent编排.md` | `en/docs/10-concept-courses/02-retrieval-and-agents/09-multi-agent-orchestration.md` | not translated yet |
-| `docs/10-概念课程/02-检索与Agent/10-Guardrails护栏.md` | `en/docs/10-concept-courses/02-retrieval-and-agents/10-guardrails.md` | not translated yet |
-| `docs/10-概念课程/02-检索与Agent/11-Agent记忆.md` | `en/docs/10-concept-courses/02-retrieval-and-agents/11-agent-memory.md` | not translated yet |
-| `docs/10-概念课程/02-检索与Agent/12-TF-IDF与BM25.md` | `en/docs/10-concept-courses/02-retrieval-and-agents/12-tf-idf-and-bm25.md` | not translated yet |
+| `docs/10-概念课程/02-检索与Agent/07-AI-Agent与工具使用.md` | [`en/docs/10-concept-courses/02-retrieval-and-agents/07-ai-agents-and-tool-use.md`](docs/10-concept-courses/02-retrieval-and-agents/07-ai-agents-and-tool-use.md) | 07 · AI agents and tool use |
+| `docs/10-概念课程/02-检索与Agent/08-工具与函数调用.md` | [`en/docs/10-concept-courses/02-retrieval-and-agents/08-tools-and-function-calling.md`](docs/10-concept-courses/02-retrieval-and-agents/08-tools-and-function-calling.md) | 08 · Tools and function calling |
+| `docs/10-概念课程/02-检索与Agent/09-多Agent编排.md` | [`en/docs/10-concept-courses/02-retrieval-and-agents/09-multi-agent-orchestration.md`](docs/10-concept-courses/02-retrieval-and-agents/09-multi-agent-orchestration.md) | 09 · Multi-agent orchestration |
+| `docs/10-概念课程/02-检索与Agent/10-Guardrails护栏.md` | [`en/docs/10-concept-courses/02-retrieval-and-agents/10-guardrails.md`](docs/10-concept-courses/02-retrieval-and-agents/10-guardrails.md) | 10 · Guardrails |
+| `docs/10-概念课程/02-检索与Agent/11-Agent记忆.md` | [`en/docs/10-concept-courses/02-retrieval-and-agents/11-agent-memory.md`](docs/10-concept-courses/02-retrieval-and-agents/11-agent-memory.md) | 11 · Agent memory |
+| `docs/10-概念课程/02-检索与Agent/12-TF-IDF与BM25.md` | [`en/docs/10-concept-courses/02-retrieval-and-agents/12-tf-idf-and-bm25.md`](docs/10-concept-courses/02-retrieval-and-agents/12-tf-idf-and-bm25.md) | 12 · TF-IDF and BM25 |
 | `docs/10-概念课程/02-检索与Agent/13-FDE-Agent上下文窗口管理.md` | `en/docs/10-concept-courses/02-retrieval-and-agents/13-fde-agent-context-window-management.md` | not translated yet |
 | `docs/10-概念课程/02-检索与Agent/14-MCP模型上下文协议.md` | `en/docs/10-concept-courses/02-retrieval-and-agents/14-mcp-model-context-protocol.md` | not translated yet |
 | `docs/10-概念课程/02-检索与Agent/15-Agent-vs-工作流-vs-单次调用.md` | `en/docs/10-concept-courses/02-retrieval-and-agents/15-agent-vs-workflow-vs-single-call.md` | not translated yet |
