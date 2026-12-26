@@ -92,7 +92,7 @@ A: You can, but the success criteria must include: over-cap fails, tampering fai
 ## Related notes in this knowledge base
 
 - Same directory: [20-bounded autonomy and human in the loop](./20-bounded-autonomy-and-hitl.md), [10-Guardrails](./10-guardrails.md), [26-A2A agent interoperability](./26-a2a-agent-interoperability.md), [14-MCP model context protocol](./14-mcp-model-context-protocol.md)  
-- Security: [IAM and least privilege](../../../../docs/10-概念课程/08-AI安全隐私与治理/12-IAM与最小权限.md), [Audit trails and traceability](../08-ai-security-privacy-and-governance/04-audit-trails-and-traceability.md)  
+- Security: [IAM and least privilege](../08-ai-security-privacy-and-governance/12-iam-and-least-privilege.md), [Audit trails and traceability](../08-ai-security-privacy-and-governance/04-audit-trails-and-traceability.md)  
 - [Agents and tool calling](../../03-ai-in-production/agents-and-tool-calling.md)
 
 ---
