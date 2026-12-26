@@ -181,7 +181,7 @@ When you need to dig into agent concepts, head to [Concept courses 10 · Retriev
 | Agent overview / tool calling | [07](../10-concept-courses/02-retrieval-and-agents/07-ai-agents-and-tool-use.md) · [08](../10-concept-courses/02-retrieval-and-agents/08-tools-and-function-calling.md) |
 | Workflow vs agent / ReAct | [15](../../../docs/10-概念课程/02-检索与Agent/15-Agent-vs-工作流-vs-单次调用.md) · [16](../../../docs/10-概念课程/02-检索与Agent/16-ReAct循环.md) |
 | Guardrails / HITL | [10](../10-concept-courses/02-retrieval-and-agents/10-guardrails.md) · [20](../../../docs/10-概念课程/02-检索与Agent/20-有界自主与人在回路.md) |
-| MCP / A2A / AG-UI | [14](../../../docs/10-概念课程/02-检索与Agent/14-MCP模型上下文协议.md) · [26](../../../docs/10-概念课程/02-检索与Agent/26-A2A智能体互操作.md) · [28](../../../docs/10-概念课程/02-检索与Agent/28-AG-UI协议.md) |
+| MCP / A2A / AG-UI | [14](../10-concept-courses/02-retrieval-and-agents/14-mcp-model-context-protocol.md) · [26](../../../docs/10-概念课程/02-检索与Agent/26-A2A智能体互操作.md) · [28](../../../docs/10-概念课程/02-检索与Agent/28-AG-UI协议.md) |
 | Trajectory evaluation | [17](../../../docs/10-概念课程/02-检索与Agent/17-Agent轨迹评测.md) |
 | Harness open-source comparison (Pi/Hermes/OpenClaw) | [32](../../../docs/10-概念课程/02-检索与Agent/32-Agent-Harness开源实践对照.md) (diagrams scattered across 07/08/09/11/13/16/23) |
 | Agent development experience (text overview) | [Agent development experience](./agent-development-experience.md) |
