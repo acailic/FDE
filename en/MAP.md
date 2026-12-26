@@ -18,9 +18,9 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/05-能力补强` | 10 | 10 |
 | `docs/06-行业案例` | 11 | 11 |
 | `docs/08-工具箱与清单` | 6 | 6 |
-| `docs/09-面试题/06-ML基础设施与Serving` | 20 | 6 |
+| `docs/09-面试题/06-ML基础设施与Serving` | 20 | 14 |
 | `docs/09-面试题/08-AI安全隐私与治理` | 20 | 0 |
-| `docs/09-面试题/1.LLM和AI基础` | 20 | 1 |
+| `docs/09-面试题/1.LLM和AI基础` | 20 | 6 |
 | `docs/09-面试题/10.客户面手艺` | 21 | 0 |
 | `docs/09-面试题/2.RAG和Agent系统` | 20 | 0 |
 | `docs/09-面试题/4.生产系统设计` | 12 | 0 |
@@ -38,7 +38,7 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/10-概念课程/11-后端开发第一性原理` | 32 | 0 |
 | `docs/10-概念课程/README.md` | 1 | 0 |
 | `docs/templates` | 9 | 9 |
-| **Total** | **417** | **96** |
+| **Total** | **417** | **109** |
 
 ## File map
 
@@ -134,14 +134,14 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/09-面试题/06-ML基础设施与Serving/18.ML基础设施经验.md` | `en/docs/09-interview-questions/6-ml-infrastructure-and-serving/18-ml-infrastructure-experience.md` | not translated yet |
 | `docs/09-面试题/06-ML基础设施与Serving/19.kvcache.md` | `en/docs/09-interview-questions/6-ml-infrastructure-and-serving/19-kv-cache.md` | not translated yet |
 | `docs/09-面试题/06-ML基础设施与Serving/2.梳理gpu的存储层次.md` | `en/docs/09-interview-questions/6-ml-infrastructure-and-serving/2-gpu-memory-hierarchy.md` | not translated yet |
-| `docs/09-面试题/06-ML基础设施与Serving/20.pagedAttention.md` | `en/docs/09-interview-questions/6-ml-infrastructure-and-serving/20-paged-attention.md` | not translated yet |
-| `docs/09-面试题/06-ML基础设施与Serving/3.线程束分化.md` | `en/docs/09-interview-questions/6-ml-infrastructure-and-serving/3-warp-divergence.md` | not translated yet |
-| `docs/09-面试题/06-ML基础设施与Serving/4.内存合并访问和共享内存体冲突.md` | `en/docs/09-interview-questions/6-ml-infrastructure-and-serving/4-coalesced-access-and-bank-conflicts.md` | not translated yet |
-| `docs/09-面试题/06-ML基础设施与Serving/5.占用率权衡寄存器和共享内存.md` | `en/docs/09-interview-questions/6-ml-infrastructure-and-serving/5-occupancy-tradeoff-registers-shared-memory.md` | not translated yet |
-| `docs/09-面试题/06-ML基础设施与Serving/6.内存受限和计算受限.md` | `en/docs/09-interview-questions/6-ml-infrastructure-and-serving/6-memory-bound-vs-compute-bound.md` | not translated yet |
-| `docs/09-面试题/06-ML基础设施与Serving/7.GPU-payload.md` | `en/docs/09-interview-questions/6-ml-infrastructure-and-serving/7-gpu-payload.md` | not translated yet |
-| `docs/09-面试题/06-ML基础设施与Serving/8.TP-DP-PP.md` | `en/docs/09-interview-questions/6-ml-infrastructure-and-serving/8-tp-dp-pp.md` | not translated yet |
-| `docs/09-面试题/06-ML基础设施与Serving/9.Ring-All-Reduce.md` | `en/docs/09-interview-questions/6-ml-infrastructure-and-serving/9-ring-all-reduce.md` | not translated yet |
+| `docs/09-面试题/06-ML基础设施与Serving/20.pagedAttention.md` | [`en/docs/09-interview-questions/6-ml-infrastructure-and-serving/20-paged-attention.md`](docs/09-interview-questions/6-ml-infrastructure-and-serving/20-paged-attention.md) | How does PagedAttention in vLLM work, and what problem does it actually solve? |
+| `docs/09-面试题/06-ML基础设施与Serving/3.线程束分化.md` | [`en/docs/09-interview-questions/6-ml-infrastructure-and-serving/3-warp-divergence.md`](docs/09-interview-questions/6-ml-infrastructure-and-serving/3-warp-divergence.md) | What is warp divergence, and why does it hurt performance? |
+| `docs/09-面试题/06-ML基础设施与Serving/4.内存合并访问和共享内存体冲突.md` | [`en/docs/09-interview-questions/6-ml-infrastructure-and-serving/4-coalesced-access-and-bank-conflicts.md`](docs/09-interview-questions/6-ml-infrastructure-and-serving/4-coalesced-access-and-bank-conflicts.md) | Explain memory coalescing and shared-memory bank conflicts. If a CUDA kernel has both pro… |
+| `docs/09-面试题/06-ML基础设施与Serving/5.占用率权衡寄存器和共享内存.md` | [`en/docs/09-interview-questions/6-ml-infrastructure-and-serving/5-occupancy-tradeoff-registers-shared-memory.md`](docs/09-interview-questions/6-ml-infrastructure-and-serving/5-occupancy-tradeoff-registers-shared-memory.md) | What is occupancy? When choosing a block size, how do you trade it off against register a… |
+| `docs/09-面试题/06-ML基础设施与Serving/6.内存受限和计算受限.md` | [`en/docs/09-interview-questions/6-ml-infrastructure-and-serving/6-memory-bound-vs-compute-bound.md`](docs/09-interview-questions/6-ml-infrastructure-and-serving/6-memory-bound-vs-compute-bound.md) | How do you tell whether a kernel is **memory-bound** or **compute-bound**? |
+| `docs/09-面试题/06-ML基础设施与Serving/7.GPU-payload.md` | [`en/docs/09-interview-questions/6-ml-infrastructure-and-serving/7-gpu-payload.md`](docs/09-interview-questions/6-ml-infrastructure-and-serving/7-gpu-payload.md) | Have you worked on ML GPU workloads? |
+| `docs/09-面试题/06-ML基础设施与Serving/8.TP-DP-PP.md` | [`en/docs/09-interview-questions/6-ml-infrastructure-and-serving/8-tp-dp-pp.md`](docs/09-interview-questions/6-ml-infrastructure-and-serving/8-tp-dp-pp.md) | Compare data parallelism, tensor parallelism, and pipeline parallelism: when do you use e… |
+| `docs/09-面试题/06-ML基础设施与Serving/9.Ring-All-Reduce.md` | [`en/docs/09-interview-questions/6-ml-infrastructure-and-serving/9-ring-all-reduce.md`](docs/09-interview-questions/6-ml-infrastructure-and-serving/9-ring-all-reduce.md) | Ring All-Reduce: how it works, plus a derivation of its communication cost |
 | `docs/09-面试题/08-AI安全隐私与治理/1.直接提示注入和间接提示注入.md` | `en/docs/09-interview-questions/8-ai-security-privacy-and-governance/1-direct-and-indirect-prompt-injection.md` | not translated yet |
 | `docs/09-面试题/08-AI安全隐私与治理/10.工具投毒和提示注入.md` | `en/docs/09-interview-questions/8-ai-security-privacy-and-governance/10-tool-poisoning-and-prompt-injection.md` | not translated yet |
 | `docs/09-面试题/08-AI安全隐私与治理/11.对chatbot做红队测试.md` | `en/docs/09-interview-questions/8-ai-security-privacy-and-governance/11-red-teaming-a-chatbot.md` | not translated yet |
@@ -163,11 +163,11 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/09-面试题/08-AI安全隐私与治理/8.防御提示词泄漏.md` | `en/docs/09-interview-questions/8-ai-security-privacy-and-governance/8-defending-against-prompt-leaks.md` | not translated yet |
 | `docs/09-面试题/08-AI安全隐私与治理/9.rag投毒攻击.md` | `en/docs/09-interview-questions/8-ai-security-privacy-and-governance/9-rag-poisoning-attacks.md` | not translated yet |
 | `docs/09-面试题/1.LLM和AI基础/1.什么是上下文窗口.md` | [`en/docs/09-interview-questions/1-llm-and-ai-fundamentals/1-what-is-a-context-window.md`](docs/09-interview-questions/1-llm-and-ai-fundamentals/1-what-is-a-context-window.md) | What is a context window? What are its practical limitations in production? |
-| `docs/09-面试题/1.LLM和AI基础/10.分类器精确率和召回率选择.md` | `en/docs/09-interview-questions/1-llm-and-ai-fundamentals/10-classifier-precision-vs-recall.md` | not translated yet |
-| `docs/09-面试题/1.LLM和AI基础/11.prompt-rag微调选择.md` | `en/docs/09-interview-questions/1-llm-and-ai-fundamentals/11-prompt-vs-rag-vs-fine-tuning.md` | not translated yet |
-| `docs/09-面试题/1.LLM和AI基础/12.超出上下文窗口.md` | `en/docs/09-interview-questions/1-llm-and-ai-fundamentals/12-exceeding-the-context-window.md` | not translated yet |
-| `docs/09-面试题/1.LLM和AI基础/13.rag搜索准确性.md` | `en/docs/09-interview-questions/1-llm-and-ai-fundamentals/13-rag-search-accuracy.md` | not translated yet |
-| `docs/09-面试题/1.LLM和AI基础/14.幻觉缓解方案.md` | `en/docs/09-interview-questions/1-llm-and-ai-fundamentals/14-hallucination-mitigation.md` | not translated yet |
+| `docs/09-面试题/1.LLM和AI基础/10.分类器精确率和召回率选择.md` | [`en/docs/09-interview-questions/1-llm-and-ai-fundamentals/10-classifier-precision-vs-recall.md`](docs/09-interview-questions/1-llm-and-ai-fundamentals/10-classifier-precision-vs-recall.md) | You are building a classifier to flag risky contract clauses. Should you optimize precisi… |
+| `docs/09-面试题/1.LLM和AI基础/11.prompt-rag微调选择.md` | [`en/docs/09-interview-questions/1-llm-and-ai-fundamentals/11-prompt-vs-rag-vs-fine-tuning.md`](docs/09-interview-questions/1-llm-and-ai-fundamentals/11-prompt-vs-rag-vs-fine-tuning.md) | The client wants the model to “know our documents”: prompt engineering, RAG, or fine-tuni… |
+| `docs/09-面试题/1.LLM和AI基础/12.超出上下文窗口.md` | [`en/docs/09-interview-questions/1-llm-and-ai-fundamentals/12-exceeding-the-context-window.md`](docs/09-interview-questions/1-llm-and-ai-fundamentals/12-exceeding-the-context-window.md) | Your prompt plus the retrieved documents exceed the context window. What options do you h… |
+| `docs/09-面试题/1.LLM和AI基础/13.rag搜索准确性.md` | [`en/docs/09-interview-questions/1-llm-and-ai-fundamentals/13-rag-search-accuracy.md`](docs/09-interview-questions/1-llm-and-ai-fundamentals/13-rag-search-accuracy.md) | Why does vector search return “relevant but wrong” results? How do you fix it? |
+| `docs/09-面试题/1.LLM和AI基础/14.幻觉缓解方案.md` | [`en/docs/09-interview-questions/1-llm-and-ai-fundamentals/14-hallucination-mitigation.md`](docs/09-interview-questions/1-llm-and-ai-fundamentals/14-hallucination-mitigation.md) | Give me three concrete hallucination mitigation techniques and the cost of each |
 | `docs/09-面试题/1.LLM和AI基础/15.微调何时优于少样本提示.md` | `en/docs/09-interview-questions/1-llm-and-ai-fundamentals/15-when-fine-tuning-beats-few-shot.md` | not translated yet |
 | `docs/09-面试题/1.LLM和AI基础/16.rag系统上下文组装.md` | `en/docs/09-interview-questions/1-llm-and-ai-fundamentals/16-rag-context-assembly.md` | not translated yet |
 | `docs/09-面试题/1.LLM和AI基础/17.工具调用失败.md` | `en/docs/09-interview-questions/1-llm-and-ai-fundamentals/17-tool-calling-failures.md` | not translated yet |
