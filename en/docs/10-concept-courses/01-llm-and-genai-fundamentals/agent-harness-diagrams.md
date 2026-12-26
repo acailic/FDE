@@ -2,7 +2,7 @@
 # 33 · Agent Harness diagram catalog (complete)
 
 > This page collects all **62** Agent Harness diagrams, stored in [`docs/assets/agent-harness/`](../../../../docs/assets/agent-harness/) (URL-safe slugs).
-> Original Chinese file names are noted under each diagram, and also in [`catalog.json`](../../../../docs/assets/agent-harness/catalog.json) in the same directory.
+> Original Chinese file names are noted under each diagram, and also in [`catalog.json`](https://github.com/VanGong1999/FDE/blob/main/docs/assets/agent-harness/catalog.json) in the same directory.
 
 Companion text: [Agent Harness open-source practice comparison](../../../../docs/10-概念课程/01-LLM与GenAI基础/32-Agent-Harness开源实践对照.md)
 
