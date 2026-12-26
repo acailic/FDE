@@ -252,7 +252,7 @@
 * [02 · Retrieval and Agent concept course](/en/docs/10-concept-courses/02-retrieval-and-agents/README.md)
 * [03 · Evaluation and ML fundamentals](/en/docs/10-concept-courses/03-evaluation-and-ml-fundamentals/README.md)
 * [04 · Production system design](/en/docs/10-concept-courses/04-production-system-design/README.md)
-* [05 MLOps 与生命周期 (pending)](/docs/10-概念课程/05-MLOps与生命周期/README.md)
+* [05 · MLOps and the lifecycle](/en/docs/10-concept-courses/05-mlops-and-lifecycle/README.md)
 * [06 ML 基础设施与 Serving (pending)](/docs/10-概念课程/06-ML基础设施与Serving/README.md)
 * [07 数据与 SQL 工程 (pending)](/docs/10-概念课程/07-数据与SQL工程/README.md)
 * [08 AI 安全隐私与治理 (pending)](/docs/10-概念课程/08-AI安全隐私与治理/README.md)

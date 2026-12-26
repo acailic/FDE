@@ -29,7 +29,7 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/10-概念课程/02-检索与Agent` | 33 | 33 |
 | `docs/10-概念课程/03-评测与ML基础` | 25 | 25 |
 | `docs/10-概念课程/04-生产系统设计` | 21 | 21 |
-| `docs/10-概念课程/05-MLOps与生命周期` | 8 | 0 |
+| `docs/10-概念课程/05-MLOps与生命周期` | 8 | 8 |
 | `docs/10-概念课程/06-ML基础设施与Serving` | 11 | 0 |
 | `docs/10-概念课程/07-数据与SQL工程` | 15 | 0 |
 | `docs/10-概念课程/08-AI安全隐私与治理` | 17 | 0 |
@@ -38,7 +38,7 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/10-概念课程/11-后端开发第一性原理` | 32 | 0 |
 | `docs/10-概念课程/README.md` | 1 | 0 |
 | `docs/templates` | 9 | 9 |
-| **Total** | **417** | **313** |
+| **Total** | **417** | **321** |
 
 ## File map
 
@@ -348,14 +348,14 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/10-概念课程/04-生产系统设计/19-企业AI参考架构.md` | [`en/docs/10-concept-courses/04-production-system-design/19-enterprise-ai-reference-architecture.md`](docs/10-concept-courses/04-production-system-design/19-enterprise-ai-reference-architecture.md) | Enterprise AI reference architecture |
 | `docs/10-概念课程/04-生产系统设计/20-SLO-SLI与错误预算.md` | [`en/docs/10-concept-courses/04-production-system-design/20-slo-sli-and-error-budgets.md`](docs/10-concept-courses/04-production-system-design/20-slo-sli-and-error-budgets.md) | SLO / SLI and error budgets |
 | `docs/10-概念课程/04-生产系统设计/README.md` | [`en/docs/10-concept-courses/04-production-system-design/README.md`](docs/10-concept-courses/04-production-system-design/README.md) | 04 · Production system design |
-| `docs/10-概念课程/05-MLOps与生命周期/01-数据漂移与概念漂移.md` | `en/docs/10-concept-courses/05-mlops-and-lifecycle/01-data-drift-and-concept-drift.md` | not translated yet |
-| `docs/10-概念课程/05-MLOps与生命周期/02-模型注册与晋级.md` | `en/docs/10-concept-courses/05-mlops-and-lifecycle/02-model-registry-and-promotion.md` | not translated yet |
-| `docs/10-概念课程/05-MLOps与生命周期/03-模型CI-CD.md` | `en/docs/10-concept-courses/05-mlops-and-lifecycle/03-model-ci-cd.md` | not translated yet |
-| `docs/10-概念课程/05-MLOps与生命周期/04-模型监控.md` | `en/docs/10-concept-courses/05-mlops-and-lifecycle/04-model-monitoring.md` | not translated yet |
-| `docs/10-概念课程/05-MLOps与生命周期/05-特征商店Feature-Stores.md` | `en/docs/10-concept-courses/05-mlops-and-lifecycle/05-feature-stores.md` | not translated yet |
-| `docs/10-概念课程/05-MLOps与生命周期/06-模型版本与迁移.md` | `en/docs/10-concept-courses/05-mlops-and-lifecycle/06-model-versioning-and-migration.md` | not translated yet |
-| `docs/10-概念课程/05-MLOps与生命周期/07-Eval回归套件与CI门禁.md` | `en/docs/10-concept-courses/05-mlops-and-lifecycle/07-eval-regression-suites-and-ci-gates.md` | not translated yet |
-| `docs/10-概念课程/05-MLOps与生命周期/README.md` | `en/docs/10-concept-courses/05-mlops-and-lifecycle/README.md` | not translated yet |
+| `docs/10-概念课程/05-MLOps与生命周期/01-数据漂移与概念漂移.md` | [`en/docs/10-concept-courses/05-mlops-and-lifecycle/01-data-drift-and-concept-drift.md`](docs/10-concept-courses/05-mlops-and-lifecycle/01-data-drift-and-concept-drift.md) | Data drift and concept drift |
+| `docs/10-概念课程/05-MLOps与生命周期/02-模型注册与晋级.md` | [`en/docs/10-concept-courses/05-mlops-and-lifecycle/02-model-registry-and-promotion.md`](docs/10-concept-courses/05-mlops-and-lifecycle/02-model-registry-and-promotion.md) | Model registry and promotion |
+| `docs/10-概念课程/05-MLOps与生命周期/03-模型CI-CD.md` | [`en/docs/10-concept-courses/05-mlops-and-lifecycle/03-model-ci-cd.md`](docs/10-concept-courses/05-mlops-and-lifecycle/03-model-ci-cd.md) | Model CI/CD |
+| `docs/10-概念课程/05-MLOps与生命周期/04-模型监控.md` | [`en/docs/10-concept-courses/05-mlops-and-lifecycle/04-model-monitoring.md`](docs/10-concept-courses/05-mlops-and-lifecycle/04-model-monitoring.md) | Model monitoring |
+| `docs/10-概念课程/05-MLOps与生命周期/05-特征商店Feature-Stores.md` | [`en/docs/10-concept-courses/05-mlops-and-lifecycle/05-feature-stores.md`](docs/10-concept-courses/05-mlops-and-lifecycle/05-feature-stores.md) | Feature stores |
+| `docs/10-概念课程/05-MLOps与生命周期/06-模型版本与迁移.md` | [`en/docs/10-concept-courses/05-mlops-and-lifecycle/06-model-versioning-and-migration.md`](docs/10-concept-courses/05-mlops-and-lifecycle/06-model-versioning-and-migration.md) | Model versioning and migration (vendor model generations) |
+| `docs/10-概念课程/05-MLOps与生命周期/07-Eval回归套件与CI门禁.md` | [`en/docs/10-concept-courses/05-mlops-and-lifecycle/07-eval-regression-suites-and-ci-gates.md`](docs/10-concept-courses/05-mlops-and-lifecycle/07-eval-regression-suites-and-ci-gates.md) | Eval regression suites and CI gates |
+| `docs/10-概念课程/05-MLOps与生命周期/README.md` | [`en/docs/10-concept-courses/05-mlops-and-lifecycle/README.md`](docs/10-concept-courses/05-mlops-and-lifecycle/README.md) | 05 · MLOps and the lifecycle |
 | `docs/10-概念课程/06-ML基础设施与Serving/01-GPU显存与VRAM.md` | `en/docs/10-concept-courses/06-ml-infrastructure-and-serving/01-gpu-memory-and-vram.md` | not translated yet |
 | `docs/10-概念课程/06-ML基础设施与Serving/02-量化Quantization.md` | `en/docs/10-concept-courses/06-ml-infrastructure-and-serving/02-quantization.md` | not translated yet |
 | `docs/10-概念课程/06-ML基础设施与Serving/03-知识蒸馏Distillation.md` | `en/docs/10-concept-courses/06-ml-infrastructure-and-serving/03-knowledge-distillation.md` | not translated yet |
