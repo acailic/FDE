@@ -31,14 +31,14 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/10-概念课程/04-生产系统设计` | 21 | 21 |
 | `docs/10-概念课程/05-MLOps与生命周期` | 8 | 8 |
 | `docs/10-概念课程/06-ML基础设施与Serving` | 11 | 11 |
-| `docs/10-概念课程/07-数据与SQL工程` | 15 | 9 |
+| `docs/10-概念课程/07-数据与SQL工程` | 15 | 15 |
 | `docs/10-概念课程/08-AI安全隐私与治理` | 17 | 6 |
 | `docs/10-概念课程/09-编码与工程手艺` | 11 | 0 |
 | `docs/10-概念课程/10-客户面手艺` | 9 | 0 |
 | `docs/10-概念课程/11-后端开发第一性原理` | 32 | 0 |
 | `docs/10-概念课程/README.md` | 1 | 0 |
 | `docs/templates` | 9 | 9 |
-| **Total** | **417** | **347** |
+| **Total** | **417** | **353** |
 
 ## File map
 
@@ -367,12 +367,12 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/10-概念课程/06-ML基础设施与Serving/09-GPU架构与执行模型.md` | [`en/docs/10-concept-courses/06-ml-infrastructure-and-serving/09-gpu-architecture-and-execution-model.md`](docs/10-concept-courses/06-ml-infrastructure-and-serving/09-gpu-architecture-and-execution-model.md) | GPU architecture and execution model |
 | `docs/10-概念课程/06-ML基础设施与Serving/10-吵闹邻居与KV公平份额.md` | [`en/docs/10-concept-courses/06-ml-infrastructure-and-serving/10-noisy-neighbor-and-kv-fair-share.md`](docs/10-concept-courses/06-ml-infrastructure-and-serving/10-noisy-neighbor-and-kv-fair-share.md) | Noisy neighbors and the KV fair share |
 | `docs/10-概念课程/06-ML基础设施与Serving/README.md` | [`en/docs/10-concept-courses/06-ml-infrastructure-and-serving/README.md`](docs/10-concept-courses/06-ml-infrastructure-and-serving/README.md) | 06 · ML infrastructure and Serving |
-| `docs/10-概念课程/07-数据与SQL工程/01-SQL窗口函数.md` | `en/docs/10-concept-courses/07-data-and-sql-engineering/01-sql-window-functions.md` | not translated yet |
-| `docs/10-概念课程/07-数据与SQL工程/02-数据质量与校验.md` | `en/docs/10-concept-courses/07-data-and-sql-engineering/02-data-quality-and-validation.md` | not translated yet |
-| `docs/10-概念课程/07-数据与SQL工程/03-幂等数据管道.md` | `en/docs/10-concept-courses/07-data-and-sql-engineering/03-idempotent-data-pipeline.md` | not translated yet |
-| `docs/10-概念课程/07-数据与SQL工程/04-ETL-vs-ELT.md` | `en/docs/10-concept-courses/07-data-and-sql-engineering/04-etl-vs-elt.md` | not translated yet |
-| `docs/10-概念课程/07-数据与SQL工程/05-查询优化与执行计划.md` | `en/docs/10-concept-courses/07-data-and-sql-engineering/05-query-optimization-and-execution-plans.md` | not translated yet |
-| `docs/10-概念课程/07-数据与SQL工程/06-CDC变更数据捕获.md` | `en/docs/10-concept-courses/07-data-and-sql-engineering/06-cdc-change-data-capture.md` | not translated yet |
+| `docs/10-概念课程/07-数据与SQL工程/01-SQL窗口函数.md` | [`en/docs/10-concept-courses/07-data-and-sql-engineering/01-sql-window-functions.md`](docs/10-concept-courses/07-data-and-sql-engineering/01-sql-window-functions.md) | SQL window functions |
+| `docs/10-概念课程/07-数据与SQL工程/02-数据质量与校验.md` | [`en/docs/10-concept-courses/07-data-and-sql-engineering/02-data-quality-and-validation.md`](docs/10-concept-courses/07-data-and-sql-engineering/02-data-quality-and-validation.md) | Data quality and validation |
+| `docs/10-概念课程/07-数据与SQL工程/03-幂等数据管道.md` | [`en/docs/10-concept-courses/07-data-and-sql-engineering/03-idempotent-data-pipeline.md`](docs/10-concept-courses/07-data-and-sql-engineering/03-idempotent-data-pipeline.md) | Idempotent data pipelines |
+| `docs/10-概念课程/07-数据与SQL工程/04-ETL-vs-ELT.md` | [`en/docs/10-concept-courses/07-data-and-sql-engineering/04-etl-vs-elt.md`](docs/10-concept-courses/07-data-and-sql-engineering/04-etl-vs-elt.md) | ETL vs ELT |
+| `docs/10-概念课程/07-数据与SQL工程/05-查询优化与执行计划.md` | [`en/docs/10-concept-courses/07-data-and-sql-engineering/05-query-optimization-and-execution-plans.md`](docs/10-concept-courses/07-data-and-sql-engineering/05-query-optimization-and-execution-plans.md) | Query optimization and execution plans |
+| `docs/10-概念课程/07-数据与SQL工程/06-CDC变更数据捕获.md` | [`en/docs/10-concept-courses/07-data-and-sql-engineering/06-cdc-change-data-capture.md`](docs/10-concept-courses/07-data-and-sql-engineering/06-cdc-change-data-capture.md) | CDC: change data capture |
 | `docs/10-概念课程/07-数据与SQL工程/07-湖仓Delta与勋章架构.md` | [`en/docs/10-concept-courses/07-data-and-sql-engineering/07-lakehouse-delta-and-medallion-architecture.md`](docs/10-concept-courses/07-data-and-sql-engineering/07-lakehouse-delta-and-medallion-architecture.md) | Lakehouse, Delta, and the medallion architecture |
 | `docs/10-概念课程/07-数据与SQL工程/08-批处理vs流处理.md` | [`en/docs/10-concept-courses/07-data-and-sql-engineering/08-batch-vs-stream-processing.md`](docs/10-concept-courses/07-data-and-sql-engineering/08-batch-vs-stream-processing.md) | Batch vs streaming |
 | `docs/10-概念课程/07-数据与SQL工程/09-维度建模与SCD.md` | [`en/docs/10-concept-courses/07-data-and-sql-engineering/09-dimensional-modeling-and-scd.md`](docs/10-concept-courses/07-data-and-sql-engineering/09-dimensional-modeling-and-scd.md) | Dimensional modeling and SCD |
