@@ -100,7 +100,7 @@ Diagrams: [09](./09-multi-agent-orchestration.md), [23](./23-agent-frameworks-an
 | Loop compaction, token estimation, prompt assembly | [FDE agent context window management](./13-fde-agent-context-window-management.md) |
 | Sub-agents / recipes / fleets | [Multi-agent orchestration](./09-multi-agent-orchestration.md) |
 | MEMORY/USER, write authority, pruning | [Agent memory](./11-agent-memory.md) |
-| Gate + Jail + permission sets | [Agent sandbox and execution isolation](../../../../docs/10-概念课程/08-AI安全隐私与治理/16-Agent沙箱与执行隔离.md) |
+| Gate + Jail + permission sets | [Agent sandbox and execution isolation](../08-ai-security-privacy-and-governance/16-agent-sandboxing-and-execution-isolation.md) |
 | coat-check, disk persistence | [Agent frameworks and failure modes](./23-agent-frameworks-and-failure-modes.md) |
 
 ---
@@ -124,7 +124,7 @@ The sound bite: **compression keeps the summary, handoffs keep the goal, sub-age
 | OS Jail | Bounds the **blast radius** of whatever slips through |
 | Path Jail | `realpath` blocks directory traversal |
 
-The sound bite: the gate decides what gets through, the sandbox decides how bad it can get. Detail and diagrams in [16](../../../../docs/10-概念课程/08-AI安全隐私与治理/16-Agent沙箱与执行隔离.md).
+The sound bite: the gate decides what gets through, the sandbox decides how bad it can get. Detail and diagrams in [16](../08-ai-security-privacy-and-governance/16-agent-sandboxing-and-execution-isolation.md).
 
 ---
 

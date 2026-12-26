@@ -139,7 +139,7 @@ The model only sees name / description / schema; the implementation stays behind
 
 *The same tool in three execution locations: local / SSH / sandbox (the operations-slot abstraction)*
 
-For the security side — permission gates and sandboxing — see [agent sandboxing and execution isolation (note 16)](../../../../docs/10-概念课程/08-AI安全隐私与治理/16-Agent沙箱与执行隔离.md).
+For the security side — permission gates and sandboxing — see [agent sandboxing and execution isolation (note 16)](../08-ai-security-privacy-and-governance/16-agent-sandboxing-and-execution-isolation.md).
 
 
 ## References and sources
