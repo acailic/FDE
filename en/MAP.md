@@ -23,7 +23,7 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/09-面试题/1.LLM和AI基础` | 20 | 20 |
 | `docs/09-面试题/10.客户面手艺` | 21 | 21 |
 | `docs/09-面试题/2.RAG和Agent系统` | 20 | 14 |
-| `docs/09-面试题/4.生产系统设计` | 12 | 6 |
+| `docs/09-面试题/4.生产系统设计` | 12 | 12 |
 | `docs/09-面试题/README.md` | 1 | 1 |
 | `docs/10-概念课程/01-LLM与GenAI基础` | 33 | 1 |
 | `docs/10-概念课程/02-检索与Agent` | 33 | 0 |
@@ -38,7 +38,7 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/10-概念课程/11-后端开发第一性原理` | 32 | 0 |
 | `docs/10-概念课程/README.md` | 1 | 0 |
 | `docs/templates` | 9 | 9 |
-| **Total** | **417** | **190** |
+| **Total** | **417** | **196** |
 
 ## File map
 
@@ -229,12 +229,12 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/09-面试题/4.生产系统设计/12.为商品交易市场搜索设计排序学习.md` | [`en/docs/09-interview-questions/4-production-system-design/12-learning-to-rank-marketplace-search.md`](docs/09-interview-questions/4-production-system-design/12-learning-to-rank-marketplace-search.md) | Design learning-to-rank (LTR) for product/marketplace search |
 | `docs/09-面试题/4.生产系统设计/2.设计音乐推荐流.md` | [`en/docs/09-interview-questions/4-production-system-design/2-music-recommendation-feed.md`](docs/09-interview-questions/4-production-system-design/2-music-recommendation-feed.md) | Design a music recommendation system (Spotify-style) |
 | `docs/09-面试题/4.生产系统设计/3.为广告排序系统设计评估框架.md` | [`en/docs/09-interview-questions/4-production-system-design/3-ad-ranking-eval-framework.md`](docs/09-interview-questions/4-production-system-design/3-ad-ranking-eval-framework.md) | Design an evaluation framework for an ads ranking system |
-| `docs/09-面试题/4.生产系统设计/4.视频库预测观看时长.md` | `en/docs/09-interview-questions/4-production-system-design/4-predicting-video-watch-time.md` | not translated yet |
-| `docs/09-面试题/4.生产系统设计/5.实时检测和虚假账号.md` | `en/docs/09-interview-questions/4-production-system-design/5-real-time-fake-account-detection.md` | not translated yet |
-| `docs/09-面试题/4.生产系统设计/6.CTR与CVR预估系统设计.md` | `en/docs/09-interview-questions/4-production-system-design/6-ctr-and-cvr-prediction-system.md` | not translated yet |
-| `docs/09-面试题/4.生产系统设计/7.为导航设计ETA.md` | `en/docs/09-interview-questions/4-production-system-design/7-eta-design-for-navigation.md` | not translated yet |
-| `docs/09-面试题/4.生产系统设计/8.图像识别系统设计.md` | `en/docs/09-interview-questions/4-production-system-design/8-image-recognition-system-design.md` | not translated yet |
-| `docs/09-面试题/4.生产系统设计/9.搭建支付欺诈模型.md` | `en/docs/09-interview-questions/4-production-system-design/9-payment-fraud-model.md` | not translated yet |
+| `docs/09-面试题/4.生产系统设计/4.视频库预测观看时长.md` | [`en/docs/09-interview-questions/4-production-system-design/4-predicting-video-watch-time.md`](docs/09-interview-questions/4-production-system-design/4-predicting-video-watch-time.md) | How would you build a system to predict watch time over a video library (Netflix-style)? |
+| `docs/09-面试题/4.生产系统设计/5.实时检测和虚假账号.md` | [`en/docs/09-interview-questions/4-production-system-design/5-real-time-fake-account-detection.md`](docs/09-interview-questions/4-production-system-design/5-real-time-fake-account-detection.md) | Design a system that detects bot accounts and fake accounts in real time. |
+| `docs/09-面试题/4.生产系统设计/6.CTR与CVR预估系统设计.md` | [`en/docs/09-interview-questions/4-production-system-design/6-ctr-and-cvr-prediction-system.md`](docs/09-interview-questions/4-production-system-design/6-ctr-and-cvr-prediction-system.md) | Designing an ad click-through rate (CTR) and conversion rate (CVR) prediction system |
+| `docs/09-面试题/4.生产系统设计/7.为导航设计ETA.md` | [`en/docs/09-interview-questions/4-production-system-design/7-eta-design-for-navigation.md`](docs/09-interview-questions/4-production-system-design/7-eta-design-for-navigation.md) | Designing an ETA (estimated time of arrival) prediction system for a maps/navigation app |
+| `docs/09-面试题/4.生产系统设计/8.图像识别系统设计.md` | [`en/docs/09-interview-questions/4-production-system-design/8-image-recognition-system-design.md`](docs/09-interview-questions/4-production-system-design/8-image-recognition-system-design.md) | Designing a large-scale landmark/image recognition system |
+| `docs/09-面试题/4.生产系统设计/9.搭建支付欺诈模型.md` | [`en/docs/09-interview-questions/4-production-system-design/9-payment-fraud-model.md`](docs/09-interview-questions/4-production-system-design/9-payment-fraud-model.md) | Building a payment fraud detection model |
 | `docs/09-面试题/README.md` | [`en/docs/09-interview-questions/README.md`](docs/09-interview-questions/README.md) | 09 Interview questions |
 | `docs/10-概念课程/01-LLM与GenAI基础/01-Tokenization与Token.md` | `en/docs/10-concept-courses/01-llm-and-genai-fundamentals/01-tokenization-and-tokens.md` | not translated yet |
 | `docs/10-概念课程/01-LLM与GenAI基础/02-上下文窗口.md` | [`en/docs/10-concept-courses/01-llm-and-genai-fundamentals/02-context-window.md`](docs/10-concept-courses/01-llm-and-genai-fundamentals/02-context-window.md) | Context window |
