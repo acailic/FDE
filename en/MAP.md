@@ -27,7 +27,7 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/09-面试题/README.md` | 1 | 1 |
 | `docs/10-概念课程/01-LLM与GenAI基础` | 33 | 33 |
 | `docs/10-概念课程/02-检索与Agent` | 33 | 12 |
-| `docs/10-概念课程/03-评测与ML基础` | 25 | 0 |
+| `docs/10-概念课程/03-评测与ML基础` | 25 | 6 |
 | `docs/10-概念课程/04-生产系统设计` | 21 | 0 |
 | `docs/10-概念课程/05-MLOps与生命周期` | 8 | 0 |
 | `docs/10-概念课程/06-ML基础设施与Serving` | 11 | 0 |
@@ -38,7 +38,7 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/10-概念课程/11-后端开发第一性原理` | 32 | 0 |
 | `docs/10-概念课程/README.md` | 1 | 0 |
 | `docs/templates` | 9 | 9 |
-| **Total** | **417** | **246** |
+| **Total** | **417** | **252** |
 
 ## File map
 
@@ -314,12 +314,12 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/10-概念课程/03-评测与ML基础/10-AB-金丝雀-影子测试.md` | `en/docs/10-concept-courses/03-evaluation-and-ml-fundamentals/10-ab-canary-shadow-testing.md` | not translated yet |
 | `docs/10-概念课程/03-评测与ML基础/11-多臂老虎机Bandits.md` | `en/docs/10-concept-courses/03-evaluation-and-ml-fundamentals/11-multi-armed-bandits.md` | not translated yet |
 | `docs/10-概念课程/03-评测与ML基础/12-离线vs在线评测.md` | `en/docs/10-concept-courses/03-evaluation-and-ml-fundamentals/12-offline-vs-online-eval.md` | not translated yet |
-| `docs/10-概念课程/03-评测与ML基础/13-合成数据生成.md` | `en/docs/10-concept-courses/03-evaluation-and-ml-fundamentals/13-synthetic-data-generation.md` | not translated yet |
-| `docs/10-概念课程/03-评测与ML基础/14-Benchmark及其局限.md` | `en/docs/10-concept-courses/03-evaluation-and-ml-fundamentals/14-benchmarks-and-their-limits.md` | not translated yet |
-| `docs/10-概念课程/03-评测与ML基础/15-灾难性遗忘.md` | `en/docs/10-concept-courses/03-evaluation-and-ml-fundamentals/15-catastrophic-forgetting.md` | not translated yet |
-| `docs/10-概念课程/03-评测与ML基础/16-损失函数.md` | `en/docs/10-concept-courses/03-evaluation-and-ml-fundamentals/16-loss-functions.md` | not translated yet |
-| `docs/10-概念课程/03-评测与ML基础/17-激活函数.md` | `en/docs/10-concept-courses/03-evaluation-and-ml-fundamentals/17-activation-functions.md` | not translated yet |
-| `docs/10-概念课程/03-评测与ML基础/18-Batch-vs-Layer归一化.md` | `en/docs/10-concept-courses/03-evaluation-and-ml-fundamentals/18-batch-vs-layer-normalization.md` | not translated yet |
+| `docs/10-概念课程/03-评测与ML基础/13-合成数据生成.md` | [`en/docs/10-concept-courses/03-evaluation-and-ml-fundamentals/13-synthetic-data-generation.md`](docs/10-concept-courses/03-evaluation-and-ml-fundamentals/13-synthetic-data-generation.md) | Synthetic data generation |
+| `docs/10-概念课程/03-评测与ML基础/14-Benchmark及其局限.md` | [`en/docs/10-concept-courses/03-evaluation-and-ml-fundamentals/14-benchmarks-and-their-limits.md`](docs/10-concept-courses/03-evaluation-and-ml-fundamentals/14-benchmarks-and-their-limits.md) | Benchmarks and their limits |
+| `docs/10-概念课程/03-评测与ML基础/15-灾难性遗忘.md` | [`en/docs/10-concept-courses/03-evaluation-and-ml-fundamentals/15-catastrophic-forgetting.md`](docs/10-concept-courses/03-evaluation-and-ml-fundamentals/15-catastrophic-forgetting.md) | Catastrophic forgetting |
+| `docs/10-概念课程/03-评测与ML基础/16-损失函数.md` | [`en/docs/10-concept-courses/03-evaluation-and-ml-fundamentals/16-loss-functions.md`](docs/10-concept-courses/03-evaluation-and-ml-fundamentals/16-loss-functions.md) | Loss functions |
+| `docs/10-概念课程/03-评测与ML基础/17-激活函数.md` | [`en/docs/10-concept-courses/03-evaluation-and-ml-fundamentals/17-activation-functions.md`](docs/10-concept-courses/03-evaluation-and-ml-fundamentals/17-activation-functions.md) | Activation functions |
+| `docs/10-概念课程/03-评测与ML基础/18-Batch-vs-Layer归一化.md` | [`en/docs/10-concept-courses/03-evaluation-and-ml-fundamentals/18-batch-vs-layer-normalization.md`](docs/10-concept-courses/03-evaluation-and-ml-fundamentals/18-batch-vs-layer-normalization.md) | Batch Normalization vs Layer Normalization |
 | `docs/10-概念课程/03-评测与ML基础/19-不平衡数据.md` | `en/docs/10-concept-courses/03-evaluation-and-ml-fundamentals/19-imbalanced-data.md` | not translated yet |
 | `docs/10-概念课程/03-评测与ML基础/20-神经网络基础感知机到MLP.md` | `en/docs/10-concept-courses/03-evaluation-and-ml-fundamentals/20-neural-network-basics-perceptron-to-mlp.md` | not translated yet |
 | `docs/10-概念课程/03-评测与ML基础/21-半监督与自训练.md` | `en/docs/10-concept-courses/03-evaluation-and-ml-fundamentals/21-semi-supervised-and-self-training.md` | not translated yet |
