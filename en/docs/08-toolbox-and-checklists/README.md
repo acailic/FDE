@@ -7,11 +7,11 @@ The **copyable template bodies** are in [docs/templates/](../../../docs/template
 | Checklist | Template file |
 |------|----------|
 | [Discovery interview outline](./discovery-interview-outline.md) | [templates/discovery-interview-notes.md](../templates/discovery-interview-notes.md) |
-| [POC acceptance checklist](./poc-acceptance-checklist.md) | [templates/poc-acceptance-checklist.md](../../../docs/templates/POC验收表.md) |
-| [Production go-live checklist](./production-go-live-checklist.md) | [templates/go-live-checklist.md](../../../docs/templates/Go-Live检查表.md) |
-| [Weekly report template](./weekly-report-template.md) | [templates/weekly-report.md](../../../docs/templates/周报.md) |
-| [Site survey and scope documents](./site-survey-and-scope-document.md) | [SiteSurvey](../templates/site-survey.md) / [PRD](../../../docs/templates/技术范围PRD.md) / [WES](../templates/executive-weekly-report-wes.md) |
-| — | [templates/decision-memo.md](../../../docs/templates/决策备忘录.md) |
+| [POC acceptance checklist](./poc-acceptance-checklist.md) | [templates/poc-acceptance-checklist.md](../templates/poc-acceptance-form.md) |
+| [Production go-live checklist](./production-go-live-checklist.md) | [templates/go-live-checklist.md](../templates/go-live-checklist.md) |
+| [Weekly report template](./weekly-report-template.md) | [templates/weekly-report.md](../templates/weekly-report.md) |
+| [Site survey and scope documents](./site-survey-and-scope-document.md) | [SiteSurvey](../templates/site-survey.md) / [PRD](../templates/tech-scope-prd.md) / [WES](../templates/executive-weekly-report-wes.md) |
+| — | [templates/decision-memo.md](../templates/decision-memo.md) |
 | — | [templates/problem-statement.md](../templates/problem-statement.md) |
 
 Suggestion: create a folder for each real or mock project, copy the templates in, and fill them out.

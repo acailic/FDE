@@ -1,7 +1,7 @@
 <!-- en-source: docs/08-工具箱与清单/POC验收表.md sha256:38d0b7f6825531a9607dba170e35d3b6f8abe163f2cbac1d8c13946b28c433e2 -->
 # POC acceptance checklist
 
-Gate for **PoC → Pilot**. Fill-in version: [templates/poc-acceptance-checklist.md](../../../docs/templates/POC验收表.md).  
+Gate for **PoC → Pilot**. Fill-in version: [templates/poc-acceptance-checklist.md](../templates/poc-acceptance-form.md).  
 For the theory, see [From POC to production](../02-delivery-methodology/poc-to-production.md).
 
 ---

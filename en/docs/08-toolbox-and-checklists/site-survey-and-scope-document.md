@@ -8,10 +8,10 @@ Field documents are not about "writing prettily" — they **define reality, mana
 | Document | Copyable template | When to use |
 |------|------------|--------|
 | Site survey | [SiteSurvey.md](../templates/site-survey.md) | Week 1, before writing code |
-| Technical scope / PRD | [PRD.md](../../../docs/templates/技术范围PRD.md) | Before entering the Pilot, as the "contract" |
+| Technical scope / PRD | [PRD.md](../templates/tech-scope-prd.md) | Before entering the Pilot, as the "contract" |
 | Executive weekly report WES | [WES.md](../templates/executive-weekly-report-wes.md) | Weekly/biweekly to the sponsor |
 
-Also: for architecture sketches, draw your own Mermaid following the templates' approach; for day-to-day decisions use the [decision memo](../../../docs/templates/决策备忘录.md); for defining the problem use the [Problem statement](../templates/problem-statement.md).
+Also: for architecture sketches, draw your own Mermaid following the templates' approach; for day-to-day decisions use the [Decision memo](../templates/decision-memo.md); for defining the problem use the [Problem statement](../templates/problem-statement.md).
 
 ---
 

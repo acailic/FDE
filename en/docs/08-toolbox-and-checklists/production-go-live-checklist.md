@@ -1,7 +1,7 @@
 <!-- en-source: docs/08-工具箱与清单/生产Go-Live清单.md sha256:88a75c8dce5a546254588260c74328a41bb31748080e894dae9da29316ab8f9c -->
 # Production go-live checklist
 
-For **Pilot → Production**. Fill-in version: [templates/go-live-checklist.md](../../../docs/templates/Go-Live检查表.md).  
+For **Pilot → Production**. Fill-in version: [templates/go-live-checklist.md](../templates/go-live-checklist.md).  
 For detailed engineering items, see the [Productionization checklist](../03-ai-in-production/productionization-checklist.md); for change and training, see [Change management](../05-skill-building/change-management-and-training-design.md).
 
 ---

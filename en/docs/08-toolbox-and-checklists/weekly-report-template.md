@@ -1,7 +1,7 @@
 <!-- en-source: docs/08-工具箱与清单/周报模板.md sha256:ddb2c4fab6cbd412c8563e7bfb180a1b8b9adef5d6a889340949b2506adc5451 -->
 # Weekly report template
 
-Fill-in version: [templates/weekly-report.md](../../../docs/templates/周报.md).  
+Fill-in version: [templates/weekly-report.md](../templates/weekly-report.md).  
 For the executive version, also use: [templates/executive-weekly-report-wes.md](../templates/executive-weekly-report-wes.md).  
 For the principles, see [Customer communication and resistance handling](../02-delivery-methodology/customer-communication-and-resistance-handling.md).
 
