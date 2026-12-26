@@ -18,7 +18,7 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/05-能力补强` | 10 | 10 |
 | `docs/06-行业案例` | 11 | 11 |
 | `docs/08-工具箱与清单` | 6 | 6 |
-| `docs/09-面试题/06-ML基础设施与Serving` | 20 | 0 |
+| `docs/09-面试题/06-ML基础设施与Serving` | 20 | 6 |
 | `docs/09-面试题/08-AI安全隐私与治理` | 20 | 0 |
 | `docs/09-面试题/1.LLM和AI基础` | 20 | 1 |
 | `docs/09-面试题/10.客户面手艺` | 21 | 0 |
@@ -38,7 +38,7 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/10-概念课程/11-后端开发第一性原理` | 32 | 0 |
 | `docs/10-概念课程/README.md` | 1 | 0 |
 | `docs/templates` | 9 | 9 |
-| **Total** | **417** | **90** |
+| **Total** | **417** | **96** |
 
 ## File map
 
@@ -122,12 +122,12 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/08-工具箱与清单/周报模板.md` | [`en/docs/08-toolbox-and-checklists/weekly-report-template.md`](docs/08-toolbox-and-checklists/weekly-report-template.md) | Weekly report template |
 | `docs/08-工具箱与清单/现场勘察与范围文档.md` | [`en/docs/08-toolbox-and-checklists/site-survey-and-scope-document.md`](docs/08-toolbox-and-checklists/site-survey-and-scope-document.md) | Site survey and scope documents |
 | `docs/08-工具箱与清单/生产Go-Live清单.md` | [`en/docs/08-toolbox-and-checklists/production-go-live-checklist.md`](docs/08-toolbox-and-checklists/production-go-live-checklist.md) | Production go-live checklist |
-| `docs/09-面试题/06-ML基础设施与Serving/1.cuda执行模型如何映射硬件.md` | `en/docs/09-interview-questions/6-ml-infrastructure-and-serving/1-cuda-execution-model-hardware-mapping.md` | not translated yet |
-| `docs/09-面试题/06-ML基础设施与Serving/10.ZeRo和FSDP.md` | `en/docs/09-interview-questions/6-ml-infrastructure-and-serving/10-zero-and-fsdp.md` | not translated yet |
-| `docs/09-面试题/06-ML基础设施与Serving/11.训练千亿参数模型方案.md` | `en/docs/09-interview-questions/6-ml-infrastructure-and-serving/11-training-100b-parameter-models.md` | not translated yet |
-| `docs/09-面试题/06-ML基础设施与Serving/12.流水线并行.md` | `en/docs/09-interview-questions/6-ml-infrastructure-and-serving/12-pipeline-parallelism.md` | not translated yet |
-| `docs/09-面试题/06-ML基础设施与Serving/13.NCCL.md` | `en/docs/09-interview-questions/6-ml-infrastructure-and-serving/13-nccl.md` | not translated yet |
-| `docs/09-面试题/06-ML基础设施与Serving/14.gpu训练集群选择.md` | `en/docs/09-interview-questions/6-ml-infrastructure-and-serving/14-choosing-gpu-training-clusters.md` | not translated yet |
+| `docs/09-面试题/06-ML基础设施与Serving/1.cuda执行模型如何映射硬件.md` | [`en/docs/09-interview-questions/6-ml-infrastructure-and-serving/1-cuda-execution-model-hardware-mapping.md`](docs/09-interview-questions/6-ml-infrastructure-and-serving/1-cuda-execution-model-hardware-mapping.md) | Explain how the CUDA execution model maps to hardware: grid, thread block, warp, streamin… |
+| `docs/09-面试题/06-ML基础设施与Serving/10.ZeRo和FSDP.md` | [`en/docs/09-interview-questions/6-ml-infrastructure-and-serving/10-zero-and-fsdp.md`](docs/09-interview-questions/6-ml-infrastructure-and-serving/10-zero-and-fsdp.md) | **What exactly do ZeRO and FSDP shard? How much GPU memory does each stage save? And wher… |
+| `docs/09-面试题/06-ML基础设施与Serving/11.训练千亿参数模型方案.md` | [`en/docs/09-interview-questions/6-ml-infrastructure-and-serving/11-training-100b-parameter-models.md`](docs/09-interview-questions/6-ml-infrastructure-and-serving/11-training-100b-parameter-models.md) | Question: We need to train a 100-billion-parameter model that cannot fit in a single GPU'… |
+| `docs/09-面试题/06-ML基础设施与Serving/12.流水线并行.md` | [`en/docs/09-interview-questions/6-ml-infrastructure-and-serving/12-pipeline-parallelism.md`](docs/09-interview-questions/6-ml-infrastructure-and-serving/12-pipeline-parallelism.md) | 12 Pipeline parallelism: does it run over the cross-node scale-out network, or only insid… |
+| `docs/09-面试题/06-ML基础设施与Serving/13.NCCL.md` | [`en/docs/09-interview-questions/6-ml-infrastructure-and-serving/13-nccl.md`](docs/09-interview-questions/6-ml-infrastructure-and-serving/13-nccl.md) | What does NCCL actually do? And why does GPU utilization still read 100% when a job is co… |
+| `docs/09-面试题/06-ML基础设施与Serving/14.gpu训练集群选择.md` | [`en/docs/09-interview-questions/6-ml-infrastructure-and-serving/14-choosing-gpu-training-clusters.md`](docs/09-interview-questions/6-ml-infrastructure-and-serving/14-choosing-gpu-training-clusters.md) | 14 For a GPU training cluster, how do you choose between InfiniBand and RoCE? |
 | `docs/09-面试题/06-ML基础设施与Serving/15.moe.md` | `en/docs/09-interview-questions/6-ml-infrastructure-and-serving/15-moe.md` | not translated yet |
 | `docs/09-面试题/06-ML基础设施与Serving/16.调试流程.md` | `en/docs/09-interview-questions/6-ml-infrastructure-and-serving/16-debugging-workflow.md` | not translated yet |
 | `docs/09-面试题/06-ML基础设施与Serving/17.保障持续数周的训练任务稳定运行.md` | `en/docs/09-interview-questions/6-ml-infrastructure-and-serving/17-keeping-multi-week-training-stable.md` | not translated yet |
