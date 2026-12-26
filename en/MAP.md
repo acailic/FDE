@@ -19,9 +19,9 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/06-行业案例` | 11 | 11 |
 | `docs/08-工具箱与清单` | 6 | 6 |
 | `docs/09-面试题/06-ML基础设施与Serving` | 20 | 20 |
-| `docs/09-面试题/08-AI安全隐私与治理` | 20 | 6 |
-| `docs/09-面试题/1.LLM和AI基础` | 20 | 6 |
-| `docs/09-面试题/10.客户面手艺` | 21 | 0 |
+| `docs/09-面试题/08-AI安全隐私与治理` | 20 | 20 |
+| `docs/09-面试题/1.LLM和AI基础` | 20 | 20 |
+| `docs/09-面试题/10.客户面手艺` | 21 | 3 |
 | `docs/09-面试题/2.RAG和Agent系统` | 20 | 0 |
 | `docs/09-面试题/4.生产系统设计` | 12 | 0 |
 | `docs/09-面试题/README.md` | 1 | 1 |
@@ -38,7 +38,7 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/10-概念课程/11-后端开发第一性原理` | 32 | 0 |
 | `docs/10-概念课程/README.md` | 1 | 0 |
 | `docs/templates` | 9 | 9 |
-| **Total** | **417** | **121** |
+| **Total** | **417** | **152** |
 
 ## File map
 
@@ -142,46 +142,46 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/09-面试题/06-ML基础设施与Serving/7.GPU-payload.md` | [`en/docs/09-interview-questions/6-ml-infrastructure-and-serving/7-gpu-payload.md`](docs/09-interview-questions/6-ml-infrastructure-and-serving/7-gpu-payload.md) | Have you worked on ML GPU workloads? |
 | `docs/09-面试题/06-ML基础设施与Serving/8.TP-DP-PP.md` | [`en/docs/09-interview-questions/6-ml-infrastructure-and-serving/8-tp-dp-pp.md`](docs/09-interview-questions/6-ml-infrastructure-and-serving/8-tp-dp-pp.md) | Compare data parallelism, tensor parallelism, and pipeline parallelism: when do you use e… |
 | `docs/09-面试题/06-ML基础设施与Serving/9.Ring-All-Reduce.md` | [`en/docs/09-interview-questions/6-ml-infrastructure-and-serving/9-ring-all-reduce.md`](docs/09-interview-questions/6-ml-infrastructure-and-serving/9-ring-all-reduce.md) | Ring All-Reduce: how it works, plus a derivation of its communication cost |
-| `docs/09-面试题/08-AI安全隐私与治理/1.直接提示注入和间接提示注入.md` | `en/docs/09-interview-questions/8-ai-security-privacy-and-governance/1-direct-and-indirect-prompt-injection.md` | not translated yet |
-| `docs/09-面试题/08-AI安全隐私与治理/10.工具投毒和提示注入.md` | `en/docs/09-interview-questions/8-ai-security-privacy-and-governance/10-tool-poisoning-and-prompt-injection.md` | not translated yet |
-| `docs/09-面试题/08-AI安全隐私与治理/11.对chatbot做红队测试.md` | `en/docs/09-interview-questions/8-ai-security-privacy-and-governance/11-red-teaming-a-chatbot.md` | not translated yet |
-| `docs/09-面试题/08-AI安全隐私与治理/12.持续化AI红队项目设计.md` | `en/docs/09-interview-questions/8-ai-security-privacy-and-governance/12-continuous-ai-red-team-program.md` | not translated yet |
-| `docs/09-面试题/08-AI安全隐私与治理/13.安全护栏设计.md` | `en/docs/09-interview-questions/8-ai-security-privacy-and-governance/13-safety-guardrails-design.md` | not translated yet |
-| `docs/09-面试题/08-AI安全隐私与治理/14.PII.md` | `en/docs/09-interview-questions/8-ai-security-privacy-and-governance/14-pii.md` | not translated yet |
+| `docs/09-面试题/08-AI安全隐私与治理/1.直接提示注入和间接提示注入.md` | [`en/docs/09-interview-questions/8-ai-security-privacy-and-governance/1-direct-and-indirect-prompt-injection.md`](docs/09-interview-questions/8-ai-security-privacy-and-governance/1-direct-and-indirect-prompt-injection.md) | — |
+| `docs/09-面试题/08-AI安全隐私与治理/10.工具投毒和提示注入.md` | [`en/docs/09-interview-questions/8-ai-security-privacy-and-governance/10-tool-poisoning-and-prompt-injection.md`](docs/09-interview-questions/8-ai-security-privacy-and-governance/10-tool-poisoning-and-prompt-injection.md) | Question: how do tool poisoning and prompt injection play out against MCP servers and age… |
+| `docs/09-面试题/08-AI安全隐私与治理/11.对chatbot做红队测试.md` | [`en/docs/09-interview-questions/8-ai-security-privacy-and-governance/11-red-teaming-a-chatbot.md`](docs/09-interview-questions/8-ai-security-privacy-and-governance/11-red-teaming-a-chatbot.md) | — |
+| `docs/09-面试题/08-AI安全隐私与治理/12.持续化AI红队项目设计.md` | [`en/docs/09-interview-questions/8-ai-security-privacy-and-governance/12-continuous-ai-red-team-program.md`](docs/09-interview-questions/8-ai-security-privacy-and-governance/12-continuous-ai-red-team-program.md) | Designing a continuous AI red team program: team, harm taxonomy, cadence, and what to aut… |
+| `docs/09-面试题/08-AI安全隐私与治理/13.安全护栏设计.md` | [`en/docs/09-interview-questions/8-ai-security-privacy-and-governance/13-safety-guardrails-design.md`](docs/09-interview-questions/8-ai-security-privacy-and-governance/13-safety-guardrails-design.md) | Designing guardrails into the request flow of an LLM serving system: where in the pipelin… |
+| `docs/09-面试题/08-AI安全隐私与治理/14.PII.md` | [`en/docs/09-interview-questions/8-ai-security-privacy-and-governance/14-pii.md`](docs/09-interview-questions/8-ai-security-privacy-and-governance/14-pii.md) | Comparing PII detection approaches: regular expressions, information entropy, named entit… |
 | `docs/09-面试题/08-AI安全隐私与治理/15.PII网管层应用层.md` | [`en/docs/09-interview-questions/8-ai-security-privacy-and-governance/15-pii-gateway-and-application-layers.md`](docs/09-interview-questions/8-ai-security-privacy-and-governance/15-pii-gateway-and-application-layers.md) | Should personally identifiable information (PII) redaction happen at the AI gateway layer… |
 | `docs/09-面试题/08-AI安全隐私与治理/16.PII脱敏系统设计.md` | [`en/docs/09-interview-questions/8-ai-security-privacy-and-governance/16-pii-redaction-system-design.md`](docs/09-interview-questions/8-ai-security-privacy-and-governance/16-pii-redaction-system-design.md) | Design a PII redaction system for an LLM pipeline |
 | `docs/09-面试题/08-AI安全隐私与治理/17.提示词和输出包含个人数据.md` | [`en/docs/09-interview-questions/8-ai-security-privacy-and-governance/17-personal-data-in-prompts-and-outputs.md`](docs/09-interview-questions/8-ai-security-privacy-and-governance/17-personal-data-in-prompts-and-outputs.md) | Your prompts and outputs contain personal data. Under the GDPR, what does every call to a… |
 | `docs/09-面试题/08-AI安全隐私与治理/18.数据安全问题.md` | [`en/docs/09-interview-questions/8-ai-security-privacy-and-governance/18-data-security-issues.md`](docs/09-interview-questions/8-ai-security-privacy-and-governance/18-data-security-issues.md) | The customer asks: “Will you train your models on our data?” |
 | `docs/09-面试题/08-AI安全隐私与治理/19.数据私有化部署方案.md` | [`en/docs/09-interview-questions/8-ai-security-privacy-and-governance/19-private-data-deployment-plan.md`](docs/09-interview-questions/8-ai-security-privacy-and-governance/19-private-data-deployment-plan.md) | Complete translation of the original (nothing omitted, nothing left out) |
 | `docs/09-面试题/08-AI安全隐私与治理/2.模型越狱和提示词注入.md` | [`en/docs/09-interview-questions/8-ai-security-privacy-and-governance/2-jailbreaks-and-prompt-injection.md`](docs/09-interview-questions/8-ai-security-privacy-and-governance/2-jailbreaks-and-prompt-injection.md) | — |
-| `docs/09-面试题/08-AI安全隐私与治理/20.医院搭建LLM.md` | `en/docs/09-interview-questions/8-ai-security-privacy-and-governance/20-building-llm-in-a-hospital.md` | not translated yet |
-| `docs/09-面试题/08-AI安全隐私与治理/3.系统提示词泄漏和预防.md` | `en/docs/09-interview-questions/8-ai-security-privacy-and-governance/3-system-prompt-leaks-and-prevention.md` | not translated yet |
-| `docs/09-面试题/08-AI安全隐私与治理/4.OWASP大模型风险.md` | `en/docs/09-interview-questions/8-ai-security-privacy-and-governance/4-owasp-llm-risks.md` | not translated yet |
-| `docs/09-面试题/08-AI安全隐私与治理/5.过度自主权限.md` | `en/docs/09-interview-questions/8-ai-security-privacy-and-governance/5-excessive-autonomous-permissions.md` | not translated yet |
-| `docs/09-面试题/08-AI安全隐私与治理/6.模型投毒.md` | `en/docs/09-interview-questions/8-ai-security-privacy-and-governance/6-model-poisoning.md` | not translated yet |
-| `docs/09-面试题/08-AI安全隐私与治理/7.MITRE_ATLAS.md` | `en/docs/09-interview-questions/8-ai-security-privacy-and-governance/7-mitre-atlas.md` | not translated yet |
-| `docs/09-面试题/08-AI安全隐私与治理/8.防御提示词泄漏.md` | `en/docs/09-interview-questions/8-ai-security-privacy-and-governance/8-defending-against-prompt-leaks.md` | not translated yet |
-| `docs/09-面试题/08-AI安全隐私与治理/9.rag投毒攻击.md` | `en/docs/09-interview-questions/8-ai-security-privacy-and-governance/9-rag-poisoning-attacks.md` | not translated yet |
+| `docs/09-面试题/08-AI安全隐私与治理/20.医院搭建LLM.md` | [`en/docs/09-interview-questions/8-ai-security-privacy-and-governance/20-building-llm-in-a-hospital.md`](docs/09-interview-questions/8-ai-security-privacy-and-governance/20-building-llm-in-a-hospital.md) | A hospital wants to build LLM features on top of patient medical records. What does HIPAA… |
+| `docs/09-面试题/08-AI安全隐私与治理/3.系统提示词泄漏和预防.md` | [`en/docs/09-interview-questions/8-ai-security-privacy-and-governance/3-system-prompt-leaks-and-prevention.md`](docs/09-interview-questions/8-ai-security-privacy-and-governance/3-system-prompt-leaks-and-prevention.md) | Why do system prompts leak? What should never be written into a system prompt? |
+| `docs/09-面试题/08-AI安全隐私与治理/4.OWASP大模型风险.md` | [`en/docs/09-interview-questions/8-ai-security-privacy-and-governance/4-owasp-llm-risks.md`](docs/09-interview-questions/8-ai-security-privacy-and-governance/4-owasp-llm-risks.md) | Walk me through the OWASP Top 10 for LLMs — if the deployment is enterprise agents, which… |
+| `docs/09-面试题/08-AI安全隐私与治理/5.过度自主权限.md` | [`en/docs/09-interview-questions/8-ai-security-privacy-and-governance/5-excessive-autonomous-permissions.md`](docs/09-interview-questions/8-ai-security-privacy-and-governance/5-excessive-autonomous-permissions.md) | Translation of the original (strictly matching the original content) |
+| `docs/09-面试题/08-AI安全隐私与治理/6.模型投毒.md` | [`en/docs/09-interview-questions/8-ai-security-privacy-and-governance/6-model-poisoning.md`](docs/09-interview-questions/8-ai-security-privacy-and-governance/6-model-poisoning.md) | Question: What is data/model poisoning? How would you detect a backdoor planted through f… |
+| `docs/09-面试题/08-AI安全隐私与治理/7.MITRE_ATLAS.md` | [`en/docs/09-interview-questions/8-ai-security-privacy-and-governance/7-mitre-atlas.md`](docs/09-interview-questions/8-ai-security-privacy-and-governance/7-mitre-atlas.md) | Explain MITRE ATLAS. How would you map an observed attack on an AI system onto its tactic… |
+| `docs/09-面试题/08-AI安全隐私与治理/8.防御提示词泄漏.md` | [`en/docs/09-interview-questions/8-ai-security-privacy-and-governance/8-defending-against-prompt-leaks.md`](docs/09-interview-questions/8-ai-security-privacy-and-governance/8-defending-against-prompt-leaks.md) | Your LLM agent is vulnerable to prompt injection, and an attacker can use it to extract t… |
+| `docs/09-面试题/08-AI安全隐私与治理/9.rag投毒攻击.md` | [`en/docs/09-interview-questions/8-ai-security-privacy-and-governance/9-rag-poisoning-attacks.md`](docs/09-interview-questions/8-ai-security-privacy-and-governance/9-rag-poisoning-attacks.md) | Question: How do you defend a RAG system against poisoned retrieval context and vector/em… |
 | `docs/09-面试题/1.LLM和AI基础/1.什么是上下文窗口.md` | [`en/docs/09-interview-questions/1-llm-and-ai-fundamentals/1-what-is-a-context-window.md`](docs/09-interview-questions/1-llm-and-ai-fundamentals/1-what-is-a-context-window.md) | What is a context window? What are its practical limitations in production? |
 | `docs/09-面试题/1.LLM和AI基础/10.分类器精确率和召回率选择.md` | [`en/docs/09-interview-questions/1-llm-and-ai-fundamentals/10-classifier-precision-vs-recall.md`](docs/09-interview-questions/1-llm-and-ai-fundamentals/10-classifier-precision-vs-recall.md) | You are building a classifier to flag risky contract clauses. Should you optimize precisi… |
 | `docs/09-面试题/1.LLM和AI基础/11.prompt-rag微调选择.md` | [`en/docs/09-interview-questions/1-llm-and-ai-fundamentals/11-prompt-vs-rag-vs-fine-tuning.md`](docs/09-interview-questions/1-llm-and-ai-fundamentals/11-prompt-vs-rag-vs-fine-tuning.md) | The client wants the model to “know our documents”: prompt engineering, RAG, or fine-tuni… |
 | `docs/09-面试题/1.LLM和AI基础/12.超出上下文窗口.md` | [`en/docs/09-interview-questions/1-llm-and-ai-fundamentals/12-exceeding-the-context-window.md`](docs/09-interview-questions/1-llm-and-ai-fundamentals/12-exceeding-the-context-window.md) | Your prompt plus the retrieved documents exceed the context window. What options do you h… |
 | `docs/09-面试题/1.LLM和AI基础/13.rag搜索准确性.md` | [`en/docs/09-interview-questions/1-llm-and-ai-fundamentals/13-rag-search-accuracy.md`](docs/09-interview-questions/1-llm-and-ai-fundamentals/13-rag-search-accuracy.md) | Why does vector search return “relevant but wrong” results? How do you fix it? |
 | `docs/09-面试题/1.LLM和AI基础/14.幻觉缓解方案.md` | [`en/docs/09-interview-questions/1-llm-and-ai-fundamentals/14-hallucination-mitigation.md`](docs/09-interview-questions/1-llm-and-ai-fundamentals/14-hallucination-mitigation.md) | Give me three concrete hallucination mitigation techniques and the cost of each |
-| `docs/09-面试题/1.LLM和AI基础/15.微调何时优于少样本提示.md` | `en/docs/09-interview-questions/1-llm-and-ai-fundamentals/15-when-fine-tuning-beats-few-shot.md` | not translated yet |
-| `docs/09-面试题/1.LLM和AI基础/16.rag系统上下文组装.md` | `en/docs/09-interview-questions/1-llm-and-ai-fundamentals/16-rag-context-assembly.md` | not translated yet |
-| `docs/09-面试题/1.LLM和AI基础/17.工具调用失败.md` | `en/docs/09-interview-questions/1-llm-and-ai-fundamentals/17-tool-calling-failures.md` | not translated yet |
-| `docs/09-面试题/1.LLM和AI基础/18.JSON破坏模式问题.md` | `en/docs/09-interview-questions/1-llm-and-ai-fundamentals/18-json-breakage-issues.md` | not translated yet |
-| `docs/09-面试题/1.LLM和AI基础/19.反对使用智能体理由.md` | `en/docs/09-interview-questions/1-llm-and-ai-fundamentals/19-arguments-against-agents.md` | not translated yet |
-| `docs/09-面试题/1.LLM和AI基础/2.大语言模型生成回复时发生什么.md` | `en/docs/09-interview-questions/1-llm-and-ai-fundamentals/2-what-happens-when-an-llm-responds.md` | not translated yet |
-| `docs/09-面试题/1.LLM和AI基础/20.降低延迟和成本方法.md` | `en/docs/09-interview-questions/1-llm-and-ai-fundamentals/20-reducing-latency-and-cost.md` | not translated yet |
-| `docs/09-面试题/1.LLM和AI基础/3.从头到尾梳理transformer.md` | `en/docs/09-interview-questions/1-llm-and-ai-fundamentals/3-transformer-end-to-end.md` | not translated yet |
-| `docs/09-面试题/1.LLM和AI基础/4.token是什么FDE为何关注分词.md` | `en/docs/09-interview-questions/1-llm-and-ai-fundamentals/4-what-are-tokens-why-fde-cares.md` | not translated yet |
-| `docs/09-面试题/1.LLM和AI基础/5.解释temperature和top-p.md` | `en/docs/09-interview-questions/1-llm-and-ai-fundamentals/5-temperature-and-top-p-explained.md` | not translated yet |
-| `docs/09-面试题/1.LLM和AI基础/6.什么是embedding语义搜索.md` | `en/docs/09-interview-questions/1-llm-and-ai-fundamentals/6-embeddings-and-semantic-search.md` | not translated yet |
-| `docs/09-面试题/1.LLM和AI基础/7.点积是注意力机制与嵌入向量中的相似度得分.md` | `en/docs/09-interview-questions/1-llm-and-ai-fundamentals/7-dot-product-as-similarity-score.md` | not translated yet |
-| `docs/09-面试题/1.LLM和AI基础/8.基础指令模型区别.md` | `en/docs/09-interview-questions/1-llm-and-ai-fundamentals/8-base-vs-instruction-tuned-models.md` | not translated yet |
-| `docs/09-面试题/1.LLM和AI基础/9.什么是LLM幻觉.md` | `en/docs/09-interview-questions/1-llm-and-ai-fundamentals/9-what-is-llm-hallucination.md` | not translated yet |
+| `docs/09-面试题/1.LLM和AI基础/15.微调何时优于少样本提示.md` | [`en/docs/09-interview-questions/1-llm-and-ai-fundamentals/15-when-fine-tuning-beats-few-shot.md`](docs/09-interview-questions/1-llm-and-ai-fundamentals/15-when-fine-tuning-beats-few-shot.md) | When does fine-tuning beat few-shot prompting? How much data do you need? How do you prev… |
+| `docs/09-面试题/1.LLM和AI基础/16.rag系统上下文组装.md` | [`en/docs/09-interview-questions/1-llm-and-ai-fundamentals/16-rag-context-assembly.md`](docs/09-interview-questions/1-llm-and-ai-fundamentals/16-rag-context-assembly.md) | What is the “lost in the middle” phenomenon, and how does it change how a RAG system asse… |
+| `docs/09-面试题/1.LLM和AI基础/17.工具调用失败.md` | [`en/docs/09-interview-questions/1-llm-and-ai-fundamentals/17-tool-calling-failures.md`](docs/09-interview-questions/1-llm-and-ai-fundamentals/17-tool-calling-failures.md) | What are the failure modes of tool/function calling, and how do you handle them in produc… |
+| `docs/09-面试题/1.LLM和AI基础/18.JSON破坏模式问题.md` | [`en/docs/09-interview-questions/1-llm-and-ai-fundamentals/18-json-breakage-issues.md`](docs/09-interview-questions/1-llm-and-ai-fundamentals/18-json-breakage-issues.md) | You need guaranteed-usable JSON from an LLM, but it keeps breaking the schema constraints… |
+| `docs/09-面试题/1.LLM和AI基础/19.反对使用智能体理由.md` | [`en/docs/09-interview-questions/1-llm-and-ai-fundamentals/19-arguments-against-agents.md`](docs/09-interview-questions/1-llm-and-ai-fundamentals/19-arguments-against-agents.md) | When should you not use agents? Argue the case against agents |
+| `docs/09-面试题/1.LLM和AI基础/2.大语言模型生成回复时发生什么.md` | [`en/docs/09-interview-questions/1-llm-and-ai-fundamentals/2-what-happens-when-an-llm-responds.md`](docs/09-interview-questions/1-llm-and-ai-fundamentals/2-what-happens-when-an-llm-responds.md) | Question 01: Walk me through, in full, what actually happens when a large language model… |
+| `docs/09-面试题/1.LLM和AI基础/20.降低延迟和成本方法.md` | [`en/docs/09-interview-questions/1-llm-and-ai-fundamentals/20-reducing-latency-and-cost.md`](docs/09-interview-questions/1-llm-and-ai-fundamentals/20-reducing-latency-and-cost.md) | A customer says your LLM application is too slow. Give 5 ways to reduce latency and the t… |
+| `docs/09-面试题/1.LLM和AI基础/3.从头到尾梳理transformer.md` | [`en/docs/09-interview-questions/1-llm-and-ai-fundamentals/3-transformer-end-to-end.md`](docs/09-interview-questions/1-llm-and-ai-fundamentals/3-transformer-end-to-end.md) | 02 Walking through the Transformer architecture end to end, without heavy math |
+| `docs/09-面试题/1.LLM和AI基础/4.token是什么FDE为何关注分词.md` | [`en/docs/09-interview-questions/1-llm-and-ai-fundamentals/4-what-are-tokens-why-fde-cares.md`](docs/09-interview-questions/1-llm-and-ai-fundamentals/4-what-are-tokens-why-fde-cares.md) | What are tokens? Why does an FDE need to care about tokenization? |
+| `docs/09-面试题/1.LLM和AI基础/5.解释temperature和top-p.md` | [`en/docs/09-interview-questions/1-llm-and-ai-fundamentals/5-temperature-and-top-p-explained.md`](docs/09-interview-questions/1-llm-and-ai-fundamentals/5-temperature-and-top-p-explained.md) | Complete Chinese translation (unabridged, with diagram and tables) |
+| `docs/09-面试题/1.LLM和AI基础/6.什么是embedding语义搜索.md` | [`en/docs/09-interview-questions/1-llm-and-ai-fundamentals/6-embeddings-and-semantic-search.md`](docs/09-interview-questions/1-llm-and-ai-fundamentals/6-embeddings-and-semantic-search.md) | What are embeddings? How do they enable semantic search? |
+| `docs/09-面试题/1.LLM和AI基础/7.点积是注意力机制与嵌入向量中的相似度得分.md` | [`en/docs/09-interview-questions/1-llm-and-ai-fundamentals/7-dot-product-as-similarity-score.md`](docs/09-interview-questions/1-llm-and-ai-fundamentals/7-dot-product-as-similarity-score.md) | Why is the dot product the similarity score in attention and embeddings? When do you need… |
+| `docs/09-面试题/1.LLM和AI基础/8.基础指令模型区别.md` | [`en/docs/09-interview-questions/1-llm-and-ai-fundamentals/8-base-vs-instruction-tuned-models.md`](docs/09-interview-questions/1-llm-and-ai-fundamentals/8-base-vs-instruction-tuned-models.md) | What is the difference between base models and instruct models, and why should customers… |
+| `docs/09-面试题/1.LLM和AI基础/9.什么是LLM幻觉.md` | [`en/docs/09-interview-questions/1-llm-and-ai-fundamentals/9-what-is-llm-hallucination.md`](docs/09-interview-questions/1-llm-and-ai-fundamentals/9-what-is-llm-hallucination.md) | Why do LLMs hallucinate? |
 | `docs/09-面试题/10.客户面手艺/1.第一周做了什么.md` | `en/docs/09-interview-questions/10-client-facing-craft/1-first-week-on-the-job.md` | not translated yet |
 | `docs/09-面试题/10.客户面手艺/10.客户信任.md` | `en/docs/09-interview-questions/10-client-facing-craft/10-customer-trust.md` | not translated yet |
 | `docs/09-面试题/10.客户面手艺/11.聊天机器人需求调研.md` | `en/docs/09-interview-questions/10-client-facing-craft/11-chatbot-requirements-discovery.md` | not translated yet |
@@ -200,9 +200,9 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/09-面试题/10.客户面手艺/4.几天交付.md` | `en/docs/09-interview-questions/10-client-facing-craft/4-delivering-in-days.md` | not translated yet |
 | `docs/09-面试题/10.客户面手艺/5.快速学习.md` | `en/docs/09-interview-questions/10-client-facing-craft/5-learning-fast.md` | not translated yet |
 | `docs/09-面试题/10.客户面手艺/6.最严重的事故.md` | `en/docs/09-interview-questions/10-client-facing-craft/6-worst-incident.md` | not translated yet |
-| `docs/09-面试题/10.客户面手艺/7.对客户说不.md` | `en/docs/09-interview-questions/10-client-facing-craft/7-saying-no-to-customers.md` | not translated yet |
-| `docs/09-面试题/10.客户面手艺/8.失败的项目.md` | `en/docs/09-interview-questions/10-client-facing-craft/8-failed-project.md` | not translated yet |
-| `docs/09-面试题/10.客户面手艺/9.token计算.md` | `en/docs/09-interview-questions/10-client-facing-craft/9-token-counting.md` | not translated yet |
+| `docs/09-面试题/10.客户面手艺/7.对客户说不.md` | [`en/docs/09-interview-questions/10-client-facing-craft/7-saying-no-to-customers.md`](docs/09-interview-questions/10-client-facing-craft/7-saying-no-to-customers.md) | Tell me about a time you said “no” to a customer, and the customer later thanked you for… |
+| `docs/09-面试题/10.客户面手艺/8.失败的项目.md` | [`en/docs/09-interview-questions/10-client-facing-craft/8-failed-project.md`](docs/09-interview-questions/10-client-facing-craft/8-failed-project.md) | 08 Tell me about a failed project. Whose fault was it? |
+| `docs/09-面试题/10.客户面手艺/9.token计算.md` | [`en/docs/09-interview-questions/10-client-facing-craft/9-token-counting.md`](docs/09-interview-questions/10-client-facing-craft/9-token-counting.md) | Estimation: how many large language model (LLM) tokens does a Fortune 500 customer-suppor… |
 | `docs/09-面试题/2.RAG和Agent系统/1.RAG流水线.md` | `en/docs/09-interview-questions/2-rag-and-agent-systems/1-rag-pipeline.md` | not translated yet |
 | `docs/09-面试题/2.RAG和Agent系统/10.设计订单查询和退货工具代理设计.md` | `en/docs/09-interview-questions/2-rag-and-agent-systems/10-order-lookup-and-returns-agent-tools.md` | not translated yet |
 | `docs/09-面试题/2.RAG和Agent系统/11.设计防护护栏.md` | `en/docs/09-interview-questions/2-rag-and-agent-systems/11-designing-guardrails.md` | not translated yet |
