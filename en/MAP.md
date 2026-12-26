@@ -21,7 +21,7 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/09-面试题/06-ML基础设施与Serving` | 20 | 20 |
 | `docs/09-面试题/08-AI安全隐私与治理` | 20 | 20 |
 | `docs/09-面试题/1.LLM和AI基础` | 20 | 20 |
-| `docs/09-面试题/10.客户面手艺` | 21 | 3 |
+| `docs/09-面试题/10.客户面手艺` | 21 | 9 |
 | `docs/09-面试题/2.RAG和Agent系统` | 20 | 0 |
 | `docs/09-面试题/4.生产系统设计` | 12 | 0 |
 | `docs/09-面试题/README.md` | 1 | 1 |
@@ -38,7 +38,7 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/10-概念课程/11-后端开发第一性原理` | 32 | 0 |
 | `docs/10-概念课程/README.md` | 1 | 0 |
 | `docs/templates` | 9 | 9 |
-| **Total** | **417** | **152** |
+| **Total** | **417** | **158** |
 
 ## File map
 
@@ -182,12 +182,12 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/09-面试题/1.LLM和AI基础/7.点积是注意力机制与嵌入向量中的相似度得分.md` | [`en/docs/09-interview-questions/1-llm-and-ai-fundamentals/7-dot-product-as-similarity-score.md`](docs/09-interview-questions/1-llm-and-ai-fundamentals/7-dot-product-as-similarity-score.md) | Why is the dot product the similarity score in attention and embeddings? When do you need… |
 | `docs/09-面试题/1.LLM和AI基础/8.基础指令模型区别.md` | [`en/docs/09-interview-questions/1-llm-and-ai-fundamentals/8-base-vs-instruction-tuned-models.md`](docs/09-interview-questions/1-llm-and-ai-fundamentals/8-base-vs-instruction-tuned-models.md) | What is the difference between base models and instruct models, and why should customers… |
 | `docs/09-面试题/1.LLM和AI基础/9.什么是LLM幻觉.md` | [`en/docs/09-interview-questions/1-llm-and-ai-fundamentals/9-what-is-llm-hallucination.md`](docs/09-interview-questions/1-llm-and-ai-fundamentals/9-what-is-llm-hallucination.md) | Why do LLMs hallucinate? |
-| `docs/09-面试题/10.客户面手艺/1.第一周做了什么.md` | `en/docs/09-interview-questions/10-client-facing-craft/1-first-week-on-the-job.md` | not translated yet |
-| `docs/09-面试题/10.客户面手艺/10.客户信任.md` | `en/docs/09-interview-questions/10-client-facing-craft/10-customer-trust.md` | not translated yet |
-| `docs/09-面试题/10.客户面手艺/11.聊天机器人需求调研.md` | `en/docs/09-interview-questions/10-client-facing-craft/11-chatbot-requirements-discovery.md` | not translated yet |
-| `docs/09-面试题/10.客户面手艺/12.解释rag.md` | `en/docs/09-interview-questions/10-client-facing-craft/12-explaining-rag.md` | not translated yet |
-| `docs/09-面试题/10.客户面手艺/13.解决幻觉.md` | `en/docs/09-interview-questions/10-client-facing-craft/13-fixing-hallucinations.md` | not translated yet |
-| `docs/09-面试题/10.客户面手艺/14.校准式诚信.md` | `en/docs/09-interview-questions/10-client-facing-craft/14-calibrated-honesty.md` | not translated yet |
+| `docs/09-面试题/10.客户面手艺/1.第一周做了什么.md` | [`en/docs/09-interview-questions/10-client-facing-craft/1-first-week-on-the-job.md`](docs/09-interview-questions/10-client-facing-craft/1-first-week-on-the-job.md) | Tell me about the most ambiguous, ill-defined project you ever owned end to end. What did… |
+| `docs/09-面试题/10.客户面手艺/10.客户信任.md` | [`en/docs/09-interview-questions/10-client-facing-craft/10-customer-trust.md`](docs/09-interview-questions/10-client-facing-craft/10-customer-trust.md) | Question: tell the story of how you turned a skeptical stakeholder into a project champion |
+| `docs/09-面试题/10.客户面手艺/11.聊天机器人需求调研.md` | [`en/docs/09-interview-questions/10-client-facing-craft/11-chatbot-requirements-discovery.md`](docs/09-interview-questions/10-client-facing-craft/11-chatbot-requirements-discovery.md) | Role-play: I am a VP at a regional bank and I want a “chatbot”. You run the requirements… |
+| `docs/09-面试题/10.客户面手艺/12.解释rag.md` | [`en/docs/09-interview-questions/10-client-facing-craft/12-explaining-rag.md`](docs/09-interview-questions/10-client-facing-craft/12-explaining-rag.md) | Explain RAG to our Chief Legal Officer in two minutes. She is sharp, extremely busy, and… |
+| `docs/09-面试题/10.客户面手艺/13.解决幻觉.md` | [`en/docs/09-interview-questions/10-client-facing-craft/13-fixing-hallucinations.md`](docs/09-interview-questions/10-client-facing-craft/13-fixing-hallucinations.md) | Role-play scenario: a CTO tells you, “We tried GPT last year and it hallucinated all over… |
+| `docs/09-面试题/10.客户面手艺/14.校准式诚信.md` | [`en/docs/09-interview-questions/10-client-facing-craft/14-calibrated-honesty.md`](docs/09-interview-questions/10-client-facing-craft/14-calibrated-honesty.md) | An executive asks you point-blank: “Can it be 100% accurate?” You must answer without lyi… |
 | `docs/09-面试题/10.客户面手艺/15.准确率.md` | `en/docs/09-interview-questions/10-client-facing-craft/15-accuracy-expectations.md` | not translated yet |
 | `docs/09-面试题/10.客户面手艺/16.差不多就行.md` | `en/docs/09-interview-questions/10-client-facing-craft/16-good-enough-is-fine.md` | not translated yet |
 | `docs/09-面试题/10.客户面手艺/17.三十个应用场景挑落地项目.md` | `en/docs/09-interview-questions/10-client-facing-craft/17-picking-projects-from-30-use-cases.md` | not translated yet |
