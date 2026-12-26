@@ -75,12 +75,12 @@ For the advanced stage, keep going with [industry cases](./docs/06-industry-case
 
 - [Discovery interview notes](./docs/templates/discovery-interview-notes.md)
 - [Problem statement](./docs/templates/problem-statement.md)
-- [Technical scope PRD](../docs/templates/技术范围PRD.md)
-- [POC acceptance form](../docs/templates/POC验收表.md)
-- [Go-live checklist](../docs/templates/Go-Live检查表.md)
-- [Weekly report](../docs/templates/周报.md)
+- [Technical scope PRD](./docs/templates/tech-scope-prd.md)
+- [POC acceptance form](./docs/templates/poc-acceptance-form.md)
+- [Go-live checklist](./docs/templates/go-live-checklist.md)
+- [Weekly report](./docs/templates/weekly-report.md)
 - [Executive weekly report (WES)](./docs/templates/executive-weekly-report-wes.md)
-- [Decision memo](../docs/templates/决策备忘录.md)
+- [Decision memo](./docs/templates/decision-memo.md)
 - [Site survey](./docs/templates/site-survey.md)
 
 ## Using this together with the other knowledge bases

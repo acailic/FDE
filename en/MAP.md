@@ -16,7 +16,7 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/03-AI落地` | 11 | 11 |
 | `docs/04-面试通关` | 19 | 19 |
 | `docs/05-能力补强` | 10 | 10 |
-| `docs/06-行业案例` | 11 | 0 |
+| `docs/06-行业案例` | 11 | 5 |
 | `docs/08-工具箱与清单` | 6 | 6 |
 | `docs/09-面试题/06-ML基础设施与Serving` | 20 | 0 |
 | `docs/09-面试题/08-AI安全隐私与治理` | 20 | 0 |
@@ -37,8 +37,8 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/10-概念课程/10-客户面手艺` | 9 | 0 |
 | `docs/10-概念课程/11-后端开发第一性原理` | 32 | 0 |
 | `docs/10-概念课程/README.md` | 1 | 0 |
-| `docs/templates` | 9 | 1 |
-| **Total** | **417** | **71** |
+| `docs/templates` | 9 | 4 |
+| **Total** | **417** | **79** |
 
 ## File map
 
@@ -111,11 +111,11 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/06-行业案例/04-合同单据审核HITL.md` | `en/docs/06-industry-cases/04-contract-document-review-hitl.md` | not translated yet |
 | `docs/06-行业案例/05-流程型工单Agent.md` | `en/docs/06-industry-cases/05-process-ticket-agent.md` | not translated yet |
 | `docs/06-行业案例/06-限域数据分析助手.md` | `en/docs/06-industry-cases/06-scoped-data-analysis-assistant.md` | not translated yet |
-| `docs/06-行业案例/07-Morgan-Stanley-OpenAI.md` | `en/docs/06-industry-cases/07-morgan-stanley-openai.md` | not translated yet |
-| `docs/06-行业案例/08-John-Deere-Blue-River.md` | `en/docs/06-industry-cases/08-john-deere-blue-river.md` | not translated yet |
-| `docs/06-行业案例/09-Airbus-Palantir.md` | `en/docs/06-industry-cases/09-airbus-palantir.md` | not translated yet |
-| `docs/06-行业案例/README.md` | `en/docs/06-industry-cases/README.md` | not translated yet |
-| `docs/06-行业案例/_案例模板.md` | `en/docs/06-industry-cases/_case-template.md` | not translated yet |
+| `docs/06-行业案例/07-Morgan-Stanley-OpenAI.md` | [`en/docs/06-industry-cases/07-morgan-stanley-openai.md`](docs/06-industry-cases/07-morgan-stanley-openai.md) | Morgan Stanley × OpenAI: internal knowledge access for financial advisors |
+| `docs/06-行业案例/08-John-Deere-Blue-River.md` | [`en/docs/06-industry-cases/08-john-deere-blue-river.md`](docs/06-industry-cases/08-john-deere-blue-river.md) | John Deere & Blue River: See & Spray — computer vision and precision agriculture in the f… |
+| `docs/06-行业案例/09-Airbus-Palantir.md` | [`en/docs/06-industry-cases/09-airbus-palantir.md`](docs/06-industry-cases/09-airbus-palantir.md) | Airbus × Palantir: operational data integration at industrial scale |
+| `docs/06-行业案例/README.md` | [`en/docs/06-industry-cases/README.md`](docs/06-industry-cases/README.md) | 06 Industry cases |
+| `docs/06-行业案例/_案例模板.md` | [`en/docs/06-industry-cases/_case-template.md`](docs/06-industry-cases/_case-template.md) | Case title: (industry) + (scenario) |
 | `docs/08-工具箱与清单/POC验收表.md` | [`en/docs/08-toolbox-and-checklists/poc-acceptance-checklist.md`](docs/08-toolbox-and-checklists/poc-acceptance-checklist.md) | POC acceptance checklist |
 | `docs/08-工具箱与清单/README.md` | [`en/docs/08-toolbox-and-checklists/README.md`](docs/08-toolbox-and-checklists/README.md) | 08 Toolbox and checklists |
 | `docs/08-工具箱与清单/发现访谈提纲.md` | [`en/docs/08-toolbox-and-checklists/discovery-interview-outline.md`](docs/08-toolbox-and-checklists/discovery-interview-outline.md) | Discovery interview outline |
@@ -458,6 +458,6 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/templates/发现访谈纪要.md` | [`en/docs/templates/discovery-interview-notes.md`](docs/templates/discovery-interview-notes.md) | Discovery interview notes |
 | `docs/templates/周报.md` | `en/docs/templates/weekly-report.md` | not translated yet |
 | `docs/templates/技术范围PRD.md` | `en/docs/templates/tech-scope-prd.md` | not translated yet |
-| `docs/templates/现场勘察SiteSurvey.md` | `en/docs/templates/site-survey.md` | not translated yet |
-| `docs/templates/问题陈述.md` | `en/docs/templates/problem-statement.md` | not translated yet |
-| `docs/templates/高管周报WES.md` | `en/docs/templates/executive-weekly-report-wes.md` | not translated yet |
+| `docs/templates/现场勘察SiteSurvey.md` | [`en/docs/templates/site-survey.md`](docs/templates/site-survey.md) | Site survey: (customer) - (project) |
+| `docs/templates/问题陈述.md` | [`en/docs/templates/problem-statement.md`](docs/templates/problem-statement.md) | Problem statement |
+| `docs/templates/高管周报WES.md` | [`en/docs/templates/executive-weekly-report-wes.md`](docs/templates/executive-weekly-report-wes.md) | Executive weekly report WES: (project name) |

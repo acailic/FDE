@@ -86,16 +86,16 @@
 
 **06 Industry cases**
 
-* [案例目录 (pending)](/docs/06-行业案例/README.md)
+* [06 Industry cases](/en/docs/06-industry-cases/README.md)
 * [客服坐席助手 (pending)](/docs/06-行业案例/01-客服坐席助手.md)
 * [企业知识库问答 (pending)](/docs/06-行业案例/02-企业知识库问答.md)
 * [内部研发 Copilot (pending)](/docs/06-行业案例/03-内部研发Copilot.md)
 * [合同审核 HITL (pending)](/docs/06-行业案例/04-合同单据审核HITL.md)
 * [流程工单 Agent (pending)](/docs/06-行业案例/05-流程型工单Agent.md)
 * [限域分析助手 (pending)](/docs/06-行业案例/06-限域数据分析助手.md)
-* [Morgan Stanley × OpenAI (pending)](/docs/06-行业案例/07-Morgan-Stanley-OpenAI.md)
-* [John Deere & Blue River (pending)](/docs/06-行业案例/08-John-Deere-Blue-River.md)
-* [Airbus × Palantir (pending)](/docs/06-行业案例/09-Airbus-Palantir.md)
+* [Morgan Stanley × OpenAI: internal knowledge access for financia…](/en/docs/06-industry-cases/07-morgan-stanley-openai.md)
+* [John Deere & Blue River: See & Spray — computer vision and prec…](/en/docs/06-industry-cases/08-john-deere-blue-river.md)
+* [Airbus × Palantir: operational data integration at industrial s…](/en/docs/06-industry-cases/09-airbus-palantir.md)
 
 **07 Reading digests of English sources (Chinese only — not translated)**
 
