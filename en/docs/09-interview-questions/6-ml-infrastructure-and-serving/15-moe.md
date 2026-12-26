@@ -31,7 +31,7 @@ bar
 ```
 > Note: step time is set by the most heavily loaded GPU; most of the rest of the GPU fleet sits idle waiting.
 
-[1](../../../../docs/09-面试题/06-ML基础设施与Serving/1.jpeg)
+[1](https://github.com/VanGong1999/FDE/blob/main/docs/09-面试题/06-ML基础设施与Serving/1.jpeg)
 
 ## A strong reference answer
 ### Consequences of the 90/10 skew scenario

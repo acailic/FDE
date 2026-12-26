@@ -43,7 +43,7 @@ For numeric table questions, in many scenarios skip vector retrieval and use **T
 
 > A table-handling failure case (visual example): a two-row revenue table, and layout-blind parsing outputs a blob of text
 > ```
-> Region Q2 Q3 EMEA \$3.8M \$4.2M APAC \$2.1M \$2.6M
+> Region Q2 Q3 EMEA $3.8M $4.2M APAC $2.1M $2.6M
 > ```
 > You then ask: “What was the EMEA region's Q3 revenue?”
 > Nothing in that string binds `$4.2M`, `EMEA` or `Q3` together. Handed this blob, the model can only guess how the numbers correspond.

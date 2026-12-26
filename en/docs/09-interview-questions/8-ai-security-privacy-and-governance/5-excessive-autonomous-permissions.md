@@ -1,5 +1,5 @@
 <!-- en-source: docs/09-面试题/08-AI安全隐私与治理/5.过度自主权限.md sha256:8d678994939484fca5e232f897f103e10e10606216a6ed8d697731df426ec664 -->
-# Translation of the original (strictly matching the original content)
+# Excessive autonomous permissions (translation of the original, strictly matching the original content)
 ## Title
 In AI agent systems, what does **excessive agency** mean? What controls can limit it?
 

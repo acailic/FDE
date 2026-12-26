@@ -1,5 +1,5 @@
 <!-- en-source: docs/09-面试题/08-AI安全隐私与治理/19.数据私有化部署方案.md sha256:9806f0a38f43584efc000270271381d2a5a5a488496c2318ee4636e1f5524abc -->
-# Complete translation of the original (nothing omitted, nothing left out)
+# Private data deployment plan (complete translation of the original: nothing omitted, nothing left out)
 The customer says: “Our data cannot leave our environment.” Walk me through the deployment options and what each one actually achieves.
 
 To four different stakeholders, “our data cannot leave our environment” means four completely different things. The FDE's core skill is decomposing that vague demand into real requirements, and knowing exactly which deployment tier each real requirement maps to.

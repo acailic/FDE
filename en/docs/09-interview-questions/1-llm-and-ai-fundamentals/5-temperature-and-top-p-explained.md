@@ -1,5 +1,5 @@
 <!-- en-source: docs/09-面试题/1.LLM和AI基础/5.解释temperature和top-p.md sha256:8d0ee23213d323120298c82794518d9cfd50b1f2ac19ce30ce01e16141345413 -->
-# Complete Chinese translation (unabridged, with diagram and tables)
+# Temperature and Top-p explained (complete translation, unabridged, with diagram and tables)
 ---
 ## 05 Explaining temperature and top-p. In enterprise workflows, when would you set temperature to 0?
 
