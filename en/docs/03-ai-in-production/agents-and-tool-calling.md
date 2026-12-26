@@ -132,7 +132,7 @@ Don't open with "autonomously fixing production":
 3. **Add an execution environment**: let the model run tests and reproduce issues; otherwise a "fix" cannot be verified.
 4. Drive iteration throughout with trajectories + a small expert-labeled sample (see [the eval double loop, §7](./llm-eval-double-loop.md)).
 
-Target selection still aims first at **the big problems that genuinely burn time in the value chain** (in that account, verification took up much of engineers' time), not edge-case demos. It matches [the internal R&D Copilot](../../../docs/06-行业案例/03-内部研发Copilot.md) principle that "draft ≠ mergeable," with the added stage gates of triage → fix.
+Target selection still aims first at **the big problems that genuinely burn time in the value chain** (in that account, verification took up much of engineers' time), not edge-case demos. It matches [the internal R&D Copilot](../06-industry-cases/03-internal-development-copilot.md) principle that "draft ≠ mergeable," with the added stage gates of triage → fix.
 
 ---
 
