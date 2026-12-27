@@ -35,10 +35,10 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/10-概念课程/08-AI安全隐私与治理` | 17 | 17 |
 | `docs/10-概念课程/09-编码与工程手艺` | 11 | 11 |
 | `docs/10-概念课程/10-客户面手艺` | 9 | 9 |
-| `docs/10-概念课程/11-后端开发第一性原理` | 32 | 7 |
+| `docs/10-概念课程/11-后端开发第一性原理` | 32 | 12 |
 | `docs/10-概念课程/README.md` | 1 | 1 |
 | `docs/templates` | 9 | 9 |
-| **Total** | **417** | **392** |
+| **Total** | **417** | **397** |
 
 ## File map
 
@@ -437,11 +437,11 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/10-概念课程/11-后端开发第一性原理/16-错误处理.md` | [`en/docs/10-concept-courses/11-backend-development-first-principles/16-error-handling.md`](docs/10-concept-courses/11-backend-development-first-principles/16-error-handling.md) | 16. Error handling |
 | `docs/10-概念课程/11-后端开发第一性原理/17-配置管理.md` | [`en/docs/10-concept-courses/11-backend-development-first-principles/17-configuration-management.md`](docs/10-concept-courses/11-backend-development-first-principles/17-configuration-management.md) | 17. Configuration management |
 | `docs/10-概念课程/11-后端开发第一性原理/18-日志监控与可观测性.md` | [`en/docs/10-concept-courses/11-backend-development-first-principles/18-logging-monitoring-and-observability.md`](docs/10-concept-courses/11-backend-development-first-principles/18-logging-monitoring-and-observability.md) | 18. Logging, monitoring, and observability |
-| `docs/10-概念课程/11-后端开发第一性原理/19-优雅停机Graceful-Shutdown.md` | `en/docs/10-concept-courses/11-backend-development-first-principles/19-graceful-shutdown.md` | not translated yet |
-| `docs/10-概念课程/11-后端开发第一性原理/20-后端安全.md` | `en/docs/10-concept-courses/11-backend-development-first-principles/20-backend-security.md` | not translated yet |
-| `docs/10-概念课程/11-后端开发第一性原理/21-扩展与性能.md` | `en/docs/10-concept-courses/11-backend-development-first-principles/21-scaling-and-performance.md` | not translated yet |
-| `docs/10-概念课程/11-后端开发第一性原理/22-扩展与性能续-水平扩展.md` | `en/docs/10-concept-courses/11-backend-development-first-principles/22-scaling-and-performance-horizontal-scaling.md` | not translated yet |
-| `docs/10-概念课程/11-后端开发第一性原理/23-并发与并行.md` | `en/docs/10-concept-courses/11-backend-development-first-principles/23-concurrency-and-parallelism.md` | not translated yet |
+| `docs/10-概念课程/11-后端开发第一性原理/19-优雅停机Graceful-Shutdown.md` | [`en/docs/10-concept-courses/11-backend-development-first-principles/19-graceful-shutdown.md`](docs/10-concept-courses/11-backend-development-first-principles/19-graceful-shutdown.md) | 19. Graceful Shutdown |
+| `docs/10-概念课程/11-后端开发第一性原理/20-后端安全.md` | [`en/docs/10-concept-courses/11-backend-development-first-principles/20-backend-security.md`](docs/10-concept-courses/11-backend-development-first-principles/20-backend-security.md) | 20. Backend Security |
+| `docs/10-概念课程/11-后端开发第一性原理/21-扩展与性能.md` | [`en/docs/10-concept-courses/11-backend-development-first-principles/21-scaling-and-performance.md`](docs/10-concept-courses/11-backend-development-first-principles/21-scaling-and-performance.md) | 21. Scaling & Performance |
+| `docs/10-概念课程/11-后端开发第一性原理/22-扩展与性能续-水平扩展.md` | [`en/docs/10-concept-courses/11-backend-development-first-principles/22-scaling-and-performance-horizontal-scaling.md`](docs/10-concept-courses/11-backend-development-first-principles/22-scaling-and-performance-horizontal-scaling.md) | 22 · Scaling and performance continued: horizontal scaling |
+| `docs/10-概念课程/11-后端开发第一性原理/23-并发与并行.md` | [`en/docs/10-concept-courses/11-backend-development-first-principles/23-concurrency-and-parallelism.md`](docs/10-concept-courses/11-backend-development-first-principles/23-concurrency-and-parallelism.md) | 23 · Concurrency and parallelism |
 | `docs/10-概念课程/11-后端开发第一性原理/24-对象存储与大文件.md` | [`en/docs/10-concept-courses/11-backend-development-first-principles/24-object-storage-and-large-files.md`](docs/10-concept-courses/11-backend-development-first-principles/24-object-storage-and-large-files.md) | 24 · Object storage and large files |
 | `docs/10-概念课程/11-后端开发第一性原理/25-大文件分片与Multipart上传.md` | `en/docs/10-concept-courses/11-backend-development-first-principles/25-large-file-chunking-and-multipart-upload.md` | not translated yet |
 | `docs/10-概念课程/11-后端开发第一性原理/26-实时后端系统.md` | `en/docs/10-concept-courses/11-backend-development-first-principles/26-realtime-backend-systems.md` | not translated yet |
