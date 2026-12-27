@@ -35,10 +35,10 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/10-概念课程/08-AI安全隐私与治理` | 17 | 17 |
 | `docs/10-概念课程/09-编码与工程手艺` | 11 | 11 |
 | `docs/10-概念课程/10-客户面手艺` | 9 | 9 |
-| `docs/10-概念课程/11-后端开发第一性原理` | 32 | 26 |
+| `docs/10-概念课程/11-后端开发第一性原理` | 32 | 32 |
 | `docs/10-概念课程/README.md` | 1 | 1 |
 | `docs/templates` | 9 | 9 |
-| **Total** | **417** | **411** |
+| **Total** | **417** | **417** |
 
 ## File map
 
@@ -419,12 +419,12 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/10-概念课程/10-客户面手艺/07-干系人管理Stakeholder.md` | [`en/docs/10-concept-courses/10-client-facing-craft/07-stakeholder-management.md`](docs/10-concept-courses/10-client-facing-craft/07-stakeholder-management.md) | 07 · Stakeholder management |
 | `docs/10-概念课程/10-客户面手艺/08-现场Demo翻车救援.md` | [`en/docs/10-concept-courses/10-client-facing-craft/08-live-demo-rescue.md`](docs/10-concept-courses/10-client-facing-craft/08-live-demo-rescue.md) | 08 · Live demo rescue |
 | `docs/10-概念课程/10-客户面手艺/README.md` | [`en/docs/10-concept-courses/10-client-facing-craft/README.md`](docs/10-concept-courses/10-client-facing-craft/README.md) | 10 · Client-facing craft |
-| `docs/10-概念课程/11-后端开发第一性原理/01-后端第一性原理路线图.md` | `en/docs/10-concept-courses/11-backend-development-first-principles/01-backend-first-principles-roadmap.md` | not translated yet |
-| `docs/10-概念课程/11-后端开发第一性原理/02-真正后端工程师的学习路径.md` | `en/docs/10-concept-courses/11-backend-development-first-principles/02-real-backend-engineer-learning-path.md` | not translated yet |
-| `docs/10-概念课程/11-后端开发第一性原理/03-什么是后端如何工作为何需要.md` | `en/docs/10-concept-courses/11-backend-development-first-principles/03-what-is-a-backend-how-and-why.md` | not translated yet |
-| `docs/10-概念课程/11-后端开发第一性原理/04-第一性原理学习后端的收益.md` | `en/docs/10-concept-courses/11-backend-development-first-principles/04-benefits-of-first-principles-backend-learning.md` | not translated yet |
-| `docs/10-概念课程/11-后端开发第一性原理/05-HTTP协议详解.md` | `en/docs/10-concept-courses/11-backend-development-first-principles/05-http-protocol-explained.md` | not translated yet |
-| `docs/10-概念课程/11-后端开发第一性原理/06-路由Routing.md` | `en/docs/10-concept-courses/11-backend-development-first-principles/06-routing.md` | not translated yet |
+| `docs/10-概念课程/11-后端开发第一性原理/01-后端第一性原理路线图.md` | [`en/docs/10-concept-courses/11-backend-development-first-principles/01-backend-first-principles-roadmap.md`](docs/10-concept-courses/11-backend-development-first-principles/01-backend-first-principles-roadmap.md) | 01 · Backend first-principles roadmap |
+| `docs/10-概念课程/11-后端开发第一性原理/02-真正后端工程师的学习路径.md` | [`en/docs/10-concept-courses/11-backend-development-first-principles/02-real-backend-engineer-learning-path.md`](docs/10-concept-courses/11-backend-development-first-principles/02-real-backend-engineer-learning-path.md) | 02 · The learning path of a real backend engineer |
+| `docs/10-概念课程/11-后端开发第一性原理/03-什么是后端如何工作为何需要.md` | [`en/docs/10-concept-courses/11-backend-development-first-principles/03-what-is-a-backend-how-and-why.md`](docs/10-concept-courses/11-backend-development-first-principles/03-what-is-a-backend-how-and-why.md) | 03 · What a backend is, how it works, and why we need one |
+| `docs/10-概念课程/11-后端开发第一性原理/04-第一性原理学习后端的收益.md` | [`en/docs/10-concept-courses/11-backend-development-first-principles/04-benefits-of-first-principles-backend-learning.md`](docs/10-concept-courses/11-backend-development-first-principles/04-benefits-of-first-principles-backend-learning.md) | 04 · The benefits of learning the backend from first principles |
+| `docs/10-概念课程/11-后端开发第一性原理/05-HTTP协议详解.md` | [`en/docs/10-concept-courses/11-backend-development-first-principles/05-http-protocol-explained.md`](docs/10-concept-courses/11-backend-development-first-principles/05-http-protocol-explained.md) | 05 · The HTTP protocol in detail |
+| `docs/10-概念课程/11-后端开发第一性原理/06-路由Routing.md` | [`en/docs/10-concept-courses/11-backend-development-first-principles/06-routing.md`](docs/10-concept-courses/11-backend-development-first-principles/06-routing.md) | 06 · Routing |
 | `docs/10-概念课程/11-后端开发第一性原理/07-序列化与反序列化.md` | [`en/docs/10-concept-courses/11-backend-development-first-principles/07-serialization-and-deserialization.md`](docs/10-concept-courses/11-backend-development-first-principles/07-serialization-and-deserialization.md) | 07 · Serialization and deserialization |
 | `docs/10-概念课程/11-后端开发第一性原理/08-认证与鉴权.md` | [`en/docs/10-concept-courses/11-backend-development-first-principles/08-authentication-and-authorization.md`](docs/10-concept-courses/11-backend-development-first-principles/08-authentication-and-authorization.md) | 08 · Authentication and authorization |
 | `docs/10-概念课程/11-后端开发第一性原理/09-校验与转换Validation.md` | [`en/docs/10-concept-courses/11-backend-development-first-principles/09-validation-and-transformation.md`](docs/10-concept-courses/11-backend-development-first-principles/09-validation-and-transformation.md) | 09 · Validation and transformation |
