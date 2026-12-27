@@ -247,7 +247,7 @@
 
 **10 Concept courses**
 
-* [总索引 (pending)](/docs/10-概念课程/README.md)
+* [Concept courses master index](/en/docs/10-concept-courses/README.md)
 * [LLM and GenAI fundamentals (concept course)](/en/docs/10-concept-courses/01-llm-and-genai-fundamentals/README.md)
 * [02 · Retrieval and Agent concept course](/en/docs/10-concept-courses/02-retrieval-and-agents/README.md)
 * [03 · Evaluation and ML fundamentals](/en/docs/10-concept-courses/03-evaluation-and-ml-fundamentals/README.md)

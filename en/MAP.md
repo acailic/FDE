@@ -36,9 +36,9 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/10-概念课程/09-编码与工程手艺` | 11 | 11 |
 | `docs/10-概念课程/10-客户面手艺` | 9 | 9 |
 | `docs/10-概念课程/11-后端开发第一性原理` | 32 | 7 |
-| `docs/10-概念课程/README.md` | 1 | 0 |
+| `docs/10-概念课程/README.md` | 1 | 1 |
 | `docs/templates` | 9 | 9 |
-| **Total** | **417** | **391** |
+| **Total** | **417** | **392** |
 
 ## File map
 
@@ -451,7 +451,7 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/10-概念课程/11-后端开发第一性原理/30-Webhooks.md` | `en/docs/10-concept-courses/11-backend-development-first-principles/30-webhooks.md` | not translated yet |
 | `docs/10-概念课程/11-后端开发第一性原理/31-后端工程师的DevOps.md` | `en/docs/10-concept-courses/11-backend-development-first-principles/31-devops-for-backend-engineers.md` | not translated yet |
 | `docs/10-概念课程/11-后端开发第一性原理/README.md` | `en/docs/10-concept-courses/11-backend-development-first-principles/README.md` | not translated yet |
-| `docs/10-概念课程/README.md` | `en/docs/10-concept-courses/README.md` | not translated yet |
+| `docs/10-概念课程/README.md` | [`en/docs/10-concept-courses/README.md`](docs/10-concept-courses/README.md) | Concept courses master index |
 | `docs/templates/Go-Live检查表.md` | [`en/docs/templates/go-live-checklist.md`](docs/templates/go-live-checklist.md) | Go-Live checklist (fill-in version) |
 | `docs/templates/POC验收表.md` | [`en/docs/templates/poc-acceptance-form.md`](docs/templates/poc-acceptance-form.md) | POC acceptance form (fill-in version) |
 | `docs/templates/决策备忘录.md` | [`en/docs/templates/decision-memo.md`](docs/templates/decision-memo.md) | Decision memo |

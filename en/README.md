@@ -31,7 +31,7 @@ If you are moving from backend / full-stack work into FDE, Applied AI, Solutions
 | Building AI engineering fundamentals from zero | [Beginner path](./docs/00-getting-started/learning-path-beginners.md) | A remedial map of programming, data, model, and system basics |
 | Already running customer projects | [Delivery methodology](./docs/02-delivery-methodology/discover-design-deploy-review.md) | The delivery rhythm and checkpoints from discovery to go-live |
 | Preparing for FDE / FDSE interviews | [The interview landscape](./docs/04-interviews/interview-overview-and-company-comparison.md) | Company differences, system design, decomposition rounds, and behavioral interviews |
-| Filling AI concept gaps fast | [Concept courses](../docs/10-概念课程/README.md) | LLM, RAG, agents, MLOps, serving, security, and the client-facing side |
+| Filling AI concept gaps fast | [Concept courses](./docs/10-concept-courses/README.md) | LLM, RAG, agents, MLOps, serving, security, and the client-facing side |
 | Learning Palantir Ontology | [Ontology documentation](../docs/14-Palantir-Ontology官方文档/README.md) | A Chinese-language index, glossary, and offline reading entry to the official documentation |
 
 ## The four-week core path
@@ -61,7 +61,7 @@ For the advanced stage, keep going with [industry cases](./docs/06-industry-case
 - [Industry cases](./docs/06-industry-cases/README.md): customer support, knowledge bases, developer copilots, contract review, and process agents
 - [Close readings of English sources](../docs/07-外文精读/README.md): FDE, Applied AI, LLM security, and industry practice
 - [Toolbox and templates](./docs/08-toolbox-and-checklists/README.md): turning methodology into executable checklists
-- [Concept courses](../docs/10-概念课程/README.md): 200+ original Chinese-language lessons on AI engineering and client-facing work
+- [Concept courses](./docs/10-concept-courses/README.md): 200+ original Chinese-language lessons on AI engineering and client-facing work
 
 ### Interviews, courses, and special topics
 
