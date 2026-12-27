@@ -36,7 +36,7 @@ Pick the **4-week sprint** or the **6-week steady** version to match your target
 
 - 1 [LLM system design](./tech-solution-and-llm-system-design.md) prompt a day
 - Review RAG/Agent/Eval/decision trees (the 03 folder)
-- Work through the [10 concept courses](../../../docs/10-概念课程/README.md) by weak spot: at least the core notes of track 01 plus RAG/Agent/guardrails in 02
+- Work through the [10 concept courses](../10-concept-courses/README.md) by weak spot: at least the core notes of track 01 plus RAG/Agent/guardrails in 02
 - Practice out loud from [09 interview questions · LLM and AI basics](../09-interview-questions/README.md#_1-llm-and-ai-fundamentals) (20 questions): prioritize 01 the context window, 02 the generation loop, 11 Prompt/RAG/fine-tuning, 20 cutting latency
 - Start the take-home project skeleton (if your target requires one)
 
