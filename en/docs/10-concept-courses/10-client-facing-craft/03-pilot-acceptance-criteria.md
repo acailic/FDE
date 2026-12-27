@@ -77,7 +77,7 @@ Latency on target, faithfulness 85% (target 90%). Condition: 2 more weeks doing 
 - Same track: [02 Scoping vague problems](./02-scoping-vague-problems.md), [06 AI benefits realization](./06-ai-benefits-realization.md), [08 Live demo rescue](./08-live-demo-rescue.md)  
 - Evaluation: [Golden datasets and eval sets](../03-evaluation-and-ml-fundamentals/06-golden-set-and-eval-set.md), [Evaluating RAG systems](../03-evaluation-and-ml-fundamentals/09-evaluating-rag-systems.md), [Faithfulness vs answer relevance](../03-evaluation-and-ml-fundamentals/24-faithfulness-vs-answer-relevance.md)  
 - Delivery: [From POC to production](../../02-delivery-methodology/poc-to-production.md), [Customer outcomes methodology](../../02-delivery-methodology/customer-outcome-methodology.md)  
-- Interviews: [Client mock exercise](../../04-interviews/customer-simulation-drills.md), [Take-home and presentation](../../04-interviews/take-home-and-demo.md)
+- Interviews: [Client simulation drills](../../04-interviews/customer-simulation-drills.md), [Take-home and demo](../../04-interviews/take-home-and-demo.md)
 
 ## Going deeper: how to write an acceptance protocol that prevents arguments
 

@@ -77,7 +77,7 @@ Decide first: are you optimizing dispatch, routing, or on-scene arrival? Does th
 - Same track: [01 Requirements discovery](./01-requirements-discovery.md), [03 Pilot acceptance criteria](./03-pilot-acceptance-criteria.md), [05 Deployment decision rights](./05-deployment-decision-rights.md)  
 - Delivery: [From POC to production](../../02-delivery-methodology/poc-to-production.md), [Anti-patterns and pitfalls](../../02-delivery-methodology/anti-patterns-and-pitfalls.md)  
 - Production concepts: [Walking Skeleton thin slice](../04-production-system-design/11-walking-skeleton-thin-slice.md), [From POC to production](../04-production-system-design/01-from-poc-to-production.md)  
-- Interviews: [Decomposition interview](../../04-interviews/decomposition-interview.md), [Client mock exercise](../../04-interviews/customer-simulation-drills.md)
+- Interviews: [Decomposition interview](../../04-interviews/decomposition-interview.md), [Client simulation drills](../../04-interviews/customer-simulation-drills.md)
 
 ## Going deeper: an In/Out table example
 

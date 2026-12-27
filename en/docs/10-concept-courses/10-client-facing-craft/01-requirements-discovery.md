@@ -82,7 +82,7 @@ The business wants automation; security wants to ban all outbound data. During d
 
 - Same track: [02 Scoping vague problems](./02-scoping-vague-problems.md), [03 Pilot acceptance criteria](./03-pilot-acceptance-criteria.md), [07 Stakeholder management](./07-stakeholder-management.md)  
 - Delivery: [Requirement discovery and problem decomposition](../../02-delivery-methodology/discovery-and-problem-decomposition.md), [Discover-Design-Deploy-Review](../../02-delivery-methodology/discover-design-deploy-review.md), [Consulting mindset and the soft skills stack](../../02-delivery-methodology/consulting-mindset-and-soft-skills-stack.md)  
-- Interviews: [Decomposition interview](../../04-interviews/decomposition-interview.md), [Client mock exercise](../../04-interviews/customer-simulation-drills.md), [Behavioral STAR question bank](../../04-interviews/behavioral-interview-star-question-bank.md)
+- Interviews: [Decomposition interview](../../04-interviews/decomposition-interview.md), [Client simulation drills](../../04-interviews/customer-simulation-drills.md), [Behavioral STAR question bank](../../04-interviews/behavioral-interview-star-question-bank.md)
 
 ## Going deeper: problem statement template
 
@@ -117,5 +117,5 @@ Requirements discovery turns you from a "model installer" into an "owner of outc
 ## References and sources
 
 - Original synthesis: FDE requirements discovery and the problem statement (this note)  
-- In this knowledge base: "Requirements discovery and problem decomposition", "Decomposition interview", "Client mock exercise"  
+- In this knowledge base: "Requirements discovery and problem decomposition", "Decomposition interview", "Client simulation drills"  
 - An expansion of the "Client-facing craft: requirements discovery" entry in the public concept map

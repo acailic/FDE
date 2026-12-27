@@ -79,7 +79,7 @@ What compliance wants is "hallucinated outbound incidents = 0". Even with no eff
 - Delivery: [Customer outcomes methodology](../../02-delivery-methodology/customer-outcome-methodology.md), [From POC to production](../../02-delivery-methodology/poc-to-production.md)  
 - Evaluation: [Offline vs online evaluation](../03-evaluation-and-ml-fundamentals/12-offline-vs-online-eval.md), [A/B, canary, shadow testing](../03-evaluation-and-ml-fundamentals/10-ab-canary-shadow-testing.md)  
 - Production: [AI cost and unit economics](../04-production-system-design/02-ai-cost-and-unit-economics.md)  
-- Interviews: [Client mock exercise](../../04-interviews/customer-simulation-drills.md), [CASE framework and the Delta case](../../04-interviews/case-framework-and-delta-case-study.md)
+- Interviews: [Client simulation drills](../../04-interviews/customer-simulation-drills.md), [CASE framework and the Delta case](../../04-interviews/case-framework-and-delta-case-study.md)
 
 ## Going deeper: the benefit hypothesis card
 

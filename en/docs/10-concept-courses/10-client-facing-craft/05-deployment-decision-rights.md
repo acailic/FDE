@@ -70,7 +70,7 @@ The hardware an air gap needs takes 12 weeks to procure; the pilot needs only 4.
 - Same track: [02 Scoping vague problems](./02-scoping-vague-problems.md), [04 Explaining trade-offs to non-engineers](./04-explaining-trade-offs-to-non-engineers.md), [07 Stakeholder management](./07-stakeholder-management.md)  
 - Concepts: [Deployment models: SaaS, BYOC, on-prem, air-gapped](../04-production-system-design/18-deployment-models-saas-byoc-onprem-air-gapped.md), [VPC and air-gapped deployment](../04-production-system-design/08-vpc-and-air-gapped-deployment.md), [Enterprise deployment model selection](../01-llm-and-genai-fundamentals/29-enterprise-deployment-model-selection.md)  
 - Capability: [Air-gapped and tactical edge deployment](../../05-skill-building/air-gap-and-tactical-edge-deployment.md)  
-- Interviews: [Client mock exercise](../../04-interviews/customer-simulation-drills.md), [Palantir FDSE interview guide](../../04-interviews/palantir-fdse-interview-guide.md)
+- Interviews: [Client simulation drills](../../04-interviews/customer-simulation-drills.md), [Palantir FDSE interview guide](../../04-interviews/palantir-fdse-interview-guide.md)
 
 ## Going deeper: a decision rights table example
 

@@ -51,7 +51,7 @@ Then drill into the technology on demand.
 
 **Scenario C: client simulation in an interview**
 
-"What's the cost?" → answer in their risk unit: "the liability of one wrong answer vs hiring one more reviewer" — see the scoring rubric in the client mock exercise.
+"What's the cost?" → answer in their risk unit: "the liability of one wrong answer vs hiring one more reviewer" — see the scoring rubric in the client simulation drills.
 
 ## Trade-offs interviewers ask about
 
@@ -79,7 +79,7 @@ Then drill into the technology on demand.
 - Same track: [05 Deployment decision rights](./05-deployment-decision-rights.md), [06 AI benefits realization](./06-ai-benefits-realization.md), [07 Stakeholder management](./07-stakeholder-management.md)  
 - Delivery: [Customer communication and resistance handling](../../02-delivery-methodology/customer-communication-and-resistance-handling.md), [Consulting mindset and the soft skills stack](../../02-delivery-methodology/consulting-mindset-and-soft-skills-stack.md)  
 - Concepts: [Enterprise deployment model selection](../01-llm-and-genai-fundamentals/29-enterprise-deployment-model-selection.md), [AI cost and unit economics](../04-production-system-design/02-ai-cost-and-unit-economics.md), [Deployment models: SaaS, BYOC, on-prem, air-gapped](../04-production-system-design/18-deployment-models-saas-byoc-onprem-air-gapped.md)  
-- Interviews: [Client mock exercise](../../04-interviews/customer-simulation-drills.md), [Values and hiring manager exercise](../../04-interviews/values-and-hiring-manager-drills.md)
+- Interviews: [Client simulation drills](../../04-interviews/customer-simulation-drills.md), [Values and hiring manager drills](../../04-interviews/values-and-hiring-manager-drills.md)
 
 ## Going deeper: one-page trade-off table template
 
