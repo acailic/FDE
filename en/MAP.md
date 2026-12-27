@@ -35,10 +35,10 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/10-概念课程/08-AI安全隐私与治理` | 17 | 17 |
 | `docs/10-概念课程/09-编码与工程手艺` | 11 | 11 |
 | `docs/10-概念课程/10-客户面手艺` | 9 | 9 |
-| `docs/10-概念课程/11-后端开发第一性原理` | 32 | 16 |
+| `docs/10-概念课程/11-后端开发第一性原理` | 32 | 22 |
 | `docs/10-概念课程/README.md` | 1 | 1 |
 | `docs/templates` | 9 | 9 |
-| **Total** | **417** | **401** |
+| **Total** | **417** | **407** |
 
 ## File map
 
@@ -425,12 +425,12 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/10-概念课程/11-后端开发第一性原理/04-第一性原理学习后端的收益.md` | `en/docs/10-concept-courses/11-backend-development-first-principles/04-benefits-of-first-principles-backend-learning.md` | not translated yet |
 | `docs/10-概念课程/11-后端开发第一性原理/05-HTTP协议详解.md` | `en/docs/10-concept-courses/11-backend-development-first-principles/05-http-protocol-explained.md` | not translated yet |
 | `docs/10-概念课程/11-后端开发第一性原理/06-路由Routing.md` | `en/docs/10-concept-courses/11-backend-development-first-principles/06-routing.md` | not translated yet |
-| `docs/10-概念课程/11-后端开发第一性原理/07-序列化与反序列化.md` | `en/docs/10-concept-courses/11-backend-development-first-principles/07-serialization-and-deserialization.md` | not translated yet |
-| `docs/10-概念课程/11-后端开发第一性原理/08-认证与鉴权.md` | `en/docs/10-concept-courses/11-backend-development-first-principles/08-authentication-and-authorization.md` | not translated yet |
-| `docs/10-概念课程/11-后端开发第一性原理/09-校验与转换Validation.md` | `en/docs/10-concept-courses/11-backend-development-first-principles/09-validation-and-transformation.md` | not translated yet |
-| `docs/10-概念课程/11-后端开发第一性原理/10-Handler服务仓储中间件与请求上下文.md` | `en/docs/10-concept-courses/11-backend-development-first-principles/10-handlers-services-repositories-middleware-context.md` | not translated yet |
-| `docs/10-概念课程/11-后端开发第一性原理/11-REST-API设计与CRUD.md` | `en/docs/10-concept-courses/11-backend-development-first-principles/11-rest-api-design-and-crud.md` | not translated yet |
-| `docs/10-概念课程/11-后端开发第一性原理/12-数据库基础.md` | `en/docs/10-concept-courses/11-backend-development-first-principles/12-database-fundamentals.md` | not translated yet |
+| `docs/10-概念课程/11-后端开发第一性原理/07-序列化与反序列化.md` | [`en/docs/10-concept-courses/11-backend-development-first-principles/07-serialization-and-deserialization.md`](docs/10-concept-courses/11-backend-development-first-principles/07-serialization-and-deserialization.md) | 07 · Serialization and deserialization |
+| `docs/10-概念课程/11-后端开发第一性原理/08-认证与鉴权.md` | [`en/docs/10-concept-courses/11-backend-development-first-principles/08-authentication-and-authorization.md`](docs/10-concept-courses/11-backend-development-first-principles/08-authentication-and-authorization.md) | 08 · Authentication and authorization |
+| `docs/10-概念课程/11-后端开发第一性原理/09-校验与转换Validation.md` | [`en/docs/10-concept-courses/11-backend-development-first-principles/09-validation-and-transformation.md`](docs/10-concept-courses/11-backend-development-first-principles/09-validation-and-transformation.md) | 09 · Validation and transformation |
+| `docs/10-概念课程/11-后端开发第一性原理/10-Handler服务仓储中间件与请求上下文.md` | [`en/docs/10-concept-courses/11-backend-development-first-principles/10-handlers-services-repositories-middleware-context.md`](docs/10-concept-courses/11-backend-development-first-principles/10-handlers-services-repositories-middleware-context.md) | 10 · Handlers, services, repositories, middleware, and the request context |
+| `docs/10-概念课程/11-后端开发第一性原理/11-REST-API设计与CRUD.md` | [`en/docs/10-concept-courses/11-backend-development-first-principles/11-rest-api-design-and-crud.md`](docs/10-concept-courses/11-backend-development-first-principles/11-rest-api-design-and-crud.md) | 11 · REST API design and CRUD |
+| `docs/10-概念课程/11-后端开发第一性原理/12-数据库基础.md` | [`en/docs/10-concept-courses/11-backend-development-first-principles/12-database-fundamentals.md`](docs/10-concept-courses/11-backend-development-first-principles/12-database-fundamentals.md) | 12. Database fundamentals |
 | `docs/10-概念课程/11-后端开发第一性原理/13-缓存Caching.md` | [`en/docs/10-concept-courses/11-backend-development-first-principles/13-caching.md`](docs/10-concept-courses/11-backend-development-first-principles/13-caching.md) | 13. Caching |
 | `docs/10-概念课程/11-后端开发第一性原理/14-后台任务与队列.md` | [`en/docs/10-concept-courses/11-backend-development-first-principles/14-background-tasks-and-queues.md`](docs/10-concept-courses/11-backend-development-first-principles/14-background-tasks-and-queues.md) | 14. Background tasks and queues |
 | `docs/10-概念课程/11-后端开发第一性原理/15-Elasticsearch全文检索.md` | [`en/docs/10-concept-courses/11-backend-development-first-principles/15-elasticsearch-full-text-search.md`](docs/10-concept-courses/11-backend-development-first-principles/15-elasticsearch-full-text-search.md) | 15. Elasticsearch full-text search |
