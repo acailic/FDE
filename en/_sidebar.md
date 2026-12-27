@@ -258,7 +258,7 @@
 * [AI security, privacy, and governance (concept course)](/en/docs/10-concept-courses/08-ai-security-privacy-and-governance/README.md)
 * [09 · Coding and engineering craft](/en/docs/10-concept-courses/09-coding-and-engineering-craft/README.md)
 * [10 · Client-facing craft](/en/docs/10-concept-courses/10-client-facing-craft/README.md)
-* [11 后端开发第一性原理 (pending)](/docs/10-概念课程/11-后端开发第一性原理/README.md)
+* [11 · Backend development first principles](/en/docs/10-concept-courses/11-backend-development-first-principles/README.md)
   * [01 路线图 (pending)](/docs/10-概念课程/11-后端开发第一性原理/01-后端第一性原理路线图.md)
   * [05 HTTP (pending)](/docs/10-概念课程/11-后端开发第一性原理/05-HTTP协议详解.md)
   * [08 · Authentication and authorization](/en/docs/10-concept-courses/11-backend-development-first-principles/08-authentication-and-authorization.md)
@@ -266,8 +266,8 @@
   * [20. Backend Security](/en/docs/10-concept-courses/11-backend-development-first-principles/20-backend-security.md)
   * [23 · Concurrency and parallelism](/en/docs/10-concept-courses/11-backend-development-first-principles/23-concurrency-and-parallelism.md)
   * [26. Realtime backend systems](/en/docs/10-concept-courses/11-backend-development-first-principles/26-realtime-backend-systems.md)
-  * [30 Webhooks (pending)](/docs/10-概念课程/11-后端开发第一性原理/30-Webhooks.md)
-  * [31 DevOps (pending)](/docs/10-概念课程/11-后端开发第一性原理/31-后端工程师的DevOps.md)
+  * [30 · Webhooks](/en/docs/10-concept-courses/11-backend-development-first-principles/30-webhooks.md)
+  * [31 · DevOps for backend engineers](/en/docs/10-concept-courses/11-backend-development-first-principles/31-devops-for-backend-engineers.md)
 
 **11 Course transcript notes (Chinese only — not translated)**
 

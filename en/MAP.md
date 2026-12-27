@@ -35,10 +35,10 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/10-概念课程/08-AI安全隐私与治理` | 17 | 17 |
 | `docs/10-概念课程/09-编码与工程手艺` | 11 | 11 |
 | `docs/10-概念课程/10-客户面手艺` | 9 | 9 |
-| `docs/10-概念课程/11-后端开发第一性原理` | 32 | 22 |
+| `docs/10-概念课程/11-后端开发第一性原理` | 32 | 26 |
 | `docs/10-概念课程/README.md` | 1 | 1 |
 | `docs/templates` | 9 | 9 |
-| **Total** | **417** | **407** |
+| **Total** | **417** | **411** |
 
 ## File map
 
@@ -447,10 +447,10 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/10-概念课程/11-后端开发第一性原理/26-实时后端系统.md` | [`en/docs/10-concept-courses/11-backend-development-first-principles/26-realtime-backend-systems.md`](docs/10-concept-courses/11-backend-development-first-principles/26-realtime-backend-systems.md) | 26. Realtime backend systems |
 | `docs/10-概念课程/11-后端开发第一性原理/27-测试与代码质量.md` | [`en/docs/10-concept-courses/11-backend-development-first-principles/27-testing-and-code-quality.md`](docs/10-concept-courses/11-backend-development-first-principles/27-testing-and-code-quality.md) | 27. Testing & code quality |
 | `docs/10-概念课程/11-后端开发第一性原理/28-十二要素应用12-Factor.md` | [`en/docs/10-concept-courses/11-backend-development-first-principles/28-twelve-factor-app.md`](docs/10-concept-courses/11-backend-development-first-principles/28-twelve-factor-app.md) | 28. The Twelve-Factor App |
-| `docs/10-概念课程/11-后端开发第一性原理/29-OpenAPI标准.md` | `en/docs/10-concept-courses/11-backend-development-first-principles/29-openapi-standard.md` | not translated yet |
-| `docs/10-概念课程/11-后端开发第一性原理/30-Webhooks.md` | `en/docs/10-concept-courses/11-backend-development-first-principles/30-webhooks.md` | not translated yet |
-| `docs/10-概念课程/11-后端开发第一性原理/31-后端工程师的DevOps.md` | `en/docs/10-concept-courses/11-backend-development-first-principles/31-devops-for-backend-engineers.md` | not translated yet |
-| `docs/10-概念课程/11-后端开发第一性原理/README.md` | `en/docs/10-concept-courses/11-backend-development-first-principles/README.md` | not translated yet |
+| `docs/10-概念课程/11-后端开发第一性原理/29-OpenAPI标准.md` | [`en/docs/10-concept-courses/11-backend-development-first-principles/29-openapi-standard.md`](docs/10-concept-courses/11-backend-development-first-principles/29-openapi-standard.md) | 29. The OpenAPI standard (OpenAPI / Swagger) |
+| `docs/10-概念课程/11-后端开发第一性原理/30-Webhooks.md` | [`en/docs/10-concept-courses/11-backend-development-first-principles/30-webhooks.md`](docs/10-concept-courses/11-backend-development-first-principles/30-webhooks.md) | 30 · Webhooks |
+| `docs/10-概念课程/11-后端开发第一性原理/31-后端工程师的DevOps.md` | [`en/docs/10-concept-courses/11-backend-development-first-principles/31-devops-for-backend-engineers.md`](docs/10-concept-courses/11-backend-development-first-principles/31-devops-for-backend-engineers.md) | 31 · DevOps for backend engineers |
+| `docs/10-概念课程/11-后端开发第一性原理/README.md` | [`en/docs/10-concept-courses/11-backend-development-first-principles/README.md`](docs/10-concept-courses/11-backend-development-first-principles/README.md) | 11 · Backend development first principles |
 | `docs/10-概念课程/README.md` | [`en/docs/10-concept-courses/README.md`](docs/10-concept-courses/README.md) | Concept courses master index |
 | `docs/templates/Go-Live检查表.md` | [`en/docs/templates/go-live-checklist.md`](docs/templates/go-live-checklist.md) | Go-Live checklist (fill-in version) |
 | `docs/templates/POC验收表.md` | [`en/docs/templates/poc-acceptance-form.md`](docs/templates/poc-acceptance-form.md) | POC acceptance form (fill-in version) |
