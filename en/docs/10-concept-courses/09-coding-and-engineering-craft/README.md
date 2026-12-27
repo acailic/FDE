@@ -31,4 +31,4 @@ This directory holds **original concept notes (in Chinese)**: the craft that kee
 - Interview coding: [Coding and Learning round](../../04-interviews/coding-and-learning-rounds.md), [Codebase Learning drill](../../04-interviews/codebase-learning-drill.md)  
 - Production crossover: [Circuit breaking and backpressure](../04-production-system-design/09-circuit-breaking-and-backpressure.md), [Rate limiting](../04-production-system-design/05-rate-limiting.md)  
 - Retrieval crossover: [Document parsing and extraction](../02-retrieval-and-agents/31-document-parsing-and-extraction.md)  
-- Master index: [../README.md](../../../../docs/10-概念课程/README.md)
+- Master index: [../README.md](../README.md)

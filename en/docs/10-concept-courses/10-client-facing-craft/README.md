@@ -28,4 +28,4 @@ This directory contains **original Chinese-language concept notes**: covering di
 
 - Delivery methodology: [Requirement discovery and problem decomposition](../../02-delivery-methodology/discovery-and-problem-decomposition.md), [Customer communication and resistance handling](../../02-delivery-methodology/customer-communication-and-resistance-handling.md), [Customer outcomes methodology](../../02-delivery-methodology/customer-outcome-methodology.md), [From POC to production](../../02-delivery-methodology/poc-to-production.md)  
 - Interview prep: [Client simulation drills](../../04-interviews/customer-simulation-drills.md), [The Decomposition interview](../../04-interviews/decomposition-interview.md), [Behavioral STAR question bank](../../04-interviews/behavioral-interview-star-question-bank.md), [Take-home and demo](../../04-interviews/take-home-and-demo.md)  
-- Master index: [../README.md](../../../../docs/10-概念课程/README.md)
+- Master index: [../README.md](../README.md)
