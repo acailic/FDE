@@ -5,7 +5,7 @@ Spoken-answer questions stored in per-topic directories: question stems and refe
 
 For a comparison with the public question bank, see [the FDEInterviews public site map](../../../docs/07-外文精读/10-FDEInterviews公开站点地图.md).
 
-**Learn the concepts before you open your mouth**: systematic coverage of ten tracks and 171 concepts is in [10 Concept courses](../../../docs/10-概念课程/README.md). This directory drills "how to say it in 60 seconds"; the concept courses drill "why / when to choose which".
+**Learn the concepts before you open your mouth**: systematic coverage of ten tracks and 171 concepts is in [10 Concept courses](../10-concept-courses/README.md). This directory drills "how to say it in 60 seconds"; the concept courses drill "why / when to choose which".
 
 ## Track directory
 
