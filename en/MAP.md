@@ -35,10 +35,10 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/10-概念课程/08-AI安全隐私与治理` | 17 | 17 |
 | `docs/10-概念课程/09-编码与工程手艺` | 11 | 11 |
 | `docs/10-概念课程/10-客户面手艺` | 9 | 9 |
-| `docs/10-概念课程/11-后端开发第一性原理` | 32 | 12 |
+| `docs/10-概念课程/11-后端开发第一性原理` | 32 | 16 |
 | `docs/10-概念课程/README.md` | 1 | 1 |
 | `docs/templates` | 9 | 9 |
-| **Total** | **417** | **397** |
+| **Total** | **417** | **401** |
 
 ## File map
 
@@ -443,10 +443,10 @@ Every English file carries its source path and a SHA-256 of the source in a comm
 | `docs/10-概念课程/11-后端开发第一性原理/22-扩展与性能续-水平扩展.md` | [`en/docs/10-concept-courses/11-backend-development-first-principles/22-scaling-and-performance-horizontal-scaling.md`](docs/10-concept-courses/11-backend-development-first-principles/22-scaling-and-performance-horizontal-scaling.md) | 22 · Scaling and performance continued: horizontal scaling |
 | `docs/10-概念课程/11-后端开发第一性原理/23-并发与并行.md` | [`en/docs/10-concept-courses/11-backend-development-first-principles/23-concurrency-and-parallelism.md`](docs/10-concept-courses/11-backend-development-first-principles/23-concurrency-and-parallelism.md) | 23 · Concurrency and parallelism |
 | `docs/10-概念课程/11-后端开发第一性原理/24-对象存储与大文件.md` | [`en/docs/10-concept-courses/11-backend-development-first-principles/24-object-storage-and-large-files.md`](docs/10-concept-courses/11-backend-development-first-principles/24-object-storage-and-large-files.md) | 24 · Object storage and large files |
-| `docs/10-概念课程/11-后端开发第一性原理/25-大文件分片与Multipart上传.md` | `en/docs/10-concept-courses/11-backend-development-first-principles/25-large-file-chunking-and-multipart-upload.md` | not translated yet |
-| `docs/10-概念课程/11-后端开发第一性原理/26-实时后端系统.md` | `en/docs/10-concept-courses/11-backend-development-first-principles/26-realtime-backend-systems.md` | not translated yet |
-| `docs/10-概念课程/11-后端开发第一性原理/27-测试与代码质量.md` | `en/docs/10-concept-courses/11-backend-development-first-principles/27-testing-and-code-quality.md` | not translated yet |
-| `docs/10-概念课程/11-后端开发第一性原理/28-十二要素应用12-Factor.md` | `en/docs/10-concept-courses/11-backend-development-first-principles/28-twelve-factor-app.md` | not translated yet |
+| `docs/10-概念课程/11-后端开发第一性原理/25-大文件分片与Multipart上传.md` | [`en/docs/10-concept-courses/11-backend-development-first-principles/25-large-file-chunking-and-multipart-upload.md`](docs/10-concept-courses/11-backend-development-first-principles/25-large-file-chunking-and-multipart-upload.md) | 25 · Large-file chunking and Multipart upload |
+| `docs/10-概念课程/11-后端开发第一性原理/26-实时后端系统.md` | [`en/docs/10-concept-courses/11-backend-development-first-principles/26-realtime-backend-systems.md`](docs/10-concept-courses/11-backend-development-first-principles/26-realtime-backend-systems.md) | 26. Realtime backend systems |
+| `docs/10-概念课程/11-后端开发第一性原理/27-测试与代码质量.md` | [`en/docs/10-concept-courses/11-backend-development-first-principles/27-testing-and-code-quality.md`](docs/10-concept-courses/11-backend-development-first-principles/27-testing-and-code-quality.md) | 27. Testing & code quality |
+| `docs/10-概念课程/11-后端开发第一性原理/28-十二要素应用12-Factor.md` | [`en/docs/10-concept-courses/11-backend-development-first-principles/28-twelve-factor-app.md`](docs/10-concept-courses/11-backend-development-first-principles/28-twelve-factor-app.md) | 28. The Twelve-Factor App |
 | `docs/10-概念课程/11-后端开发第一性原理/29-OpenAPI标准.md` | `en/docs/10-concept-courses/11-backend-development-first-principles/29-openapi-standard.md` | not translated yet |
 | `docs/10-概念课程/11-后端开发第一性原理/30-Webhooks.md` | `en/docs/10-concept-courses/11-backend-development-first-principles/30-webhooks.md` | not translated yet |
 | `docs/10-概念课程/11-后端开发第一性原理/31-后端工程师的DevOps.md` | `en/docs/10-concept-courses/11-backend-development-first-principles/31-devops-for-backend-engineers.md` | not translated yet |

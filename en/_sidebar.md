@@ -265,7 +265,7 @@
   * [12 数据库 (pending)](/docs/10-概念课程/11-后端开发第一性原理/12-数据库基础.md)
   * [20. Backend Security](/en/docs/10-concept-courses/11-backend-development-first-principles/20-backend-security.md)
   * [23 · Concurrency and parallelism](/en/docs/10-concept-courses/11-backend-development-first-principles/23-concurrency-and-parallelism.md)
-  * [26 实时后端 (pending)](/docs/10-概念课程/11-后端开发第一性原理/26-实时后端系统.md)
+  * [26. Realtime backend systems](/en/docs/10-concept-courses/11-backend-development-first-principles/26-realtime-backend-systems.md)
   * [30 Webhooks (pending)](/docs/10-概念课程/11-后端开发第一性原理/30-Webhooks.md)
   * [31 DevOps (pending)](/docs/10-概念课程/11-后端开发第一性原理/31-后端工程师的DevOps.md)
 
