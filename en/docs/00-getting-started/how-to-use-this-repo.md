@@ -25,7 +25,7 @@ Not sure whether FDE is for you? Start with the [who it suits and who it doesn't
   → 08 Toolbox (copy templates into real projects)
 ```
 
-`05–07` were filled in during Phase 2: the deep-skill areas, industry cases, and close readings of English-language sources (including the [FDEInterviews public site map](../../../docs/07-外文精读/10-FDEInterviews公开站点地图.md)). The spoken-answer questions are in [09 Interview questions](../09-interview-questions/README.md); **systematic coverage of 171 concepts** is in [10 concept course](../../../docs/10-概念课程/README.md) (an original Chinese-language course mapped against the ten tracks of the public course). Suggested flow: **build intuition with the concept course → learn go-live from the production notes → drill spoken answers with the interview questions**. Finish the four core modules first, then go into 10 by weak spot, so you don't get lost at the start.
+`05–07` were filled in during Phase 2: the deep-skill areas, industry cases, and close readings of English-language sources (including the [FDEInterviews public site map](../../../docs/07-外文精读/10-FDEInterviews公开站点地图.md)). The spoken-answer questions are in [09 Interview questions](../09-interview-questions/README.md); **systematic coverage of 171 concepts** is in [10 concept course](../10-concept-courses/README.md) (an original Chinese-language course mapped against the ten tracks of the public course). Suggested flow: **build intuition with the concept course → learn go-live from the production notes → drill spoken answers with the interview questions**. Finish the four core modules first, then go into 10 by weak spot, so you don't get lost at the start.
 
 ## 3. How to read a "core must-read"
 

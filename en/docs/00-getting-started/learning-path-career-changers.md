@@ -55,7 +55,7 @@ Output: one page with "target role + target company type + my top three gaps."
 | Agent | [Agents and tool calling](../03-ai-in-production/agents-and-tool-calling.md) | A sketch of the permission and human-in-the-loop design |
 | Eval | [Evals and guardrails](../03-ai-in-production/eval-and-guardrails.md) | Drafts of 10 golden questions |
 | Production | [Productionization checklist](../03-ai-in-production/productionization-checklist.md) | Cross-check against the [go-live checklist](../08-toolbox-and-checklists/production-go-live-checklist.md) |
-| Deepen concepts (by weak spot) | [10 concept course](../../../docs/10-概念课程/README.md): prioritize 01 LLM fundamentals + 02 retrieval and agents | Pick 3–5 notes per track and turn them into note cards |
+| Deepen concepts (by weak spot) | [10 concept course](../10-concept-courses/README.md): prioritize 01 LLM fundamentals + 02 retrieval and agents | Pick 3–5 notes per track and turn them into note cards |
 
 **Acceptance**: you can explain where "a demo that looks good" and "something that can go live" differ (evals, permissions, observability, cost).
 
@@ -75,7 +75,7 @@ Optional exercise (strongly recommended): build a minimal RAG or a tool-using Ag
 | Take-home | [Take-home and demo](../04-interviews/take-home-and-demo.md) | A one-page demo outline |
 | Plan | [4–6 week interview prep plan](../04-interviews/4-6-week-interview-prep-plan.md) | Schedule backwards from your interview date |
 | Spoken questions | [09 Interview questions](../09-interview-questions/README.md) | Track 1 LLM (prioritize 01/02/11/20) → Track 2 RAG/Agent → Track 10 client-facing |
-| Concept re-drill | The matching notes in [10 concept course](../../../docs/10-概念课程/README.md) | For questions where you get stuck speaking, go back to the concept note to rebuild intuition, then practice again |
+| Concept re-drill | The matching notes in [10 concept course](../10-concept-courses/README.md) | For questions where you get stuck speaking, go back to the concept note to rebuild intuition, then practice again |
 
 **Acceptance**: run a mock Decomposition round and a mock behavioral round, and self-check against the scoring rubric.
 
